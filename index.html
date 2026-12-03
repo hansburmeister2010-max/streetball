@@ -205,6 +205,27 @@ footer a{color:#8b8a96}
 .bnav button.active::before{content:"";position:absolute;top:-8px;left:26%;right:26%;height:3px;background:var(--gold);border-radius:3px}
 #toast{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 @media(min-width:900px){.tgrid{grid-template-columns:repeat(4,1fr)}}
+/* ===== V2.2 · Kartenshop ===== */
+.shtop{display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+.shbal{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted)}.shbal b{color:var(--gold);font-size:22px}
+.shleft{font-size:13px}.shleft b{color:var(--white)}
+.shref{width:100%}.shref.poor,.shbuy.poor,.actions .poor{opacity:.55}
+.shgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:700px){.shgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1000px){.shgrid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.shitem{min-width:0;background:linear-gradient(160deg,#25160c,#12100f 70%);border:1px solid #7a3f14;border-radius:14px;padding:8px;display:flex;flex-direction:column;gap:5px}
+.shcard{position:relative;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.shcard .card.imagecard{width:100%}.shcard .card{pointer-events:none}
+.shitem.sold .shcard{opacity:.45}
+.shsold{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-12deg);background:var(--gold);color:#17130b;font-weight:900;font-size:12px;letter-spacing:.06em;padding:4px 10px;border-radius:6px}
+.shname{font-weight:900;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.shmeta{font-size:12px;color:var(--muted)}.shmeta b{color:var(--gold)}
+.shattr{display:grid;grid-template-columns:repeat(3,1fr);gap:2px 6px;font-size:10.5px;color:var(--muted)}.shattr b{color:var(--white)}
+.shtype{font-size:11px;color:#f0a860;font-weight:700}
+.shprice{font-weight:900;color:var(--gold);font-size:17px}
+.shbuy{width:100%;margin-top:2px}
+.shdet .card.imagecard{max-width:220px;margin:0 auto}
+.shdet{max-height:82vh;overflow:auto}
 </style></head><body><svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true" focusable="false"><defs>
 <linearGradient id="gBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a3fd6"/><stop offset=".42" stop-color="#08124a"/><stop offset="1" stop-color="#02030d"/></linearGradient>
 <radialGradient id="gHalo" cx=".58" cy=".36" r=".55"><stop offset="0" stop-color="#3c68ff" stop-opacity=".6"/><stop offset="1" stop-color="#3c68ff" stop-opacity="0"/></radialGradient>
@@ -266,9 +287,10 @@ footer a{color:#8b8a96}
 <section id="stats" class="view hidden"><div class="head"><h3>Statistiken</h3><p>Level, Sammlung und Draft-Bilanz</p></div><div id="statsContent"></div></section>
 <section id="settings" class="view hidden"><div class="head"><h3>Einstellungen</h3><p>Profil, Admin und Info</p></div><div id="settingsContent"></div></section>
 <section id="draft" class="view hidden"><div class="head"><h3>Draft</h3><p>Stelle ein 5er-Team zusammen und gewinne bis zu 5 Spiele in Folge</p></div><div id="draftContent"></div></section>
+<section id="shop" class="view hidden"><div class="head"><h3>Kartenshop</h3><p>Jeden Tag 5 Karten zum Direktkauf – für alle gleich</p></div><div id="shopContent"></div></section>
 <section id="admin" class="view hidden"><button class="secondary" onclick="show('packs')">← Packs</button><div class="head"><h3>Admin · Zieh-Wahrscheinlichkeiten</h3><p>Chancen pro GES-Bereich für den Standard-Pack</p></div><div id="adminContent"></div></section>
-</main><footer><span>STREETBALL ULTIMATE TEAM · VERSION 2.1 · <a href="#" id="adminLink">Admin</a></span><span>Eine Liga. Ein Court. Eure Geschichte.</span></footer></div>
-<nav class="bnav off" id="bnav" aria-label="Hauptmenü"><button data-view="home"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30L32 10l24 20M14 26v28h12V38h12v16h12V26"/></svg><span>Start</span></button><button data-view="packs" data-also="packs packOpen"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="6" width="36" height="52" rx="4"/><path d="M14 14h36M14 50h36"/><circle cx="32" cy="32" r="9"/><path d="M23 32h18M32 23v18"/></svg><span>Packs</span></button><button data-view="draft"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="10" width="36" height="46" rx="3"/><path d="M26 10V5h12v5M22 24l8 8m0-8l-8 8"/><circle cx="41" cy="43" r="3.5"/><path d="M24 46c9 0 13-6 15-13"/></svg><span>Draft</span></button><button data-view="inventory" data-also="inventory collection cardDetail compare types"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="14" width="26" height="38" rx="3"/><rect x="28" y="10" width="26" height="38" rx="3" transform="rotate(8 41 29)"/></svg><span>Sammlung</span></button></nav><div id="overlay" aria-live="polite"></div><div id="modal"></div><div id="toast" role="status"></div>
+</main><footer><span>STREETBALL ULTIMATE TEAM · VERSION 2.2 · <a href="#" id="adminLink">Admin</a></span><span>Eine Liga. Ein Court. Eure Geschichte.</span></footer></div>
+<nav class="bnav off" id="bnav" aria-label="Hauptmenü"><button data-view="home"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30L32 10l24 20M14 26v28h12V38h12v16h12V26"/></svg><span>Start</span></button><button data-view="packs" data-also="packs packOpen shop"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="6" width="36" height="52" rx="4"/><path d="M14 14h36M14 50h36"/><circle cx="32" cy="32" r="9"/><path d="M23 32h18M32 23v18"/></svg><span>Packs</span></button><button data-view="draft"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="10" width="36" height="46" rx="3"/><path d="M26 10V5h12v5M22 24l8 8m0-8l-8 8"/><circle cx="41" cy="43" r="3.5"/><path d="M24 46c9 0 13-6 15-13"/></svg><span>Draft</span></button><button data-view="inventory" data-also="inventory collection cardDetail compare types"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="14" width="26" height="38" rx="3"/><rect x="28" y="10" width="26" height="38" rx="3" transform="rotate(8 41 29)"/></svg><span>Sammlung</span></button></nav><div id="overlay" aria-live="polite"></div><div id="modal"></div><div id="toast" role="status"></div>
 <script>
 const lsSafeGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
 const lsSafeSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
@@ -355,8 +377,8 @@ if(!list.length)return "";
 return `<div class="set"><div class="sethead"><h4>${k.label}</h4><span class="muted">${k.sub} · ${list.length} ${list.length===1?"Karte":"Karten"}</span></div><div class="cards">${list.map(cardTile).join("")}</div></div>`}).join("");
 document.getElementById("collectionList").innerHTML=html||`<p class="muted">Keine Karten gefunden.</p>`;
 }
-const navFor={profile:"players",cardDetail:"collection",compare:"collection",packOpen:"packs",admin:"packs"};
-function show(id){document.querySelectorAll(".view").forEach(x=>x.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");const nv=navFor[id]||id;document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===nv));document.querySelectorAll(".bnav button").forEach(b=>b.classList.toggle("active",(b.dataset.also||b.dataset.view).split(" ").includes(nv)));curView=id;if(typeof state!=="undefined"&&state){if(id==="packs")renderPacks();else if(id==="inventory")renderInventory();else if(id==="packOpen")renderPackOpen();else if(id==="admin")renderAdmin();else if(id==="draft")renderDraft();else if(id==="home")renderHome();else if(id==="stats")renderStats();else if(id==="settings")renderSettings()}window.scrollTo(0,0)}
+const navFor={profile:"players",cardDetail:"collection",compare:"collection",packOpen:"packs",shop:"packs",admin:"packs"};
+function show(id){document.querySelectorAll(".view").forEach(x=>x.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");const nv=navFor[id]||id;document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===nv));document.querySelectorAll(".bnav button").forEach(b=>b.classList.toggle("active",(b.dataset.also||b.dataset.view).split(" ").includes(nv)));curView=id;if(typeof state!=="undefined"&&state){if(id==="packs")renderPacks();else if(id==="inventory")renderInventory();else if(id==="packOpen")renderPackOpen();else if(id==="admin")renderAdmin();else if(id==="draft")renderDraft();else if(id==="home")renderHome();else if(id==="stats")renderStats();else if(id==="settings")renderSettings();else if(id==="shop")renderShop()}window.scrollTo(0,0)}
 document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>show(b.dataset.view));
 
 function openPlayer(n){let p=ALL.find(x=>x.name===n);let saved=p.bot?p.pos:(lsSafeGet("sut_pos_"+n)||p.pos);let owned=cards.filter(c=>c.name===n);let opts=["Slasher","Shooter","Playmaker","Defender","Center","Allrounder","Point Guard","Shooting Guard","Small Forward","Power Forward"];document.getElementById("profileContent").innerHTML=`<div class="panel detail"><div><div class="avatar" style="width:85px;height:85px;font-size:30px">${p.name[0]}</div><h2>${p.name}${p.bot?' <span class="botbadge">BOT</span>':""}</h2>${p.bot?`<div class="position-edit"><span>Position: <b>${p.pos}</b> (fest)</span></div>`:`<div class="position-edit"><label for="pos_${n}">Aktuelle Position:</label><select id="pos_${n}" onchange="savePosition('${n}',this.value)">${opts.map(o=>`<option ${o===saved?'selected':''}>${o}</option>`).join("")}</select></div>`}<div class="count">${p.ges}</div>GES · ${p.bot?"Bot Liga":"The Beginning"}</div><div><h3>Attribute</h3><table class="table">${attrs.map((a,i)=>`<tr><td>${a}</td><td><b>${p.s[i]}</b></td></tr>`).join("")}</table><h3 style="margin-top:24px">Bisherige Karten (${owned.length})</h3>${owned.length?`<div class="profile-cards">${owned.map(cardTile).join("")}</div>`:`<p class="muted">Noch keine Karte vorhanden.</p>`}${p.bot?"":`<p class="notice" style="margin-top:16px">Die Position kann hier jederzeit geändert werden – zum Beispiel passend zum neuen Monat. Die Änderung wird auf diesem Gerät gespeichert.</p>`}</div></div>`;setProfileBack(!!p.bot);show("profile")}
@@ -408,7 +430,7 @@ switch(mode){case"ges_asc":return(a,b)=>a.ges-b.ges||nm(a,b)||ty(a,b);case"name_
 const mem={};let storageOK=true;
 function lsGet(k){if(k in mem)return mem[k];try{return localStorage.getItem(k)}catch(e){storageOK=false;return null}}
 function lsSet(k,v){try{localStorage.setItem(k,v);delete mem[k];return true}catch(e){storageOK=false;mem[k]=v;return false}}
-function freshState(){return{v:1,coins:START_COINS,nextUid:1,inv:[],pending:null,xp:0,seen:[],draft:null,dlast:null,dstats:{n:0,w:[0,0,0,0,0,0],paid:0,earned:0},stats:{bought:0,opened:0,kept:0,sold:0,soldCoins:0,spent:0}}}
+function freshState(){return{v:1,coins:START_COINS,nextUid:1,inv:[],pending:null,xp:0,seen:[],shop:null,draft:null,dlast:null,dstats:{n:0,w:[0,0,0,0,0,0],paid:0,earned:0},stats:{bought:0,opened:0,kept:0,sold:0,soldCoins:0,spent:0}}}
 function loadState(){
 const raw=lsGet(SAVE_KEY);
 if(raw===null){const s=freshState();lsSet(SAVE_KEY,JSON.stringify(s));return s}
@@ -418,7 +440,7 @@ const seen=new Set();s.inv=(Array.isArray(o.inv)?o.inv:[]).filter(x=>x&&typeof x
 s.nextUid=Math.max(Number.isInteger(o.nextUid)?o.nextUid:1,1,...s.inv.map(x=>x.uid+1));
 Object.keys(s.stats).forEach(k=>{const v=o.stats?+o.stats[k]:NaN;if(Number.isFinite(v)&&v>=0)s.stats[k]=Math.floor(v)});
 const p=o.pending;if(p&&Array.isArray(p.cards)&&p.cards.length&&p.cards.every(c=>c&&cardMap.has(c.cid)))s.pending={pid:String(p.pid||Date.now()),anim:!!p.anim,cards:p.cards.map(c=>c.st==="sold"?{cid:c.cid,st:"sold",price:Math.max(0,Math.floor(+c.price)||0)}:{cid:c.cid,st:"open"})};
-s.xp=Number.isFinite(+o.xp)?Math.max(0,Math.floor(+o.xp)):0;s.seen=[...new Set([...(Array.isArray(o.seen)?o.seen:[]).filter(okCid),...s.inv.map(x=>x.cid)])];s.draft=sanDraft(o.draft);s.dlast=sanLast(o.dlast);sanDStats(o.dstats,s.dstats);
+s.xp=Number.isFinite(+o.xp)?Math.max(0,Math.floor(+o.xp)):0;s.seen=[...new Set([...(Array.isArray(o.seen)?o.seen:[]).filter(okCid),...s.inv.map(x=>x.cid)])];s.draft=sanDraft(o.draft);s.dlast=sanLast(o.dlast);sanDStats(o.dstats,s.dstats);s.shop=shopSan(o.shop);
 return s}catch(e){lsSet(SAVE_KEY+"_defekt_"+Date.now(),raw);const s=freshState();lsSet(SAVE_KEY,JSON.stringify(s));return s}}
 let state=null,curView="players",armed=null,armTimer=null,lastResult=null,animating=false,curModal=null;
 function tx(fn){state=loadState();const r=fn(state);state.coins=Math.max(0,state.coins);if(!lsSet(SAVE_KEY,JSON.stringify(state)))$("storeWarn").hidden=false;updateUI();flushXp();return r}
@@ -469,7 +491,7 @@ const tierCls=g=>g>=90?"g2":g>=85?"g1":"g0";
 /* ---------- UI-Update ---------- */
 function updateUI(){if(!state)return;
 const v=$("coinVal"),t=fmt(state.coins);if(v.textContent!==t){const was=v.textContent!=="–";v.textContent=t;if(was){const c=$("coinChip");c.classList.remove("bump");void c.offsetWidth;c.classList.add("bump")}}
-if(curView==="packs")renderPacks();else if(curView==="inventory")renderInventory();else if(curView==="packOpen")renderPackOpen();else if(curView==="draft")renderDraft();else if(curView==="home")renderHome();else if(curView==="stats")renderStats();else if(curView==="settings")renderSettings()}
+if(curView==="packs")renderPacks();else if(curView==="inventory")renderInventory();else if(curView==="packOpen")renderPackOpen();else if(curView==="draft")renderDraft();else if(curView==="home")renderHome();else if(curView==="stats")renderStats();else if(curView==="settings")renderSettings();else if(curView==="shop")renderShop()}
 
 /* ---------- Spieler / Bot-Liga Listen ---------- */
 let plSort="std",botSort="ges_desc";
@@ -783,6 +805,7 @@ bot:'<rect x="14" y="20" width="36" height="28" rx="6"/><path d="M32 20v-8M28 12
 compare:'<path d="M12 22h36M40 12l10 10-10 10M52 42H16M24 32l-10 10 10 10"/>',
 stats:'<path d="M12 52V34h10v18zM27 52V22h10v30zM42 52V10h10v42z"/>',
 gear:'<circle cx="32" cy="32" r="9"/><path d="M32 6v8M32 50v8M6 32h8M50 32h8M13.6 13.6l5.7 5.7M44.7 44.7l5.7 5.7M13.6 50.4l5.7-5.7M44.7 19.3l5.7-5.7"/>',
+shop:'<path d="M10 24h44l-4-14H14zM14 24v30h36V24M26 54V38h12v16"/><path d="M10 24c0 6 6 8 11 6 3 4 8 4 11 0 3 4 8 4 11 0 5 2 11 0 11-6"/>',
 home:'<path d="M8 30L32 10l24 20M14 26v28h12V38h12v16h12V26"/>'};
 const icon=n=>`<svg viewBox="0 0 64 64" aria-hidden="true">${ICONS[n]}</svg>`;
 const HOOP=`<svg class="hoop" viewBox="0 0 240 190" aria-hidden="true"><defs><linearGradient id="hbB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b6258" stop-opacity=".55"/><stop offset="1" stop-color="#2a2420" stop-opacity=".25"/></linearGradient></defs>
@@ -796,6 +819,7 @@ function renderHome(){const s=state;if(!s||!activeProfile)return;const li=levelI
 $("homeContent").innerHTML=`<div class="hero2"><div class="hero2t"><div class="h1">STREETBALL</div><div class="h2">ULTIMATE TEAM</div><div class="hline"></div></div>${HOOP}</div>
 <div class="pbar"><div class="pav">${esc(nm.charAt(0).toUpperCase())}</div><div class="pinfo"><div class="pname">${esc(nm)}</div><div class="plv"><b>Lv. ${li.level}</b><span class="xpb"><i style="width:${pct}%"></i></span><span class="xpt">${li.need?fmt(li.cur)+" / "+fmt(li.need)+" XP":"MAX"}</span></div></div></div>
 <button class="tile wide" data-go="${open?"packOpen":"packs"}">${icon("pack")}<span class="tt"><b>PACKS</b><small>${open?"Du hast noch ein offenes Pack!":"Öffne Packs und entdecke neue Karten!"}</small></span>${open?`<span class="tbadge">OFFEN</span>`:`<span class="tprice">🪙 ${fmt(PACK_PRICE)}</span>`}<span class="chev">›</span></button>
+<button class="tile wide" style="min-height:84px" data-go="shop">${icon("shop")}<span class="tt"><b>KARTENSHOP</b><small>Täglich 5 Karten direkt kaufen</small></span><span class="chev">›</span></button>
 <div class="tgrid">
 <button class="tile" data-go="inventory">${icon("cards")}<span class="tt"><b>MEINE KARTEN</b><small>${inv} ${inv===1?"Karte":"Karten"} im Inventar</small></span></button>
 <button class="tile" data-go="collection">${icon("types")}<span class="tt"><b>KOLLEKTIONEN</b><small>TOTY, Autumn, IF &amp; mehr</small></span></button>
@@ -820,11 +844,71 @@ ${nx?`<p class="muted">Noch <b>${fmt(li.need-li.cur)} XP</b> bis Level ${nx} · 
 function renderSettings(){const s=state;if(!s||!activeProfile)return;
 $("settingsContent").innerHTML=`<div class="panel"><div class="kicker">PROFIL</div><p style="margin:8px 0">Angemeldet als <b>${esc(activeProfile.name)}</b>${activeProfile.pin?" 🔒":""}</p><div class="actions" style="margin-top:0"><button class="primary" onclick="showProfiles()">Profil wechseln</button></div></div>
 <div class="panel" style="margin-top:14px"><div class="kicker">ADMIN</div><p class="muted">Ziehwahrscheinlichkeiten der Packs einstellen (PIN nötig).</p><div class="actions" style="margin-top:0"><button class="secondary" onclick="openPin()">Admin öffnen</button></div></div>
-<div class="panel" style="margin-top:14px"><div class="kicker">INFO</div><p class="muted" style="line-height:1.55">Streetball Ultimate Team · Version 2.1<br>Dein Spielstand liegt in diesem Browser und gehört zu diesem Link. Wenn du den Browser-Speicher löschst oder einen anderen Link benutzt, startest du von vorn.</p></div>`}
+<div class="panel" style="margin-top:14px"><div class="kicker">INFO</div><p class="muted" style="line-height:1.55">Streetball Ultimate Team · Version 2.2<br>Dein Spielstand liegt in diesem Browser und gehört zu diesem Link. Wenn du den Browser-Speicher löschst oder einen anderen Link benutzt, startest du von vorn.</p></div>`}
 
 function initHome(){$("homeContent").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;const g=b.dataset.go;if(g==="compare")openCompare();else show(g)});
 document.querySelectorAll(".bnav button").forEach(b=>b.onclick=()=>show(b.dataset.view))}
 
+/* ===================== V2.2 · Kartenshop ===================== */
+/* --- Zentrale Einstellungen (hier anpassen) --- */
+const SHOP_BASE=[[96,50000],[93,32000],[90,20000],[88,13000],[85,8000],[80,4000],[75,2000],[70,1000],[0,600]];   /* ab GES → Grundpreis (65–69 und darunter: 600) */
+const SHOP_MARKUP={"gold":0,"standard":0,"the beginning":0,"origin":0,"bot":0,"summer":.10,"autumn":.10,"winter":.10,"spring":.10,"if":.20,"super sub":.20,"lockdown":.20,"clutch":.25,"rebirth":.25,"rising star":.25,"record breaker":.30,"rivalry":.30,"hero":.35,"trophy titan":.40,"monster":.45,"toty":.50,"monster destiny":.60,"icon":.70};
+const SHOP_N=5;
+const SHOP_P_REAL=[.70,.70,.30,.30,.30];   /* Wahrscheinlichkeit je Platz, eine Crew-Karte zu bekommen (Plätze 1–2 Crew-lastig, 3–5 Bot-lastig) */
+const SHOP_REFRESH=[1000,2000];            /* 1. Neu-Mischen am Tag / jedes weitere */
+const isBotCard=c=>c.type==="Bot";
+function shopMarkup(c){if(c.monster===true&&!/destiny/i.test(c.type||""))return SHOP_MARKUP["monster"];const m=SHOP_MARKUP[String(c.type||"").trim().toLowerCase()];return m===undefined?0:m}
+function shopPrice(c){let b=600;for(const [m,p] of SHOP_BASE)if(c.ges>=m){b=p;break}return Math.round(b*(1+shopMarkup(c)))}
+function shopDay(){if(window.__shopDay)return window.__shopDay;try{return new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Berlin",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date())}catch(e){return new Date().toISOString().slice(0,10)}}
+function shopSecsLeft(){try{const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Berlin",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).formatToParts(new Date()),g=t=>+p.find(x=>x.type===t).value;return 86400-(g("hour")*3600+g("minute")*60+g("second"))}catch(e){return 0}}
+function shopRng(str){let h=1779033703^str.length;for(let i=0;i<str.length;i++){h=Math.imul(h^str.charCodeAt(i),3432918353);h=h<<13|h>>>19}
+let a=((h^h>>>16)>>>0)||1;return()=>{a=(a+0x6D2B79F5)|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function shopGen(rand,exclude){const used=new Set(exclude||[]),out=[];
+for(let k=0;k<SHOP_N;k++){const real=rand()<SHOP_P_REAL[k];let list=cards.filter(c=>!used.has(c.id)&&(real?!isBotCard(c):isBotCard(c)));
+if(!list.length)list=cards.filter(c=>!used.has(c.id));if(!list.length)list=cards.filter(c=>!out.includes(c.id));
+const c=list[Math.min(list.length-1,Math.floor(rand()*list.length))];used.add(c.id);out.push(c.id)}return out}
+const shopDaily=day=>shopGen(shopRng("sut-shop-"+day));
+function shopSan(o){if(!o||typeof o!=="object"||typeof o.day!=="string"||!/^\d{4}-\d\d-\d\d$/.test(o.day))return null;
+if(!Array.isArray(o.ids)||o.ids.length!==SHOP_N||!o.ids.every(okCid)||new Set(o.ids).size!==SHOP_N)return null;
+const b=Array.isArray(o.bought)?o.bought:[];return{day:o.day,ref:Number.isInteger(o.ref)&&o.ref>0?Math.min(o.ref,9999):0,ids:o.ids.slice(),bought:o.ids.map((_,i)=>b[i]===true)}}
+function shopFresh(day){return{day,ref:0,ids:shopDaily(day),bought:Array(SHOP_N).fill(false)}}
+const shopCur=s=>{const d=shopDay();return s.shop&&s.shop.day===d?s.shop:shopFresh(d)};   /* ohne Speichern (nur Anzeige) */
+const shopEns=s=>{const d=shopDay();if(!s.shop||s.shop.day!==d)s.shop=shopFresh(d);return s.shop};   /* nur innerhalb von tx */
+const shopCost=ref=>SHOP_REFRESH[Math.min(ref,SHOP_REFRESH.length-1)];
+function shopBuy(i,day){return tx(s=>{const sh=shopEns(s);if(day&&sh.day!==day)return{err:"day"};if(!(i>=0&&i<SHOP_N))return{err:"bad"};if(sh.bought[i])return{err:"sold"};
+const c=cardMap.get(sh.ids[i]);if(!c)return{err:"bad"};const pr=shopPrice(c);if(s.coins<pr)return{err:"coins",price:pr};
+s.coins-=pr;sh.bought[i]=true;s.inv.push({uid:s.nextUid++,cid:c.id,t:Date.now()});
+if(!s.seen.includes(c.id)){s.seen.push(c.id);addXp(s,XP_NEWCARD)}return{ok:true,card:c,price:pr}})}
+function shopRefresh(){return tx(s=>{const sh=shopEns(s),cost=shopCost(sh.ref);if(s.coins<cost)return{err:"coins",price:cost};
+s.coins-=cost;sh.ref++;sh.ids=shopGen(rnd,sh.ids);sh.bought=Array(SHOP_N).fill(false);return{ok:true,cost}})}
+function shopCardHtml(c,i,sh,coins){const pr=shopPrice(c),sold=sh.bought[i],poor=!sold&&coins<pr;
+return `<div class="shitem${sold?" sold":""}" data-i="${i}"><div class="shcard" data-i="${i}">${cardTile(c,"")}${sold?`<span class="shsold">GEKAUFT</span>`:""}</div>
+<div class="shname">${esc(c.name)}</div><div class="shmeta">${esc(c.pos||"")} · GES <b>${c.ges}</b></div>
+<div class="shattr">${attrs.map((a,k)=>`<span>${a} <b>${c.s[k]}</b></span>`).join("")}</div>
+<div class="shtype">${esc(setLabel(c.type))}</div>
+<div class="shprice">🪙 ${fmt(pr)}</div>
+<button class="primary shbuy${poor?" poor":""}" data-shop="buy" data-i="${i}"${sold?" disabled":""}>${sold?"Gekauft":"Kaufen"}</button></div>`}
+let shopShown=null;
+function renderShop(){const s=state;if(!s||!$("shopContent"))return;const sh=shopCur(s);shopShown=sh.day;const cost=shopCost(sh.ref),isArm=armed==="shopref";
+$("shopContent").innerHTML=`<div class="panel shtop"><div class="shbal">Guthaben<b>🪙 ${fmt(s.coins)}</b></div><div class="shleft muted">Neue Angebote in <b id="shopLeft">${shopLeftTxt()}</b></div>
+<button class="secondary shref${isArm?" arm":""}${s.coins<cost?" poor":""}" data-shop="refresh">${isArm?`Nochmal tippen: 🔄 ${fmt(cost)} 🪙`:`🔄 Neu mischen · 🪙 ${fmt(cost)}`}</button>
+<small class="muted">${sh.ref?`Heute schon ${sh.ref}× neu gemischt · `:""}Neu mischen ersetzt alle 5 Karten. Das nächste Mal kostet ${fmt(shopCost(sh.ref+1))} 🪙.</small></div>
+<div class="shgrid">${sh.ids.map((id,i)=>shopCardHtml(cardMap.get(id),i,sh,s.coins)).join("")}</div>`}
+function shopLeftTxt(){const t=shopSecsLeft(),h=Math.floor(t/3600),m=Math.floor(t%3600/60);return h+" Std. "+String(m).padStart(2,"0")+" Min."}
+function shopMsg(r,c){if(r.ok)return;if(r.err==="coins")toast(`Nicht genug Coins – du brauchst 🪙 ${fmt(r.price)}`);else if(r.err==="sold")toast("Diese Karte hast du heute schon gekauft");else if(r.err==="day"){toast("Das Angebot hat sich geändert");renderShop()}}
+function shopDetail(i){const sh=shopCur(state),c=cardMap.get(sh.ids[i]);if(!c)return;const pr=shopPrice(c),sold=sh.bought[i],poor=!sold&&state.coins<pr;
+openModal(`<div class="shdet">${cardTile(c,"")}<h3 style="margin:10px 0 2px">${esc(c.name)}</h3><p class="muted" style="margin:0 0 8px">${esc(c.pos||"")} · GES ${c.ges} · ${esc(setLabel(c.type))}</p>
+${attrs.map((a,k)=>`<p style="display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:5px 0;margin:0">${a}<b>${c.s[k]}</b></p>`).join("")}
+<div class="shprice" style="margin:10px 0">🪙 ${fmt(pr)}</div><div class="actions" style="margin-top:0"><button class="primary${poor?" poor":""}" data-act="shopbuy" data-i="${i}" data-day="${sh.day}"${sold?" disabled":""}>${sold?"Gekauft":"Kaufen"}</button><button class="secondary" data-act="close">Schließen</button></div></div>`)}
+function shopDoBuy(i,day){const r=shopBuy(i,day);if(r.ok){closeModal();toast(`${r.card.name} gekauft · −${fmt(r.price)} 🪙 · liegt in „Meine Karten“`)}else shopMsg(r)}
+function onShopClick(e){const b=e.target.closest("[data-shop]");
+if(b){const a=b.dataset.shop;if(a==="buy"){shopDoBuy(+b.dataset.i,shopCur(state).day)}
+else if(a==="refresh"){const cost=shopCost(shopCur(state).ref);if(state.coins<cost){disarm();toast(`Nicht genug Coins – du brauchst 🪙 ${fmt(cost)}`);renderShop();return}
+if(armed!=="shopref"){arm("shopref",renderShop);return}disarm();const r=shopRefresh();if(r.ok)toast(`Neue Karten im Shop · −${fmt(r.cost)} 🪙`);else shopMsg(r)}return}
+const t=e.target.closest(".shcard");if(t)shopDetail(+t.dataset.i)}
+function initShop(){$("shopContent").addEventListener("click",onShopClick);
+$("modal").addEventListener("click",e=>{const b=e.target.closest('[data-act="shopbuy"]');if(b)shopDoBuy(+b.dataset.i,b.dataset.day)});
+setInterval(()=>{if(curView!=="shop"||!state)return;if(shopShown!==shopDay())renderShop();else{const el=$("shopLeft");if(el)el.textContent=shopLeftTxt()}},30000)}
 /* ---------- Start ---------- */
 function initV18(){
 $("modal").addEventListener("click",e=>{if(e.target.id==="modal"){closeModal();return}const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;
@@ -834,6 +918,7 @@ $("packOpenContent").addEventListener("click",e=>{const c=e.target.closest(".pca
 $("invGrid").addEventListener("click",e=>{const t=e.target.closest("[data-cid]");if(t)openInv(t.dataset.cid)});
 $("dupBtn").onclick=openDupConfirm;
 $("draftContent").addEventListener("click",onDraftClick);
+initShop();
 initHome();
 $("adminLink").onclick=e=>{e.preventDefault();openPin()};
 $("plSort").onchange=e=>{plSort=e.target.value;renderPlayers()};
