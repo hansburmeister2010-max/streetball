@@ -226,6 +226,76 @@ footer a{color:#8b8a96}
 .shbuy{width:100%;margin-top:2px}
 .shdet .card.imagecard{max-width:220px;margin:0 auto}
 .shdet{max-height:82vh;overflow:auto}
+/* ===== V2.4 · Gems · Battle Pass · Kosmetik ===== */
+.gem{width:16px;height:16px;vertical-align:-3px}
+.gemchip{display:inline-flex;align-items:center;gap:5px;background:#0d1a22;border:1px solid #1f6f86;border-radius:30px;padding:6px 11px;color:#4de1ff;font-weight:900;font-size:15px;margin-bottom:6px;margin-left:4px}
+.gemchip.off{display:none}
+.bplv{display:flex;align-items:baseline;gap:6px;font-size:15px;margin-bottom:6px}.bplv b{font-size:20px}.grow{flex:1}
+.bpbar{height:11px;margin-bottom:12px}
+.bppasses{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bppass{display:flex;flex-direction:column;gap:6px;border:1px solid #7a3f14;border-radius:14px;padding:10px;background:#16110c}
+.bppass.prem{border-color:#e8bd55;background:linear-gradient(160deg,#2a1d08,#16110c)}
+.bppass b{font-size:15px}.bppass small{font-size:11px;line-height:1.3}.bppass button{width:100%}
+.bppass .poor{opacity:.55}.bpown{color:#6ed08a;font-weight:800;font-size:13px}
+.bphd{display:grid;grid-template-columns:36px 1fr 1fr;gap:6px;margin:14px 0 6px;font-size:11px;font-weight:900;color:var(--gold);letter-spacing:.08em;text-transform:uppercase}.bphd span{text-align:center}
+.bplist{display:flex;flex-direction:column;gap:6px}
+.bprow{display:grid;grid-template-columns:36px 1fr 1fr;gap:6px;align-items:stretch}
+.bpn{display:grid;place-items:center;border-radius:10px;background:#1b120b;border:1px solid #3a2a1a;font-weight:900;color:var(--muted)}
+.bprow.reached .bpn{background:var(--gold);color:#17130b;border-color:var(--gold)}
+.bpcell{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:4px;padding:6px 4px;border-radius:10px;border:1px solid #3a2a1a;background:#14100c;text-align:center;min-height:84px}
+.bpcell.prem{background:linear-gradient(160deg,#241a08,#14100c);border-color:#5a4416}
+.bpcell.lock,.bpcell.lockp{opacity:.62}.bpcell.done{opacity:.55}
+.bpcell.ready{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset;opacity:1}
+.bpg{display:flex;align-items:center;gap:4px;font-size:15px;color:#4de1ff}.bpg .gem{width:20px;height:20px}
+.bpc{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0;max-width:100%}.bpc small{font-size:10.5px;line-height:1.15;font-weight:700;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.bpc .cbn{width:56px}
+.bpst{font-size:10.5px;color:var(--muted)}.bpcell.done .bpst{color:#6ed08a}
+.bpbtn{padding:5px 8px;font-size:12px;min-height:0;width:100%}
+.cfr{display:inline-grid;place-items:center;width:var(--s);height:var(--s);border-radius:50%;padding:calc(var(--s)*.08);box-sizing:border-box;flex:none}
+.cfi{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:#14110e;font-size:calc(var(--s)*.4);overflow:hidden}
+.cf-silver{background:conic-gradient(#f2f5f8,#8d96a0,#fafbfc,#79838d,#f2f5f8);box-shadow:0 0 6px #ffffff44}
+.cf-blue{background:conic-gradient(#0a2a6e,#2f7bff,#0a2a6e,#1d4fd0,#0a2a6e);box-shadow:0 0 9px #2f7bff88}
+.cf-purple{background:conic-gradient(#2a0a4a,#8a3dff,#2a0a4a,#5a1fb0,#2a0a4a);box-shadow:0 0 9px #8a3dff77}
+.cf-gold{background:conic-gradient(#ffe08a,#b8860b,#fff0b0,#9a6a05,#ffe08a);box-shadow:0 0 0 2px #7a5a10,0 0 11px #ffd35a88}
+.cbn{position:relative;width:100%;border-radius:10px;overflow:hidden;border:1px solid #ffffff22}.cbn svg{position:absolute;inset:0;width:100%;height:100%}
+.cb-frozen{background:linear-gradient(135deg,#06163a,#16407a)}
+.cb-fire{background:linear-gradient(0deg,#ff6a00,#b01800 55%,#3a0500)}
+.cb-royal{background:linear-gradient(135deg,#050505,#1f1808)}
+.cb-storm{background:linear-gradient(160deg,#061236,#0a2a55)}
+.cb-autumn{background:linear-gradient(135deg,#0f1c10,#2e1a08)}
+.cb-midnight{background:linear-gradient(#020309,#070b1d)}
+.cb-emerald{background:linear-gradient(135deg,#03251a,#0b4a30)}
+.cb-champ{background:linear-gradient(#150f03,#3a2a06)}
+.cbd{flex:none}
+.cth{display:inline-grid;place-items:center;width:var(--s);height:var(--s);border-radius:50%;border:2px solid;font-weight:900;font-size:calc(var(--s)*.38);flex:none}
+.ctt{display:inline-block;border:1px solid;border-radius:8px;padding:3px 8px;font-weight:900;font-size:12px;font-style:italic;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:#0d0b09}
+.costabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.costabs button small{opacity:.7}
+.cosgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:700px){.cosgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.costile{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;padding:10px 8px;border-radius:14px;border:1px solid #7a3f14;background:linear-gradient(160deg,#25160c,#12100f 70%);min-width:0}
+.costile.locked .cosvis{opacity:.4;filter:grayscale(.7)}.costile.locked{border-color:#3a2a1a}
+.cosvis{min-height:64px;width:100%;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.cosname{font-size:14px;overflow:hidden;text-overflow:ellipsis;max-width:100%;white-space:nowrap}.cosrar{font-size:11px;font-weight:800}
+.costile small{font-size:11px;line-height:1.25}.cosst{font-size:11px;font-weight:800;color:var(--muted);margin-top:2px}.costile.owned .cosst{color:#6ed08a}
+.csoon{text-align:center}.csbadge{display:inline-block;margin-top:6px;background:var(--gold);color:#17130b;font-weight:900;letter-spacing:.12em;border-radius:10px;padding:8px 18px}
+.costile.soon{opacity:.9}
+/* ===== V2.5 · Profil-Anzeige ===== */
+.pcard{border:1px solid #7a3f14;border-radius:18px;overflow:hidden;margin:16px 0;background:#16110c;color:var(--pt,#fff);position:relative}
+.pcard.tap{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.pcard .cbn{border-radius:0;border:0}
+.pcrow{display:flex;gap:14px;align-items:center;padding:12px 14px}
+.pcard .pname{color:var(--pt,#fff)}
+.pcard .plv{color:inherit}.pcard .plv b{color:var(--pa,var(--white));}
+.pcard .plv b{color:var(--pa,#fff)}
+.pcard .pav{border-color:var(--pa,var(--gold));color:var(--pa,var(--gold))}
+.ptitle{font-size:12px;font-weight:900;font-style:italic;color:var(--pa,var(--gold));margin-top:1px}
+.pbadges{display:flex;gap:6px;padding:0 14px 12px;flex-wrap:wrap}
+.phint{font-size:11px;opacity:.6;text-align:right;padding:0 14px 8px;margin-top:-6px}
+.costile.equipped{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.eqbtn{width:100%;font-size:12px;padding:7px 6px;min-height:0;margin-top:4px}
+.bpxp{margin-top:10px;font-size:12.5px}.bpxp summary{cursor:pointer;color:var(--gold);font-weight:800}.bpxp p{margin:6px 0 0;line-height:1.6}
+.pcard .cfi{color:#fff}
+.pcard .pav{background:#1b120b}
 </style></head><body><svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true" focusable="false"><defs>
 <linearGradient id="gBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a3fd6"/><stop offset=".42" stop-color="#08124a"/><stop offset="1" stop-color="#02030d"/></linearGradient>
 <radialGradient id="gHalo" cx=".58" cy=".36" r=".55"><stop offset="0" stop-color="#3c68ff" stop-opacity=".6"/><stop offset="1" stop-color="#3c68ff" stop-opacity="0"/></radialGradient>
@@ -258,7 +328,7 @@ footer a{color:#8b8a96}
 </g>
 </defs></svg>
 <div class="app">
-<header class="top"><div class="brand"><div class="logo">🏀</div><div><h1>STREETBALL ULTIMATE TEAM</h1><small>YOUR COURT. YOUR LEGACY.</small></div></div><div class="meta"><div class="coinchip off" id="coinChip" title="Dein Coin-Guthaben">🪙 <b id="coinVal">–</b></div><br><button class="secondary off" id="profBtn" onclick="showProfiles()" aria-label="Profil wechseln"></button></div></header>
+<header class="top"><div class="brand"><div class="logo">🏀</div><div><h1>STREETBALL ULTIMATE TEAM</h1><small>YOUR COURT. YOUR LEGACY.</small></div></div><div class="meta"><div class="coinchip off" id="coinChip" title="Dein Coin-Guthaben">🪙 <b id="coinVal">–</b></div><div class="gemchip off" id="gemChip" title="Deine Gems"><svg class="gem" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z" fill="#2fd3ff" stroke="#bff3ff" stroke-width="1.2" stroke-linejoin="round"/><path d="M2 9h20M9 3l-2 6 5 12 5-12-2-6" fill="none" stroke="#e9fcff" stroke-width=".9" opacity=".8"/></svg> <b id="gemVal">0</b></div><br><button class="secondary off" id="profBtn" onclick="showProfiles()" aria-label="Profil wechseln"></button></div></header>
 <div class="notice" id="storeWarn" hidden style="margin:10px 0">⚠ Dein Browser erlaubt kein dauerhaftes Speichern (z. B. privater Modus). Der Spielstand geht beim Schließen der Seite verloren.</div>
 <nav class="nav off" id="mainNav"><button class="active" data-view="players">Spieler</button><button data-view="packs">Packs</button><button data-view="inventory">Inventar</button><button data-view="draft">Draft</button><button data-view="collection">Kartensammlung</button><button data-view="botliga">Bot-Liga</button><button data-view="ranking">Rangliste</button><button data-view="types">Kartentypen</button></nav>
 <main>
@@ -288,8 +358,11 @@ footer a{color:#8b8a96}
 <section id="settings" class="view hidden"><div class="head"><h3>Einstellungen</h3><p>Profil, Admin und Info</p></div><div id="settingsContent"></div></section>
 <section id="draft" class="view hidden"><div class="head"><h3>Draft</h3><p>Stelle ein 5er-Team zusammen und gewinne bis zu 5 Spiele in Folge</p></div><div id="draftContent"></div></section>
 <section id="shop" class="view hidden"><div class="head"><h3>Kartenshop</h3><p>Jeden Tag 5 Karten zum Direktkauf – für alle gleich</p></div><div id="shopContent"></div></section>
+<section id="bp" class="view hidden"><div class="head"><h3>Battle Pass</h3><p>Sammle Battle-Pass-XP und hol dir jeden Monat neue Belohnungen</p></div><div id="bpContent"></div></section>
+<section id="cosinv" class="view hidden"><div class="head"><h3>Profil anpassen</h3><p>Rüste Titel, Rahmen, Banner, Abzeichen &amp; Themes aus</p></div><div id="cosContent"></div></section>
+<section id="cosshop" class="view hidden"><div class="head"><h3>Kosmetik-Shop</h3></div><div id="cosShopContent"></div></section>
 <section id="admin" class="view hidden"><button class="secondary" onclick="show('packs')">← Packs</button><div class="head"><h3>Admin · Zieh-Wahrscheinlichkeiten</h3><p>Chancen pro GES-Bereich für den Standard-Pack</p></div><div id="adminContent"></div></section>
-</main><footer><span>STREETBALL ULTIMATE TEAM · VERSION 2.3 · <a href="#" id="adminLink">Admin</a></span><span>Eine Liga. Ein Court. Eure Geschichte.</span></footer></div>
+</main><footer><span>STREETBALL ULTIMATE TEAM · VERSION 2.7 · <a href="#" id="adminLink">Admin</a></span><span>Eine Liga. Ein Court. Eure Geschichte.</span></footer></div>
 <nav class="bnav off" id="bnav" aria-label="Hauptmenü"><button data-view="home"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30L32 10l24 20M14 26v28h12V38h12v16h12V26"/></svg><span>Start</span></button><button data-view="packs" data-also="packs packOpen shop"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="6" width="36" height="52" rx="4"/><path d="M14 14h36M14 50h36"/><circle cx="32" cy="32" r="9"/><path d="M23 32h18M32 23v18"/></svg><span>Packs</span></button><button data-view="draft"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="10" width="36" height="46" rx="3"/><path d="M26 10V5h12v5M22 24l8 8m0-8l-8 8"/><circle cx="41" cy="43" r="3.5"/><path d="M24 46c9 0 13-6 15-13"/></svg><span>Draft</span></button><button data-view="inventory" data-also="inventory collection cardDetail compare types"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="14" width="26" height="38" rx="3"/><rect x="28" y="10" width="26" height="38" rx="3" transform="rotate(8 41 29)"/></svg><span>Sammlung</span></button></nav><div id="overlay" aria-live="polite"></div><div id="modal"></div><div id="toast" role="status"></div>
 <script>
 const lsSafeGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
@@ -379,8 +452,8 @@ if(!list.length)return "";
 return `<div class="set"><div class="sethead"><h4>${k.label}</h4><span class="muted">${k.sub} · ${list.length} ${list.length===1?"Karte":"Karten"}</span></div><div class="cards">${list.map(cardTile).join("")}</div></div>`}).join("");
 document.getElementById("collectionList").innerHTML=html||`<p class="muted">Keine Karten gefunden.</p>`;
 }
-const navFor={profile:"players",cardDetail:"collection",compare:"collection",packOpen:"packs",shop:"packs",admin:"packs"};
-function show(id){document.querySelectorAll(".view").forEach(x=>x.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");const nv=navFor[id]||id;document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===nv));document.querySelectorAll(".bnav button").forEach(b=>b.classList.toggle("active",(b.dataset.also||b.dataset.view).split(" ").includes(nv)));curView=id;if(typeof state!=="undefined"&&state){if(id==="packs")renderPacks();else if(id==="inventory")renderInventory();else if(id==="packOpen")renderPackOpen();else if(id==="admin")renderAdmin();else if(id==="draft")renderDraft();else if(id==="home")renderHome();else if(id==="stats")renderStats();else if(id==="settings")renderSettings();else if(id==="shop")renderShop()}window.scrollTo(0,0)}
+const navFor={profile:"players",cardDetail:"collection",compare:"collection",packOpen:"packs",shop:"packs",bp:"home",cosinv:"home",cosshop:"home",admin:"packs"};
+function show(id){document.querySelectorAll(".view").forEach(x=>x.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");const nv=navFor[id]||id;document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===nv));document.querySelectorAll(".bnav button").forEach(b=>b.classList.toggle("active",(b.dataset.also||b.dataset.view).split(" ").includes(nv)));curView=id;if(typeof state!=="undefined"&&state){if(id==="packs")renderPacks();else if(id==="inventory")renderInventory();else if(id==="packOpen")renderPackOpen();else if(id==="admin")renderAdmin();else if(id==="draft")renderDraft();else if(id==="home")renderHome();else if(id==="stats")renderStats();else if(id==="settings")renderSettings();else if(id==="shop")renderShop();else if(id==="bp")renderBp();else if(id==="cosinv")renderCos();else if(id==="cosshop")renderCosShop()}window.scrollTo(0,0)}
 document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>show(b.dataset.view));
 
 function openPlayer(n){let p=ALL.find(x=>x.name===n);let saved=p.bot?p.pos:(lsSafeGet("sut_pos_"+n)||p.pos);let owned=cards.filter(c=>c.name===n);let opts=["Slasher","Shooter","Playmaker","Defender","Center","Allrounder","Point Guard","Shooting Guard","Small Forward","Power Forward"];document.getElementById("profileContent").innerHTML=`<div class="panel detail"><div><div class="avatar" style="width:85px;height:85px;font-size:30px">${p.name[0]}</div><h2>${p.name}${p.bot?' <span class="botbadge">BOT</span>':""}</h2>${p.bot?`<div class="position-edit"><span>Position: <b>${p.pos}</b> (fest)</span></div>`:`<div class="position-edit"><label for="pos_${n}">Aktuelle Position:</label><select id="pos_${n}" onchange="savePosition('${n}',this.value)">${opts.map(o=>`<option ${o===saved?'selected':''}>${o}</option>`).join("")}</select></div>`}<div class="count">${p.ges}</div>GES · ${p.bot?"Bot Liga":"The Beginning"}</div><div><h3>Attribute</h3><table class="table">${attrs.map((a,i)=>`<tr><td>${a}</td><td><b>${p.s[i]}</b></td></tr>`).join("")}</table><h3 style="margin-top:24px">Bisherige Karten (${owned.length})</h3>${owned.length?`<div class="profile-cards">${owned.map(cardTile).join("")}</div>`:`<p class="muted">Noch keine Karte vorhanden.</p>`}${p.bot?"":`<p class="notice" style="margin-top:16px">Die Position kann hier jederzeit geändert werden – zum Beispiel passend zum neuen Monat. Die Änderung wird auf diesem Gerät gespeichert.</p>`}</div></div>`;setProfileBack(!!p.bot);show("profile")}
@@ -432,7 +505,7 @@ switch(mode){case"ges_asc":return(a,b)=>a.ges-b.ges||nm(a,b)||ty(a,b);case"name_
 const mem={};let storageOK=true;
 function lsGet(k){if(k in mem)return mem[k];try{return localStorage.getItem(k)}catch(e){storageOK=false;return null}}
 function lsSet(k,v){try{localStorage.setItem(k,v);delete mem[k];return true}catch(e){storageOK=false;mem[k]=v;return false}}
-function freshState(){return{v:1,coins:START_COINS,nextUid:1,inv:[],pending:null,xp:0,seen:[],shop:null,draft:null,dlast:null,dstats:{n:0,w:[0,0,0,0,0,0],paid:0,earned:0},stats:{bought:0,opened:0,kept:0,sold:0,soldCoins:0,spent:0}}}
+function freshState(){return{v:1,coins:START_COINS,nextUid:1,inv:[],pending:null,xp:0,seen:[],shop:null,gems:0,bp:null,cos:[],eq:{title:null,frame:null,banner:null,badges:[],theme:null},draft:null,dlast:null,dstats:{n:0,w:[0,0,0,0,0,0],paid:0,earned:0},stats:{bought:0,opened:0,kept:0,sold:0,soldCoins:0,spent:0}}}
 function loadState(){
 const raw=lsGet(SAVE_KEY);
 if(raw===null){const s=freshState();lsSet(SAVE_KEY,JSON.stringify(s));return s}
@@ -442,7 +515,7 @@ const seen=new Set();s.inv=(Array.isArray(o.inv)?o.inv:[]).filter(x=>x&&typeof x
 s.nextUid=Math.max(Number.isInteger(o.nextUid)?o.nextUid:1,1,...s.inv.map(x=>x.uid+1));
 Object.keys(s.stats).forEach(k=>{const v=o.stats?+o.stats[k]:NaN;if(Number.isFinite(v)&&v>=0)s.stats[k]=Math.floor(v)});
 const p=o.pending;if(p&&Array.isArray(p.cards)&&p.cards.length&&p.cards.every(c=>c&&cardMap.has(c.cid)))s.pending={pid:String(p.pid||Date.now()),anim:!!p.anim,cards:p.cards.map(c=>c.st==="sold"?{cid:c.cid,st:"sold",price:Math.max(0,Math.floor(+c.price)||0)}:{cid:c.cid,st:"open"})};
-s.xp=Number.isFinite(+o.xp)?Math.max(0,Math.floor(+o.xp)):0;s.seen=[...new Set([...(Array.isArray(o.seen)?o.seen:[]).filter(okCid),...s.inv.map(x=>x.cid)])];s.draft=sanDraft(o.draft);s.dlast=sanLast(o.dlast);sanDStats(o.dstats,s.dstats);s.shop=shopSan(o.shop);
+s.xp=Number.isFinite(+o.xp)?Math.max(0,Math.floor(+o.xp)):0;s.seen=[...new Set([...(Array.isArray(o.seen)?o.seen:[]).filter(okCid),...s.inv.map(x=>x.cid)])];s.draft=sanDraft(o.draft);s.dlast=sanLast(o.dlast);sanDStats(o.dstats,s.dstats);s.shop=shopSan(o.shop);s.gems=Number.isFinite(+o.gems)?Math.max(0,Math.floor(+o.gems)):0;s.bp=bpSan(o.bp);s.cos=cosSan(o.cos);s.eq=eqSan(o.eq,s.cos);
 return s}catch(e){lsSet(SAVE_KEY+"_defekt_"+Date.now(),raw);const s=freshState();lsSet(SAVE_KEY,JSON.stringify(s));return s}}
 let state=null,curView="players",armed=null,armTimer=null,lastResult=null,animating=false,curModal=null;
 function tx(fn){state=loadState();const r=fn(state);state.coins=Math.max(0,state.coins);if(!lsSet(SAVE_KEY,JSON.stringify(state)))$("storeWarn").hidden=false;updateUI();flushXp();return r}
@@ -491,9 +564,9 @@ const pct=n=>(Math.round(n*10)/10).toString().replace(".",",")+" %";
 const tierCls=g=>g>=90?"g2":g>=85?"g1":"g0";
 
 /* ---------- UI-Update ---------- */
-function updateUI(){if(!state)return;
+function updateUI(){if(!state)return;{const gv=$("gemVal");if(gv)gv.textContent=fmt(state.gems||0)}
 const v=$("coinVal"),t=fmt(state.coins);if(v.textContent!==t){const was=v.textContent!=="–";v.textContent=t;if(was){const c=$("coinChip");c.classList.remove("bump");void c.offsetWidth;c.classList.add("bump")}}
-if(curView==="packs")renderPacks();else if(curView==="inventory")renderInventory();else if(curView==="packOpen")renderPackOpen();else if(curView==="draft")renderDraft();else if(curView==="home")renderHome();else if(curView==="stats")renderStats();else if(curView==="settings")renderSettings();else if(curView==="shop")renderShop()}
+if(curView==="packs")renderPacks();else if(curView==="inventory")renderInventory();else if(curView==="packOpen")renderPackOpen();else if(curView==="draft")renderDraft();else if(curView==="home")renderHome();else if(curView==="stats")renderStats();else if(curView==="settings")renderSettings();else if(curView==="shop")renderShop();else if(curView==="bp")renderBp();else if(curView==="cosinv")renderCos()}
 
 /* ---------- Spieler / Bot-Liga Listen ---------- */
 let plSort="std",botSort="ges_desc";
@@ -614,11 +687,11 @@ $("profList").innerHTML=P.list.length?P.list.map(p=>{const s=profSummary(p);retu
 const full=P.list.length>=MAX_PROFILES;$("profNew").hidden=full;$("profFull").hidden=!full;$("profMigrate").hidden=!(P.list.length===0&&legacy);$("profMsg").textContent=""}
 function showProfiles(){animTimers.forEach(clearTimeout);animTimers=[];animating=false;const ov=$("overlay");ov.className="";ov.innerHTML="";closeModal();
 state=null;activeProfile=null;SAVE_KEY=LEGACY_SAVE_KEY;lastResult=null;
-$("mainNav").classList.add("off");$("bnav").classList.add("off");$("coinChip").classList.add("off");$("profBtn").classList.add("off");$("coinVal").textContent="–";
+$("mainNav").classList.add("off");$("bnav").classList.add("off");$("coinChip").classList.add("off");$("gemChip").classList.add("off");$("profBtn").classList.add("off");$("coinVal").textContent="–";
 renderProfiles();show("profiles")}
 function startProfile(p){activeProfile=p;SAVE_KEY=profKey(p.id);closeModal();disarm();lastResult=null;animating=false;dSel=null;dLast=null;
 state=loadState();
-$("coinVal").textContent="–";$("mainNav").classList.remove("off");$("bnav").classList.remove("off");$("coinChip").classList.remove("off");const b=$("profBtn");b.classList.remove("off");b.textContent="👤 "+p.name+" · Profil wechseln";
+$("coinVal").textContent="–";$("mainNav").classList.remove("off");$("bnav").classList.remove("off");$("coinChip").classList.remove("off");$("gemChip").classList.remove("off");const b=$("profBtn");b.classList.remove("off");b.textContent="👤 "+p.name+" · Profil wechseln";
 if(!storageOK)$("storeWarn").hidden=false;
 updateUI();if(state.pending)show("packOpen");else show("home")}
 function enterProfile(id){const p=loadProfiles().list.find(x=>x.id===id);if(!p)return;if(p.pin)openProfilePin(p);else startProfile(p)}
@@ -789,7 +862,7 @@ const xpNeed=L=>Math.round(100*(1+.25*(L-1)));                                  
 const lvlReward=L=>100+(L%5===0?150:0)+(L%10===0?250:0);                         /* Coins beim Erreichen von Level L */
 function levelInfo(xp){let L=1,r=Math.max(0,Math.floor(+xp||0));while(L<MAX_LEVEL&&r>=xpNeed(L)){r-=xpNeed(L);L++}return{level:L,cur:L>=MAX_LEVEL?0:r,need:L>=MAX_LEVEL?0:xpNeed(L)}}
 let xpNews=[];
-function addXp(s,n){n=Math.floor(n);if(!(n>0))return;const a=levelInfo(s.xp).level;s.xp+=n;const b=levelInfo(s.xp).level;xpNews.push({n});
+function addXp(s,n){n=Math.floor(n);if(!(n>0))return;bpAddXp(s,n);const a=levelInfo(s.xp).level;s.xp+=n;const b=levelInfo(s.xp).level;xpNews.push({n});
 for(let L=a+1;L<=b;L++){const c=lvlReward(L);s.coins+=c;xpNews.push({lvl:L,coins:c})}}
 function flushXp(){if(!xpNews.length)return;const xp=xpNews.filter(x=>x.n).reduce((a,x)=>a+x.n,0),lv=xpNews.filter(x=>x.lvl);xpNews=[];
 if(lv.length)setTimeout(()=>toast(`⭐ Level ${lv[lv.length-1].lvl} erreicht! +${fmt(lv.reduce((a,x)=>a+x.coins,0))} 🪙`),700)}
@@ -808,6 +881,9 @@ compare:'<path d="M12 22h36M40 12l10 10-10 10M52 42H16M24 32l-10 10 10 10"/>',
 stats:'<path d="M12 52V34h10v18zM27 52V22h10v30zM42 52V10h10v42z"/>',
 gear:'<circle cx="32" cy="32" r="9"/><path d="M32 6v8M32 50v8M6 32h8M50 32h8M13.6 13.6l5.7 5.7M44.7 44.7l5.7 5.7M13.6 50.4l5.7-5.7M44.7 19.3l5.7-5.7"/>',
 shop:'<path d="M10 24h44l-4-14H14zM14 24v30h36V24M26 54V38h12v16"/><path d="M10 24c0 6 6 8 11 6 3 4 8 4 11 0 3 4 8 4 11 0 5 2 11 0 11-6"/>',
+bp:'<path d="M12 6h40v52H12z"/><path d="M20 18h24M20 28h24M20 38h12"/><circle cx="44" cy="46" r="6"/>',
+cos:'<circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="11"/>',
+gem:'<path d="M18 8h28l12 16-26 32L6 24z"/><path d="M6 24h52M24 8l-6 16 14 32 14-32-6-16"/>',
 home:'<path d="M8 30L32 10l24 20M14 26v28h12V38h12v16h12V26"/>'};
 const icon=n=>`<svg viewBox="0 0 64 64" aria-hidden="true">${ICONS[n]}</svg>`;
 const HOOP=`<svg class="hoop" viewBox="0 0 240 190" aria-hidden="true"><defs><linearGradient id="hbB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b6258" stop-opacity=".55"/><stop offset="1" stop-color="#2a2420" stop-opacity=".25"/></linearGradient></defs>
@@ -819,16 +895,17 @@ const HOOP=`<svg class="hoop" viewBox="0 0 240 190" aria-hidden="true"><defs><li
 const trow=(go,ic,t,sub,badge)=>`<button class="tile" data-go="${go}">${icon(ic)}<span class="tt"><b>${t}</b><small>${sub}</small></span>${badge?`<span class="tbadge">${badge}</span>`:""}<span class="chev">›</span></button>`;
 function renderHome(){const s=state;if(!s||!activeProfile)return;const li=levelInfo(s.xp),pct=li.need?Math.round(li.cur/li.need*100):100,nm=activeProfile.name,inv=s.inv.length,open=!!s.pending,dr=!!s.draft;
 $("homeContent").innerHTML=`<div class="hero2"><div class="hero2t"><div class="h1">STREETBALL</div><div class="h2">ULTIMATE TEAM</div><div class="hline"></div></div>${HOOP}</div>
-<div class="pbar"><div class="pav">${esc(nm.charAt(0).toUpperCase())}</div><div class="pinfo"><div class="pname">${esc(nm)}</div><div class="plv"><b>Lv. ${li.level}</b><span class="xpb"><i style="width:${pct}%"></i></span><span class="xpt">${li.need?fmt(li.cur)+" / "+fmt(li.need)+" XP":"MAX"}</span></div></div></div>
+${profCard(s,nm,li,pct)}
 <button class="tile wide" data-go="${open?"packOpen":"packs"}">${icon("pack")}<span class="tt"><b>PACKS</b><small>${open?"Du hast noch ein offenes Pack!":"Öffne Packs und entdecke neue Karten!"}</small></span>${open?`<span class="tbadge">OFFEN</span>`:`<span class="tprice">🪙 ${fmt(PACK_PRICE)}</span>`}<span class="chev">›</span></button>
-<button class="tile wide" style="min-height:84px" data-go="shop">${icon("shop")}<span class="tt"><b>KARTENSHOP</b><small>Täglich 5 Karten direkt kaufen</small></span><span class="chev">›</span></button>
+<button class="tile wide" style="min-height:84px" data-go="bp">${icon("bp")}<span class="tt"><b>BATTLE PASS</b><small>Monatliche Belohnungen &amp; Gems</small></span>${bpReadyBadge()}<span class="chev">›</span></button>
 <div class="tgrid">
 <button class="tile" data-go="inventory">${icon("cards")}<span class="tt"><b>MEINE KARTEN</b><small>${inv} ${inv===1?"Karte":"Karten"} im Inventar</small></span></button>
 <button class="tile" data-go="collection">${icon("types")}<span class="tt"><b>KOLLEKTIONEN</b><small>TOTY, Autumn, IF &amp; mehr</small></span></button>
 <button class="tile" data-go="draft">${icon("draft")}<span class="tt"><b>DRAFT</b><small>${dr?"Läuft – weitermachen!":"Stelle dein Team zusammen"}</small></span>${dr?`<span class="tbadge">LÄUFT</span>`:""}</button>
 <button class="tile" data-go="players">${icon("people")}<span class="tt"><b>SPIELER</b><small>Die Crew und ihre Werte</small></span></button>
 </div>
-<div class="rows">${trow("ranking","trophy","RANGLISTE","Sieh, wo ihr steht!")}${trow("botliga","bot","BOT-LIGA","50 fiktive KI-Spieler")}${trow("compare","compare","KARTENVERGLEICH","Zwei Karten gegenüberstellen")}${trow("stats","stats","STATISTIKEN","Level, Sammlung &amp; Draft-Bilanz")}${trow("settings","gear","EINSTELLUNGEN","Profil &amp; Admin")}</div>
+<button class="tile wide" style="min-height:84px" data-go="shop">${icon("shop")}<span class="tt"><b>KARTENSHOP</b><small>Täglich 5 Karten direkt kaufen</small></span><span class="chev">›</span></button>
+<div class="rows">${trow("ranking","trophy","RANGLISTE","Sieh, wo ihr steht!")}${trow("botliga","bot","BOT-LIGA","50 fiktive KI-Spieler")}${trow("compare","compare","KARTENVERGLEICH","Zwei Karten gegenüberstellen")}${trow("cosinv","cos","PROFIL ANPASSEN","Titel, Rahmen, Banner &amp; mehr")}${trow("cosshop","gem","KOSMETIK-SHOP","Bald verfügbar")}${trow("stats","stats","STATISTIKEN","Level, Sammlung &amp; Draft-Bilanz")}${trow("settings","gear","EINSTELLUNGEN","Profil &amp; Admin")}</div>
 <p class="muted" style="text-align:center;margin:14px 0 0">Bald: Tauschen · weitere Kartentypen</p>`}
 
 /* ---------- Statistiken ---------- */
@@ -846,7 +923,7 @@ ${nx?`<p class="muted">Noch <b>${fmt(li.need-li.cur)} XP</b> bis Level ${nx} · 
 function renderSettings(){const s=state;if(!s||!activeProfile)return;
 $("settingsContent").innerHTML=`<div class="panel"><div class="kicker">PROFIL</div><p style="margin:8px 0">Angemeldet als <b>${esc(activeProfile.name)}</b>${activeProfile.pin?" 🔒":""}</p><div class="actions" style="margin-top:0"><button class="primary" onclick="showProfiles()">Profil wechseln</button></div></div>
 <div class="panel" style="margin-top:14px"><div class="kicker">ADMIN</div><p class="muted">Ziehwahrscheinlichkeiten der Packs einstellen (PIN nötig).</p><div class="actions" style="margin-top:0"><button class="secondary" onclick="openPin()">Admin öffnen</button></div></div>
-<div class="panel" style="margin-top:14px"><div class="kicker">INFO</div><p class="muted" style="line-height:1.55">Streetball Ultimate Team · Version 2.3<br>Dein Spielstand liegt in diesem Browser und gehört zu diesem Link. Wenn du den Browser-Speicher löschst oder einen anderen Link benutzt, startest du von vorn.</p></div>`}
+<div class="panel" style="margin-top:14px"><div class="kicker">INFO</div><p class="muted" style="line-height:1.55">Streetball Ultimate Team · Version 2.7<br>Dein Spielstand liegt in diesem Browser und gehört zu diesem Link. Wenn du den Browser-Speicher löschst oder einen anderen Link benutzt, startest du von vorn.</p></div>`}
 
 function initHome(){$("homeContent").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;const g=b.dataset.go;if(g==="compare")openCompare();else show(g)});
 document.querySelectorAll(".bnav button").forEach(b=>b.onclick=()=>show(b.dataset.view))}
@@ -911,6 +988,142 @@ const t=e.target.closest(".shcard");if(t)shopDetail(+t.dataset.i)}
 function initShop(){$("shopContent").addEventListener("click",onShopClick);
 $("modal").addEventListener("click",e=>{const b=e.target.closest('[data-act="shopbuy"]');if(b)shopDoBuy(+b.dataset.i,b.dataset.day)});
 setInterval(()=>{if(curView!=="shop"||!state)return;if(shopShown!==shopDay())renderShop();else{const el=$("shopLeft");if(el)el.textContent=shopLeftTxt()}},30000)}
+/* ===================== V2.4 · Gems · Battle Pass · Kosmetik ===================== */
+/* --- Zentrale Einstellungen --- */
+const BP_LEVELS=20,BP_XP_LEVEL=500,BP_XP_MULT=2,BP_PRICE={std:0,prem:50000};   /* BP-XP = normale XP-Ereignisse × BP_XP_MULT */
+const MONTHS=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
+const GEM_SVG='<svg class="gem" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z" fill="#2fd3ff" stroke="#bff3ff" stroke-width="1.2" stroke-linejoin="round"/><path d="M2 9h20M9 3l-2 6 5 12 5-12-2-6" fill="none" stroke="#e9fcff" stroke-width=".9" opacity=".8"/></svg>';
+const gemTxt=n=>GEM_SVG+" "+fmt(n);
+const RAR={c:{n:"Einfach",col:"#a9b0b8"},r:{n:"Selten",col:"#4db3ff"},e:{n:"Sehr selten",col:"#b46cff"},l:{n:"Exklusiv",col:"#ffb347"}};
+const COS_CATS=[["title","Titel"],["frame","Profilrahmen"],["banner","Profilbanner"],["badge","Abzeichen"],["theme","Profil-Themes"]];
+/* Preise (in Gems) sind für den späteren Kosmetik-Shop vorbereitet. Der Shop ist noch gesperrt, es wird nichts abgezogen. */
+const COS=[
+["title","rookie","Rookie","c","Der Anfang jeder Karriere.",1000],["title","playmaker","Playmaker","c","Du lenkst das Spiel.",1000],["title","collector","The Collector","c","Sammler mit Leidenschaft.",1000],["title","packhunter","Pack Hunter","c","Kein Pack bleibt ungeöffnet.",1000],["title","bucketgetter","Bucket Getter","c","Punkte kommen von allein.",1000],["title","icecold","Ice Cold","c","Kühl, wenn es drauf ankommt.",1000],["title","sharpshooter","Sharpshooter","c","Trifft aus jeder Lage.",1000],
+["title","wall","The Wall","r","Hier kommt keiner durch.",2500],["title","anklebreaker","Ankle Breaker","r","Deine Gegner stolpern.",2500],["title","dunkmachine","Dunk Machine","r","Jeder Angriff endet am Ring.",2500],["title","floorgeneral","Floor General","r","Du führst das Team.",2500],["title","goldenhands","Golden Hands","r","Jeder Ball bleibt kleben.",2500],["title","elitedefender","Elite Defender","r","Verteidigung auf Top-Niveau.",2500],["title","silentkiller","Silent Killer","r","Leise, aber tödlich.",2500],["title","sniper","The Sniper","r","Aus der Distanz unfehlbar.",2500],
+["title","lockdownking","Lockdown King","e","Kein Gegner entkommt dir.",5000],["title","clutchmaster","Clutch Master","e","Der Held der letzten Sekunde.",5000],["title","unstoppable","Unstoppable","e","Nicht zu stoppen.",5000],["title","nomercy","No Mercy","e","Gnadenlos.",5000],["title","courtgeneral","Court General","e","Der Boss auf dem Platz.",5000],["title","professor","The Professor","e","Du siehst das Spiel vor allen.",5000],["title","risinglegend","Rising Legend","e","Auf dem Weg zur Legende.",5000],
+["title","legend","The Legend","l","Eine Legende des Courts.",10000],["title","kingcourt","King of the Court","l","Dir gehört der Platz.",12000],["title","mvp","MVP","l","Der wertvollste Spieler.",8000],
+["frame","silver","Silver Frame","c","Schlichter silberner Metallrahmen mit dezenten Lichtreflexen.",2000],["frame","blue","Electric Blue","r","Dunkelblauer Rahmen mit dezentem elektrischem Leuchten.",4000],["frame","purple","Shadow Purple","e","Dunkelvioletter Rahmen mit mysteriösem Schimmer.",6000],["frame","gold","Royal Gold","l","Edler goldener Rahmen mit verzierten Ecken.",9000],
+["banner","midnight","Midnight","c","Fast schwarz mit dezenten blauen Lichtpunkten.",5000],["banner","autumn","Autumn Court","c","Dunkler Wald mit orangefarbenen Blättern.",5000],["banner","frozen","Frozen Court","r","Eisstrukturen und Schneepartikel in kaltem Blau.",7500],["banner","fire","Firestorm","r","Rot-orangefarbener Verlauf mit Flammen.",7500],["banner","emerald","Emerald","e","Dunkelgrün mit goldenen Verzierungen.",10000],["banner","storm","Electric Storm","e","Dunkelblau mit türkisen Blitzen.",10000],["banner","royal","Royal Arena","l","Schwarz-Gold mit Krone und Metallmuster.",15000],["banner","champ","Championship","l","Trophäe und goldene Lichtstrahlen.",15000],
+["badge","ball","Basketball","c","Der Klassiker.",1500],["badge","hoop","Basketballkorb","c","Treffer ins Netz.",1500],["badge","shield","Schild","r","Für starke Verteidiger.",3000],["badge","bolt","Blitz","r","Schnell wie der Blitz.",3000],["badge","laurel","Lorbeerkranz","r","Zeichen des Siegers.",3000],["badge","glove","Goldener Handschuh","e","Für sichere Hände.",5000],["badge","diamond","Diamant","e","Selten und kostbar.",5000],["badge","crown","Silberne Krone","e","Für echte Anführer.",5000],["badge","trophy","Goldener Pokal","l","Der Preis für Champions.",7500],["badge","star","Flammender Stern","l","Ein Stern in Flammen.",7500],
+["theme","crimson","Dark Crimson","c","Dunkelrot und Schwarz mit kräftigem Kontrast.",6000],["theme","arctic","Arctic Blue","r","Eisblau und Weiß, kühler Look.",9000],["theme","violet","Violet Storm","r","Violett und Schwarz mit dezenten Akzenten.",9000],["theme","emerald","Emerald Night","e","Dunkelgrün und Gold, edler Look.",12000],["theme","gold","Royal Gold","l","Schwarz und Gold mit edlen Akzenten.",18000]
+].map(x=>({id:x[0]+"_"+x[1],cat:x[0],key:x[1],name:x[2],rar:x[3],desc:x[4],price:x[5]}));
+const cosMap=new Map(COS.map(c=>[c.id,c]));
+const cosOk=id=>typeof id==="string"&&cosMap.has(id);
+const THEMES={crimson:{a:"#ff3b4a",b1:"#140406",b2:"#3d0a10"},arctic:{a:"#1a78c2",b1:"#cfe9f7",b2:"#f2fbff"},violet:{a:"#b46cff",b1:"#0c0615",b2:"#2a0f4d"},emerald:{a:"#d4af37",b1:"#03140d",b2:"#0a3a26"},gold:{a:"#e8bd55",b1:"#0a0805",b2:"#2a1d08"}};
+const BADGE_SVG={ball:'<circle cx="24" cy="24" r="18" fill="#e8742a" stroke="#5a2a08" stroke-width="2"/><path d="M6 24h36M24 6v36M11 11c9 6 9 20 0 26M37 11c-9 6-9 20 0 26" fill="none" stroke="#5a2a08" stroke-width="1.8"/>',
+hoop:'<rect x="10" y="5" width="28" height="18" rx="2" fill="#2a2f3a" stroke="#cfd6e0" stroke-width="2"/><rect x="18" y="13" width="12" height="8" fill="none" stroke="#e8742a" stroke-width="1.6"/><ellipse cx="24" cy="27" rx="9" ry="3" fill="none" stroke="#e8742a" stroke-width="2.5"/><path d="M15 28l5 14M33 28l-5 14M24 30v13M18 34h12M19 39h10" fill="none" stroke="#e6e9ee" stroke-width="1.4"/>',
+shield:'<path d="M24 4l16 6v12c0 12-7 19-16 22C15 41 8 34 8 22V10z" fill="#2c6fd6" stroke="#cfe3ff" stroke-width="2"/><path d="M24 10v28M12 20h24" stroke="#cfe3ff" stroke-width="1.6" fill="none" opacity=".7"/>',
+bolt:'<path d="M27 3L10 27h11l-3 18 20-26H26z" fill="#ffd23a" stroke="#8a5a00" stroke-width="2" stroke-linejoin="round"/>',
+laurel:'<path d="M24 42C10 38 6 26 8 14M24 42c14-4 18-16 16-28" fill="none" stroke="#7fcf6a" stroke-width="2.4"/><g fill="#7fcf6a"><ellipse cx="10" cy="18" rx="3" ry="6" transform="rotate(-20 10 18)"/><ellipse cx="9" cy="28" rx="3" ry="6" transform="rotate(-35 9 28)"/><ellipse cx="14" cy="36" rx="3" ry="6" transform="rotate(-55 14 36)"/><ellipse cx="38" cy="18" rx="3" ry="6" transform="rotate(20 38 18)"/><ellipse cx="39" cy="28" rx="3" ry="6" transform="rotate(35 39 28)"/><ellipse cx="34" cy="36" rx="3" ry="6" transform="rotate(55 34 36)"/></g>',
+glove:'<path d="M14 44V28L10 20c-1-3 3-5 5-2l3 5V10c0-3 4-3 4 0v10V8c0-3 4-3 4 0v12V10c0-3 4-3 4 0v12V14c0-3 4-3 4 0v18c0 8-4 12-8 12z" fill="#f2c94c" stroke="#7a5a00" stroke-width="1.8" stroke-linejoin="round"/>',
+diamond:'<path d="M14 8h20l10 12-20 22L4 20z" fill="#37d0ff" stroke="#d9f8ff" stroke-width="2" stroke-linejoin="round"/><path d="M4 20h40M14 8l6 12 4 22 4-22 6-12" fill="none" stroke="#e9fcff" stroke-width="1.4" opacity=".8"/>',
+crown:'<path d="M6 36L4 14l11 10 9-14 9 14 11-10-2 22z" fill="#d7dde5" stroke="#6b7480" stroke-width="2" stroke-linejoin="round"/><rect x="6" y="38" width="36" height="5" rx="1.5" fill="#aeb7c2" stroke="#6b7480" stroke-width="1.6"/>',
+trophy:'<path d="M14 6h20v14a10 10 0 0 1-20 0z" fill="#f2c94c" stroke="#7a5a00" stroke-width="2"/><path d="M14 10H7c0 8 3 11 8 11M34 10h7c0 8-3 11-8 11" fill="none" stroke="#c99a1a" stroke-width="2.4"/><path d="M24 30v8M16 43h16M19 38h10v5H19z" fill="#c99a1a" stroke="#7a5a00" stroke-width="1.6"/>',
+star:'<path d="M24 3l5.5 13H43l-11 8.5 4.5 14L24 30l-12.5 8.5L16 24.5 5 16h13.5z" fill="#ff8a1f" stroke="#ffe08a" stroke-width="2" stroke-linejoin="round"/><path d="M24 16c4 4 5 8 0 13-5-5-4-9 0-13z" fill="#ffd23a"/>'};
+const BANNER_SVG={frozen:'<g fill="#cfeaff"><circle cx="30" cy="14" r="1.6"/><circle cx="90" cy="40" r="1.2"/><circle cx="150" cy="18" r="1.8"/><circle cx="210" cy="50" r="1.3"/><circle cx="260" cy="20" r="1.6"/><circle cx="120" cy="64" r="1.2"/></g><path d="M0 80l26-30 18 30M230 80l30-44 22 44M120 80l18-22 16 22" fill="#8fd0ff" opacity=".28"/>',
+fire:'<path d="M0 80V58c10-14 14 4 24-14 8 16 14-2 26 12 8-10 16 6 26-10 10 14 20 2 30 16 12-16 20 2 32-14 10 12 20 4 30 14 10-12 20 6 32-12 10 12 18 2 30 12 12-10 20 2 30 8v20z" fill="#ffb347" opacity=".55"/><path d="M0 80V68c14-8 22 6 36-6 12 10 24-4 40 8 14-8 26 4 40-6 14 8 26-2 40 6 14-8 26 4 40-4 14 8 26-2 40 4v10z" fill="#ffe08a" opacity=".6"/>',
+royal:'<g transform="translate(150 40)"><path d="M-26 14l-4-28 16 14 14-22 14 22 16-14-4 28z" fill="none" stroke="#d4af37" stroke-width="3" stroke-linejoin="round"/></g><path d="M0 8h300M0 72h300" stroke="#d4af37" stroke-width="1" opacity=".5"/>',
+storm:'<path d="M60 0l-14 34h16l-12 46M200 0l-18 30h18l-10 50" fill="none" stroke="#3df5ff" stroke-width="2.4" stroke-linejoin="round"/><path d="M130 0l-10 24h12l-8 30" fill="none" stroke="#3df5ff" stroke-width="1.6" opacity=".7"/>',
+autumn:'<g fill="#ff8a1f" opacity=".8"><ellipse cx="40" cy="20" rx="7" ry="4" transform="rotate(30 40 20)"/><ellipse cx="110" cy="56" rx="8" ry="4" transform="rotate(-20 110 56)"/><ellipse cx="190" cy="24" rx="6" ry="3.5" transform="rotate(50 190 24)"/><ellipse cx="250" cy="52" rx="8" ry="4" transform="rotate(-40 250 52)"/></g><g fill="#c24a10" opacity=".7"><ellipse cx="75" cy="40" rx="5" ry="3" transform="rotate(10 75 40)"/><ellipse cx="230" cy="14" rx="5" ry="3" transform="rotate(-10 230 14)"/></g><path d="M0 80l10-50 4 50M290 80l-8-60-6 60" fill="#07100a" opacity=".6"/>',
+midnight:'<g fill="#4d7cff"><circle cx="40" cy="20" r="1.2"/><circle cx="120" cy="50" r="1"/><circle cx="170" cy="16" r="1.4"/><circle cx="240" cy="60" r="1.1"/><circle cx="280" cy="24" r="1"/></g>',
+emerald:'<path d="M8 8h284v64H8z" fill="none" stroke="#d4af37" stroke-width="1.4"/><path d="M16 16h268v48H16z" fill="none" stroke="#d4af37" stroke-width=".8" opacity=".6"/><g fill="#d4af37"><circle cx="8" cy="8" r="3"/><circle cx="292" cy="8" r="3"/><circle cx="8" cy="72" r="3"/><circle cx="292" cy="72" r="3"/></g>',
+champ:'<g stroke="#ffd35a" opacity=".25" stroke-width="6"><path d="M150 80L40 0M150 80L100 0M150 80L150 0M150 80L200 0M150 80L260 0"/></g><g transform="translate(150 22)" fill="#111" stroke="#ffd35a" stroke-width="2"><path d="M-14 0h28v14a14 14 0 0 1-28 0z"/><path d="M-4 28h8v14h-8zM-14 42h28v6h-28z"/></g>'};
+/* --- Darstellung (auch fürs Profil nutzbar) --- */
+const cosFrame=(key,inner,size)=>`<span class="cfr cf-${key}" style="--s:${size||56}px"><span class="cfi">${inner||""}</span></span>`;
+const cosBanner=(key,h)=>`<div class="cbn cb-${key}" style="height:${h||64}px"><svg viewBox="0 0 300 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${BANNER_SVG[key]||""}</svg></div>`;
+const cosBadge=(key,sz)=>`<svg class="cbd" style="width:${sz||36}px;height:${sz||36}px" viewBox="0 0 48 48" aria-hidden="true">${BADGE_SVG[key]||""}</svg>`;
+const cosTheme=(key,sz)=>{const t=THEMES[key]||THEMES.gold;return `<span class="cth" style="--s:${sz||40}px;background:linear-gradient(135deg,${t.b1},${t.b2});color:${t.a};border-color:${t.a}">Aa</span>`};
+function cosVisual(c,big){const col=RAR[c.rar].col;
+if(c.cat==="title")return `<span class="ctt" style="color:${col};border-color:${col}">${esc(c.name)}</span>`;
+if(c.cat==="frame")return cosFrame(c.key,"🏀",big?64:30);
+if(c.cat==="banner")return cosBanner(c.key,big?60:24);
+if(c.cat==="badge")return cosBadge(c.key,big?44:30);
+return cosTheme(c.key,big?48:30)}
+/* --- Speicher-Prüfung --- */
+const bpMonth=()=>shopDay().slice(0,7);
+const bpFresh=m=>({m,xp:0,std:false,prem:false,cs:Array(BP_LEVELS).fill(false),cp:Array(BP_LEVELS).fill(false)});
+function bpSan(o){if(!o||typeof o!=="object"||typeof o.m!=="string"||!/^\d{4}-\d\d$/.test(o.m))return null;const a=x=>Array.from({length:BP_LEVELS},(_,i)=>Array.isArray(x)&&x[i]===true);
+const xp=Number.isFinite(+o.xp)?Math.min(BP_LEVELS*BP_XP_LEVEL,Math.max(0,Math.floor(+o.xp))):0;return{m:o.m,xp,std:o.std===true,prem:o.prem===true,cs:a(o.cs),cp:a(o.cp)}}
+const cosSan=a=>[...new Set((Array.isArray(a)?a:[]).filter(cosOk))];
+const bpFree=b=>{if(BP_PRICE.std===0)b.std=true;if(BP_PRICE.prem===0)b.prem=true;return b};
+const bpCur=s=>bpFree(s.bp&&s.bp.m===bpMonth()?s.bp:bpFresh(bpMonth()));
+const bpEns=s=>{const m=bpMonth();if(!s.bp||s.bp.m!==m)s.bp=bpFresh(m);return bpFree(s.bp)};
+const bpLevel=xp=>Math.min(BP_LEVELS,Math.floor(xp/BP_XP_LEVEL));
+function bpAddXp(s,n){n=Math.floor(n);if(!(n>0))return;const b=bpEns(s);b.xp=Math.min(BP_LEVELS*BP_XP_LEVEL,b.xp+n*BP_XP_MULT)}
+/* --- Belohnungsplan: Gems oder Kosmetik (Art, Seltenheit); der konkrete Gegenstand wechselt jeden Monat --- */
+const BP_STD=[["g",30],["title","c"],["g",40],["badge","c"],["frame","c"],["g",40],["title","c"],["banner","c"],["g",50],["g",80],["badge","c"],["g",50],["title","r"],["g",70],["theme","c"],["g",70],["badge","r"],["g",80],["g",90],["frame","r"]];
+const BP_PREM=[["g",150],["title","r"],["g",150],["badge","r"],["frame","e"],["g",150],["title","e"],["banner","r"],["g",200],["g",300],["badge","e"],["g",150],["title","e"],["g",200],["theme","r"],["g",200],["banner","e"],["g",250],["frame","l"],["banner","l"]];
+const bpCache={};
+function bpTable(m){if(bpCache[m])return bpCache[m];const mi=+m.slice(0,4)*12+ +m.slice(5,7),cnt={},res={std:[],prem:[]};
+const pick=(cat,rar)=>{const pool=COS.filter(c=>c.cat===cat&&c.rar===rar),k=cat+rar,n=cnt[k]||0;cnt[k]=n+1;return{c:pool[(mi+n)%pool.length].id}};
+for(let i=0;i<BP_LEVELS;i++){[["std",BP_STD],["prem",BP_PREM]].forEach(([t,L])=>{const r=L[i];res[t].push(r[0]==="g"?{g:r[1]}:pick(r[0],r[1]))})}
+return bpCache[m]=res}
+const bpSumGems=t=>{let s=0;for(const r of bpTable(bpMonth())[t])if(r.g)s+=r.g;return s};
+/* --- Aktionen --- */
+function applyReward(s,r){if(r.g){s.gems+=r.g;return{gems:r.g}}const c=cosMap.get(r.c);if(!c)return{};
+if(s.cos.includes(c.id)){const g=Math.round(c.price*0.05/10)*10;s.gems+=g;return{dup:c,gems:g}}s.cos.push(c.id);return{item:c}}
+function bpBuy(kind){return tx(s=>{const b=bpEns(s);if(!BP_PRICE[kind])return{err:"bad"};if(b[kind])return{err:"owned"};const p=BP_PRICE[kind];if(s.coins<p)return{err:"coins",price:p};s.coins-=p;b[kind]=true;return{ok:true,price:p}})}
+function bpClaim(track,i){return tx(s=>{const b=bpEns(s);if(track!=="std"&&track!=="prem")return{err:"bad"};if(!b[track])return{err:"pass"};if(!(i>=0&&i<bpLevel(b.xp)))return{err:"level"};
+const arr=track==="std"?b.cs:b.cp;if(arr[i])return{err:"claimed"};const r=applyReward(s,bpTable(b.m)[track][i]);arr[i]=true;return{ok:true,...r}})}
+function bpClaimAll(){return tx(s=>{const b=bpEns(s),L=bpLevel(b.xp),out={n:0,gems:0,items:0};
+["std","prem"].forEach(t=>{if(!b[t])return;const arr=t==="std"?b.cs:b.cp;for(let i=0;i<L;i++)if(!arr[i]){const r=applyReward(s,bpTable(b.m)[t][i]);arr[i]=true;out.n++;out.gems+=r.gems||0;if(r.item)out.items++}});return out})}
+function bpReady(s){const b=bpCur(s),L=bpLevel(b.xp);let n=0;for(let i=0;i<L;i++){if(b.std&&!b.cs[i])n++;if(b.prem&&!b.cp[i])n++}return n}
+const bpReadyBadge=()=>{const n=state?bpReady(state):0;return n?`<span class="tbadge">${n} BEREIT</span>`:""};
+function bpDaysLeft(){const [y,m,d]=shopDay().split("-").map(Number);return new Date(y,m,0).getDate()-d+1}
+/* --- Anzeige: Battle Pass --- */
+let bpShown=null;
+function bpMini(r){if(r.g)return `<span class="bpg">${GEM_SVG}<b>+${fmt(r.g)}</b></span>`;const c=cosMap.get(r.c);return `<span class="bpc">${cosVisual(c,false)}<small style="color:${RAR[c.rar].col}">${c.cat==="title"?"Titel":esc(c.name)}</small></span>`}
+function bpCell(t,i,r,b,L){const owned=b[t],arr=t==="std"?b.cs:b.cp,reached=i<L,claimed=arr[i];
+let st,cls;if(claimed){cls="done";st='<span class="bpst">✓ Abgeholt</span>'}else if(reached&&owned){cls="ready";st=`<button class="primary bpbtn" data-bp="claim" data-t="${t}" data-i="${i}">Abholen</button>`}else if(reached){cls="lockp";st='<span class="bpst">🔒 Pass nötig</span>'}else{cls="lock";st=`<span class="bpst">🔒 Stufe ${i+1}</span>`}
+return `<div class="bpcell ${cls}${t==="prem"?" prem":""}">${bpMini(r)}${st}</div>`}
+function renderBp(){const s=state;if(!s||!$("bpContent"))return;const b=bpCur(s),L=bpLevel(b.xp),tab=bpTable(b.m),[y,m]=b.m.split("-").map(Number),cur=L>=BP_LEVELS?0:b.xp-L*BP_XP_LEVEL,pct=L>=BP_LEVELS?100:Math.round(cur/BP_XP_LEVEL*100),rd=bpReady(s),dl=bpDaysLeft();bpShown=b.m;
+const passBox=(k,name,desc)=>{const own=b[k],isArm=armed==="bp_"+k;return `<div class="bppass${own?" own":""}${k==="prem"?" prem":""}"><b>${name}</b><small class="muted">${desc}</small>${own?('<span class="bpown">'+(BP_PRICE[k]===0?"KOSTENLOS ✓":"✓ Freigeschaltet")+'</span>'):`<button class="${k==="prem"?"primary":"secondary"}${isArm?" arm":""}${s.coins<BP_PRICE[k]?" poor":""}" data-bp="buy" data-k="${k}">${isArm?"Nochmal tippen: ":""}🪙 ${fmt(BP_PRICE[k])}</button>`}</div>`};
+$("bpContent").innerHTML=`<div class="panel"><div class="kicker">BATTLE PASS</div><h2 style="margin:6px 0 2px">${MONTHS[m-1]} ${y}</h2><p class="muted" style="margin:0 0 10px">Noch ${dl} ${dl===1?"Tag":"Tage"} · am 1. startet ein neuer Pass (Käufe &amp; Fortschritt beginnen neu, Gegenstände und Gems bleiben).</p>
+<div class="bplv"><b>Stufe ${L}</b><span class="muted"> / ${BP_LEVELS}</span><span class="grow"></span><span class="muted">${L>=BP_LEVELS?"MAX":fmt(cur)+" / "+fmt(BP_XP_LEVEL)+" XP"}</span></div><div class="xpb bpbar"><i style="width:${pct}%"></i></div>
+<div class="bppasses">${passBox("std","Standard","20 Stufen mit Gems &amp; einfacher Kosmetik")}${passBox("prem","Premium","Mehr Gems &amp; seltene bis exklusive Kosmetik")}</div>
+<p class="muted" style="margin:10px 0 0;font-size:12px">Fortschritt gibt es auch ohne Pass. Gekaufte Pässe schalten rückwirkend alle bereits erreichten Stufen frei.</p><details class="bpxp"><summary>So sammelst du Battle-Pass-XP</summary><p class="muted">Pack öffnen: +${XP_PACK*BP_XP_MULT} XP<br>Neue Karte behalten oder im Shop kaufen (noch nie besessen): +${XP_NEWCARD*BP_XP_MULT} XP<br>Draft-Spiel gewonnen: +${XP_DRAFT_WIN*BP_XP_MULT} XP<br>Draft beendet: +${XP_DRAFT_DONE*BP_XP_MULT} XP · 5 Siege: +${XP_DRAFT_PERFECT*BP_XP_MULT} XP extra<br>Jede Stufe braucht ${fmt(BP_XP_LEVEL)} XP.</p></details></div>
+${rd?`<div class="actions"><button class="primary" data-bp="all">Alle ${rd} verfügbaren abholen</button></div>`:""}
+<div class="bphd"><span>Stufe</span><span>Standard</span><span>Premium</span></div>
+<div class="bplist">${Array.from({length:BP_LEVELS},(_,i)=>`<div class="bprow${i<L?" reached":""}"><div class="bpn">${i+1}</div>${bpCell("std",i,tab.std[i],b,L)}${bpCell("prem",i,tab.prem[i],b,L)}</div>`).join("")}</div>`}
+function bpRewardMsg(r){if(r.item)return `${r.item.name} freigeschaltet · siehe Kosmetik`;if(r.dup)return `${r.dup.name} hattest du schon · +${fmt(r.gems)} Gems`;if(r.gems)return `+${fmt(r.gems)} Gems`;return ""}
+function onBpClick(e){const b=e.target.closest("[data-bp]");if(!b)return;const a=b.dataset.bp;
+if(a==="buy"){const k=b.dataset.k,p=BP_PRICE[k];if(state.coins<p){disarm();toast(`Nicht genug Coins – du brauchst 🪙 ${fmt(p)}`);renderBp();return}if(bpCur(state)[k]){return}
+if(armed!=="bp_"+k){arm("bp_"+k,renderBp);return}disarm();const r=bpBuy(k);if(r.ok)toast(`${k==="prem"?"Premium":"Standard"}-Pass freigeschaltet · −${fmt(r.price)} 🪙`);else if(r.err==="coins")toast(`Nicht genug Coins – du brauchst 🪙 ${fmt(r.price)}`)}
+else if(a==="claim"){const r=bpClaim(b.dataset.t,+b.dataset.i);if(r.ok)toast(bpRewardMsg(r))}
+else if(a==="all"){const r=bpClaimAll();if(r.n)toast(`${r.n} Belohnungen abgeholt`+(r.gems?` · +${fmt(r.gems)} Gems`:"")+(r.items?` · ${r.items} neue Gegenstände`:""))}}
+/* --- Anzeige: Kosmetik-Inventar --- */
+let cosTab="title";
+/* --- Anzeige: Kosmetik-Shop (nur Vorschau) --- */
+function renderCosShop(){if(!$("cosShopContent"))return;
+const ex={title:'<span class="ctt" style="color:#ffb347;border-color:#ffb347">The Legend</span>',frame:cosFrame("gold","🏀",54),banner:cosBanner("royal",40),badge:cosBadge("trophy",42),theme:cosTheme("emerald",46)};
+$("cosShopContent").innerHTML=`<div class="panel csoon"><div class="kicker">KOSMETIK-SHOP</div><h2 style="margin:8px 0">Gestalte dein Profil nach deinem eigenen Stil!</h2><p class="muted" style="line-height:1.5">Hier kannst du bald exklusive Titel, Profilrahmen, Banner, Abzeichen und Profil-Themes mit Gems kaufen.</p><div class="csbadge">COMING SOON</div><p class="muted" style="margin:10px 0 0">Der Kosmetik-Shop befindet sich noch in Entwicklung. Gems sammelst du bis dahin im Battle Pass.</p></div>
+<div class="cosgrid" style="margin-top:14px">${COS_CATS.map(([k,l])=>`<div class="costile soon"><div class="cosvis">${ex[k]}</div><b class="cosname">${l}</b><small class="muted">${COS.filter(c=>c.cat===k).length} Gegenstände geplant</small></div>`).join("")}</div>`}
+function initBp(){$("bpContent").addEventListener("click",onBpClick);
+$("cosContent").addEventListener("click",e=>{const t=e.target.closest("[data-ctab]");if(t){cosTab=t.dataset.ctab;renderCos()}});
+setInterval(()=>{if(curView==="bp"&&bpShown!==bpMonth())renderBp()},30000)}
+/* ===================== V2.5 · Kosmetik ausrüsten & im Profil anzeigen ===================== */
+const EQ_BADGES=3;   /* maximal gleichzeitig ausgerüstete Abzeichen */
+const eqFresh=()=>({title:null,frame:null,banner:null,badges:[],theme:null});
+function eqSan(o,cos){const e=eqFresh();if(!o||typeof o!=="object")return e;const has=(id,cat)=>typeof id==="string"&&cos.includes(id)&&cosMap.has(id)&&cosMap.get(id).cat===cat;
+["title","frame","banner","theme"].forEach(k=>{if(has(o[k],k))e[k]=o[k]});
+e.badges=[...new Set(Array.isArray(o.badges)?o.badges:[])].filter(id=>has(id,"badge")).slice(0,EQ_BADGES);return e}
+const eqKey=id=>id?id.slice(id.indexOf("_")+1):null;
+function eqToggle(id){return tx(s=>{const c=cosMap.get(id);if(!c||!s.cos.includes(id))return{err:"own"};const e=s.eq||(s.eq=eqFresh());
+if(c.cat==="badge"){const i=e.badges.indexOf(id);if(i>=0){e.badges.splice(i,1);return{ok:true,off:true,c}}if(e.badges.length>=EQ_BADGES)return{err:"max"};e.badges.push(id);return{ok:true,c}}
+if(e[c.cat]===id){e[c.cat]=null;return{ok:true,off:true,c}}e[c.cat]=id;return{ok:true,c}})}
+function profCard(s,nm,li,pct,preview){const e=s.eq||eqFresh(),tk=eqKey(e.theme),t=tk?THEMES[tk]:null,fk=eqKey(e.frame),bk=eqKey(e.banner),L=esc(nm.charAt(0).toUpperCase());
+const st=t?`--pa:${t.a};--pt:${tk==="arctic"?"#0b2a40":"#ffffff"};background:linear-gradient(135deg,${t.b1},${t.b2});border-color:${t.a}`:"";
+const ttl=e.title?`<div class="ptitle">${esc(cosMap.get(e.title).name)}</div>`:"";
+return `<div class="pcard${preview?"":" tap"}" ${preview?"":'data-go="cosinv" '}style="${st}">${bk?cosBanner(bk,72):""}<div class="pcrow">${fk?cosFrame(fk,L,66):`<div class="pav">${L}</div>`}<div class="pinfo"><div class="pname">${esc(nm)}</div>${ttl}<div class="plv"><b>Lv. ${li.level}</b><span class="xpb"><i style="width:${pct}%"></i></span><span class="xpt">${li.need?fmt(li.cur)+" / "+fmt(li.need)+" XP":"MAX"}</span></div></div></div>${e.badges.length?`<div class="pbadges">${e.badges.map(id=>cosBadge(eqKey(id),28)).join("")}</div>`:""}${preview?"":'<div class="phint">Tippen zum Anpassen ›</div>'}</div>`}
+function renderCos(){const s=state;if(!s||!$("cosContent")||!activeProfile)return;const own=new Set(s.cos),e=s.eq||eqFresh(),li=levelInfo(s.xp),pct=li.need?Math.round(li.cur/li.need*100):100;
+const tabs=COS_CATS.map(([k,l])=>{const all=COS.filter(c=>c.cat===k),h=all.filter(c=>own.has(c.id)).length;return `<button class="${k===cosTab?"active":""}" data-ctab="${k}">${l} <small>${h}/${all.length}</small></button>`}).join("");
+const rk={c:0,r:1,e:2,l:3},list=COS.filter(c=>c.cat===cosTab).sort((a,b)=>rk[a.rar]-rk[b.rar]);
+const isOn=c=>c.cat==="badge"?e.badges.includes(c.id):e[c.cat]===c.id;
+$("cosContent").innerHTML=`<div class="kicker" style="margin:0 0 6px">DEIN PROFIL (VORSCHAU)</div>${profCard(s,activeProfile.name,li,pct,true)}
+<p class="muted" style="margin:0 0 12px;font-size:13px">Du hast <b>${s.cos.length} von ${COS.length}</b> Gegenständen. Pro Kategorie ist einer aktiv, bei Abzeichen bis zu ${EQ_BADGES} (jetzt ${e.badges.length}/${EQ_BADGES}). Neue Gegenstände bekommst du im Battle Pass.</p>
+<div class="filters costabs">${tabs}</div><div class="cosgrid">${list.map(c=>{const o=own.has(c.id),r=RAR[c.rar],on=o&&isOn(c);return `<div class="costile${o?" owned":" locked"}${on?" equipped":""}"><div class="cosvis">${cosVisual(c,true)}</div><b class="cosname">${esc(c.name)}</b><span class="cosrar" style="color:${r.col}">${r.n}</span><small class="muted">${esc(c.desc)}</small>${o?`<button class="${on?"secondary":"primary"} eqbtn" data-eq="${c.id}">${on?"✓ Ausgerüstet · Ablegen":"Ausrüsten"}</button>`:'<span class="cosst">🔒 Noch nicht freigeschaltet</span>'}</div>`}).join("")}</div>`}
+function initEq(){$("cosContent").addEventListener("click",ev=>{const b=ev.target.closest("[data-eq]");if(!b)return;const r=eqToggle(b.dataset.eq);
+if(r.ok)toast(r.off?`${r.c.name} abgelegt`:`${r.c.name} ausgerüstet`);else if(r.err==="max")toast(`Maximal ${EQ_BADGES} Abzeichen gleichzeitig – lege erst eins ab`);else toast("Diesen Gegenstand besitzt du noch nicht")})}
 /* ---------- Start ---------- */
 function initV18(){
 $("modal").addEventListener("click",e=>{if(e.target.id==="modal"){closeModal();return}const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;
@@ -920,7 +1133,7 @@ $("packOpenContent").addEventListener("click",e=>{const c=e.target.closest(".pca
 $("invGrid").addEventListener("click",e=>{const t=e.target.closest("[data-cid]");if(t)openInv(t.dataset.cid)});
 $("dupBtn").onclick=openDupConfirm;
 $("draftContent").addEventListener("click",onDraftClick);
-initShop();
+initShop();initBp();initEq();
 initHome();
 $("adminLink").onclick=e=>{e.preventDefault();openPin()};
 $("plSort").onchange=e=>{plSort=e.target.value;renderPlayers()};
