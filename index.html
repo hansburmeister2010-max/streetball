@@ -296,6 +296,42 @@ footer a{color:#8b8a96}
 .bpxp{margin-top:10px;font-size:12.5px}.bpxp summary{cursor:pointer;color:var(--gold);font-weight:800}.bpxp p{margin:6px 0 0;line-height:1.6}
 .pcard .cfi{color:#fff}
 .pcard .pav{background:#1b120b}
+/* ===== V2.8 · Pokal ===== */
+.cfr{position:relative}
+.cf-flame{background:conic-gradient(#ffd35a,#ff8a1f,#ff2a00,#ffb347,#ffd35a,#ff6a00,#ffd35a);box-shadow:0 0 0 2px #7a2a05,0 0 12px #ff6a0099}
+.cf-flame::before{content:"";position:absolute;inset:-5px;border-radius:50%;background:repeating-conic-gradient(from 0deg,#ff6a00 0 7deg,#ffd35a 7deg 9deg,transparent 9deg 22deg);-webkit-mask:radial-gradient(circle,transparent 64%,#000 65%,#000 74%,transparent 75%);mask:radial-gradient(circle,transparent 64%,#000 65%,#000 74%,transparent 75%);opacity:.95;pointer-events:none}
+.cpms{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.cpms div{display:flex;flex-direction:column;border:1px solid #3a2a1a;border-radius:10px;padding:7px 10px;font-size:12.5px;background:#14100c}
+.cpms div.done{border-color:#3d7a52;background:#0f1a13}.cpms b{color:var(--gold)}.cpms div.done b{color:#6ed08a}
+.cpname{display:flex;gap:8px;margin:8px 0 10px}.cpname input{flex:1;min-width:0;background:#14100c;border:1px solid #7a3f14;border-radius:12px;color:var(--white);padding:10px 12px;font-size:16px}
+.cslot{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}.cslot .dempty{font-size:26px;color:var(--gold)}.cslot .card{pointer-events:none}
+.cprh{margin:12px 0 6px}
+.cpm{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;padding:8px 10px;border:1px solid #3a2a1a;border-radius:10px;margin-bottom:6px;background:#14100c;font-size:13px}
+.cpm.mine{border-color:#7a3f14;background:#1c130b}.cpm.future{text-align:center;display:block}
+.cpt{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted)}.cpt.r{text-align:right}.cpt.win{color:var(--white);font-weight:800}.cpt.me{color:var(--gold)}
+.cps{color:var(--gold);white-space:nowrap;font-size:13px}
+.cpro{display:grid;grid-template-columns:1fr;gap:3px;font-size:13px;margin:8px 0}.cpro b{color:var(--gold)}.cpro .muted{display:inline-block;width:26px;font-size:11px}
+.cpst{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}.cpst div{text-align:center;font-size:11px;color:var(--muted);border:1px solid #3a2a1a;border-radius:10px;padding:8px 4px;background:#14100c}.cpst b{display:block;font-size:20px;color:var(--gold)}
+.cppick{display:flex;flex-direction:column;gap:6px;max-height:60vh;overflow:auto}
+.cprow{display:flex;align-items:center;gap:10px;text-align:left;width:100%;padding:8px 10px;border-radius:12px;border:1px solid #3a2a1a;background:#14100c;color:var(--white);touch-action:manipulation}
+.cprow.on{border-color:var(--gold)}.cpg{font-weight:900;color:var(--gold);font-size:18px;min-width:30px}.cpn{display:flex;flex-direction:column;min-width:0;flex:1}.cpn small{font-size:11px}.cpe{color:var(--muted);font-size:12px}
+.cplast h3{font-size:18px}
+/* ===== V2.9 ===== */
+.cf-bronze{background:conic-gradient(#e0a070,#8a5a30,#f0c090,#7a4a25,#e0a070)}
+.cf-emerald{background:conic-gradient(#0b6b3c,#2fe08a,#0b6b3c,#1aa862,#0b6b3c);box-shadow:0 0 9px #2fe08a77}
+.cf-crimson{background:conic-gradient(#5a0a10,#ff3b4a,#5a0a10,#c01a28,#5a0a10);box-shadow:0 0 8px #ff3b4a66}
+.cf-frost{background:conic-gradient(#cfeaff,#5fb8ff,#ffffff,#8fd0ff,#cfeaff);box-shadow:0 0 10px #8fd0ff99}
+.cf-neon{background:conic-gradient(#ff2bd6,#2bd9ff,#ff2bd6,#7a2bff,#2bd9ff,#ff2bd6);box-shadow:0 0 11px #ff2bd699}
+.cf-obsidian{background:conic-gradient(#0a0a0f,#3a2a5a,#0a0a0f,#6a4aa0,#0a0a0f);box-shadow:0 0 0 2px #d4af37,0 0 10px #d4af3777}
+.cb-streetlights{background:linear-gradient(#0a0e1a,#1a2338)}
+.cb-sunset{background:linear-gradient(#ff7a3a,#c2306a 55%,#2a1445)}
+.cb-neoncity{background:linear-gradient(#07051a,#1a0a3a)}
+.cb-desert{background:linear-gradient(#ffb347,#d9531e 60%,#5a1a0a)}
+.cb-aurora{background:linear-gradient(#040a1c,#082a30)}
+.cb-galaxy{background:radial-gradient(circle at 70% 40%,#2a0a5a,#05010f)}
+.cossort{display:flex;gap:6px;align-items:center;margin-bottom:12px;font-size:13px}
+.cossort button{background:#1b120b;border:1px solid #3a2a1a;color:var(--muted);border-radius:20px;padding:5px 12px;font-weight:700}.cossort button.active{background:var(--gold);color:#17130b;border-color:var(--gold)}
+.fin .secondary.big{width:100%;margin-bottom:8px}
 </style></head><body><svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true" focusable="false"><defs>
 <linearGradient id="gBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a3fd6"/><stop offset=".42" stop-color="#08124a"/><stop offset="1" stop-color="#02030d"/></linearGradient>
 <radialGradient id="gHalo" cx=".58" cy=".36" r=".55"><stop offset="0" stop-color="#3c68ff" stop-opacity=".6"/><stop offset="1" stop-color="#3c68ff" stop-opacity="0"/></radialGradient>
@@ -360,9 +396,10 @@ footer a{color:#8b8a96}
 <section id="shop" class="view hidden"><div class="head"><h3>Kartenshop</h3><p>Jeden Tag 5 Karten zum Direktkauf – für alle gleich</p></div><div id="shopContent"></div></section>
 <section id="bp" class="view hidden"><div class="head"><h3>Battle Pass</h3><p>Sammle Battle-Pass-XP und hol dir jeden Monat neue Belohnungen</p></div><div id="bpContent"></div></section>
 <section id="cosinv" class="view hidden"><div class="head"><h3>Profil anpassen</h3><p>Rüste Titel, Rahmen, Banner, Abzeichen &amp; Themes aus</p></div><div id="cosContent"></div></section>
-<section id="cosshop" class="view hidden"><div class="head"><h3>Kosmetik-Shop</h3></div><div id="cosShopContent"></div></section>
+<section id="cosshop" class="view hidden"><div class="head"><h3>Kosmetik-Shop</h3><p>Gestalte dein Profil mit Gems</p></div><div id="cosShopContent"></div></section>
+<section id="cup" class="view hidden"><div class="head"><h3>Pokal</h3><p>K.-o.-Turnier mit deinem eigenen Team</p></div><div id="cupContent"></div></section>
 <section id="admin" class="view hidden"><button class="secondary" onclick="show('packs')">← Packs</button><div class="head"><h3>Admin · Zieh-Wahrscheinlichkeiten</h3><p>Chancen pro GES-Bereich für den Standard-Pack</p></div><div id="adminContent"></div></section>
-</main><footer><span>STREETBALL ULTIMATE TEAM · VERSION 2.7 · <a href="#" id="adminLink">Admin</a></span><span>Eine Liga. Ein Court. Eure Geschichte.</span></footer></div>
+</main><footer><span>STREETBALL ULTIMATE TEAM · VERSION 2.9 · <a href="#" id="adminLink">Admin</a></span><span>Eine Liga. Ein Court. Eure Geschichte.</span></footer></div>
 <nav class="bnav off" id="bnav" aria-label="Hauptmenü"><button data-view="home"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30L32 10l24 20M14 26v28h12V38h12v16h12V26"/></svg><span>Start</span></button><button data-view="packs" data-also="packs packOpen shop"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="6" width="36" height="52" rx="4"/><path d="M14 14h36M14 50h36"/><circle cx="32" cy="32" r="9"/><path d="M23 32h18M32 23v18"/></svg><span>Packs</span></button><button data-view="draft"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="10" width="36" height="46" rx="3"/><path d="M26 10V5h12v5M22 24l8 8m0-8l-8 8"/><circle cx="41" cy="43" r="3.5"/><path d="M24 46c9 0 13-6 15-13"/></svg><span>Draft</span></button><button data-view="inventory" data-also="inventory collection cardDetail compare types"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="14" width="26" height="38" rx="3"/><rect x="28" y="10" width="26" height="38" rx="3" transform="rotate(8 41 29)"/></svg><span>Sammlung</span></button></nav><div id="overlay" aria-live="polite"></div><div id="modal"></div><div id="toast" role="status"></div>
 <script>
 const lsSafeGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
@@ -452,8 +489,8 @@ if(!list.length)return "";
 return `<div class="set"><div class="sethead"><h4>${k.label}</h4><span class="muted">${k.sub} · ${list.length} ${list.length===1?"Karte":"Karten"}</span></div><div class="cards">${list.map(cardTile).join("")}</div></div>`}).join("");
 document.getElementById("collectionList").innerHTML=html||`<p class="muted">Keine Karten gefunden.</p>`;
 }
-const navFor={profile:"players",cardDetail:"collection",compare:"collection",packOpen:"packs",shop:"packs",bp:"home",cosinv:"home",cosshop:"home",admin:"packs"};
-function show(id){document.querySelectorAll(".view").forEach(x=>x.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");const nv=navFor[id]||id;document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===nv));document.querySelectorAll(".bnav button").forEach(b=>b.classList.toggle("active",(b.dataset.also||b.dataset.view).split(" ").includes(nv)));curView=id;if(typeof state!=="undefined"&&state){if(id==="packs")renderPacks();else if(id==="inventory")renderInventory();else if(id==="packOpen")renderPackOpen();else if(id==="admin")renderAdmin();else if(id==="draft")renderDraft();else if(id==="home")renderHome();else if(id==="stats")renderStats();else if(id==="settings")renderSettings();else if(id==="shop")renderShop();else if(id==="bp")renderBp();else if(id==="cosinv")renderCos();else if(id==="cosshop")renderCosShop()}window.scrollTo(0,0)}
+const navFor={profile:"players",cardDetail:"collection",compare:"collection",packOpen:"packs",shop:"packs",bp:"home",cosinv:"home",cosshop:"home",cup:"home",admin:"packs"};
+function show(id){document.querySelectorAll(".view").forEach(x=>x.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");const nv=navFor[id]||id;document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===nv));document.querySelectorAll(".bnav button").forEach(b=>b.classList.toggle("active",(b.dataset.also||b.dataset.view).split(" ").includes(nv)));curView=id;if(typeof state!=="undefined"&&state){if(id==="packs")renderPacks();else if(id==="inventory")renderInventory();else if(id==="packOpen")renderPackOpen();else if(id==="admin")renderAdmin();else if(id==="draft")renderDraft();else if(id==="home")renderHome();else if(id==="stats")renderStats();else if(id==="settings")renderSettings();else if(id==="shop")renderShop();else if(id==="bp")renderBp();else if(id==="cosinv")renderCos();else if(id==="cosshop")renderCosShop();else if(id==="cup")renderCup()}window.scrollTo(0,0)}
 document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>show(b.dataset.view));
 
 function openPlayer(n){let p=ALL.find(x=>x.name===n);let saved=p.bot?p.pos:(lsSafeGet("sut_pos_"+n)||p.pos);let owned=cards.filter(c=>c.name===n);let opts=["Slasher","Shooter","Playmaker","Defender","Center","Allrounder","Point Guard","Shooting Guard","Small Forward","Power Forward"];document.getElementById("profileContent").innerHTML=`<div class="panel detail"><div><div class="avatar" style="width:85px;height:85px;font-size:30px">${p.name[0]}</div><h2>${p.name}${p.bot?' <span class="botbadge">BOT</span>':""}</h2>${p.bot?`<div class="position-edit"><span>Position: <b>${p.pos}</b> (fest)</span></div>`:`<div class="position-edit"><label for="pos_${n}">Aktuelle Position:</label><select id="pos_${n}" onchange="savePosition('${n}',this.value)">${opts.map(o=>`<option ${o===saved?'selected':''}>${o}</option>`).join("")}</select></div>`}<div class="count">${p.ges}</div>GES · ${p.bot?"Bot Liga":"The Beginning"}</div><div><h3>Attribute</h3><table class="table">${attrs.map((a,i)=>`<tr><td>${a}</td><td><b>${p.s[i]}</b></td></tr>`).join("")}</table><h3 style="margin-top:24px">Bisherige Karten (${owned.length})</h3>${owned.length?`<div class="profile-cards">${owned.map(cardTile).join("")}</div>`:`<p class="muted">Noch keine Karte vorhanden.</p>`}${p.bot?"":`<p class="notice" style="margin-top:16px">Die Position kann hier jederzeit geändert werden – zum Beispiel passend zum neuen Monat. Die Änderung wird auf diesem Gerät gespeichert.</p>`}</div></div>`;setProfileBack(!!p.bot);show("profile")}
@@ -505,7 +542,7 @@ switch(mode){case"ges_asc":return(a,b)=>a.ges-b.ges||nm(a,b)||ty(a,b);case"name_
 const mem={};let storageOK=true;
 function lsGet(k){if(k in mem)return mem[k];try{return localStorage.getItem(k)}catch(e){storageOK=false;return null}}
 function lsSet(k,v){try{localStorage.setItem(k,v);delete mem[k];return true}catch(e){storageOK=false;mem[k]=v;return false}}
-function freshState(){return{v:1,coins:START_COINS,nextUid:1,inv:[],pending:null,xp:0,seen:[],shop:null,gems:0,bp:null,cos:[],eq:{title:null,frame:null,banner:null,badges:[],theme:null},draft:null,dlast:null,dstats:{n:0,w:[0,0,0,0,0,0],paid:0,earned:0},stats:{bought:0,opened:0,kept:0,sold:0,soldCoins:0,spent:0}}}
+function freshState(){return{v:1,coins:START_COINS,nextUid:1,inv:[],pending:null,xp:0,seen:[],shop:null,gems:0,bp:null,cos:[],eq:{title:null,frame:null,banner:null,badges:[],theme:null},cteam:{name:"Mein Team",slots:{PG:null,SG:null,SF:null,PF:null,C:null}},cup:null,cupd:null,cstats:{n:0,w:0,f:0,sf:0,g:0,ms:[]},cupLast:null,draft:null,dlast:null,dstats:{n:0,w:[0,0,0,0,0,0],paid:0,earned:0},stats:{bought:0,opened:0,kept:0,sold:0,soldCoins:0,spent:0}}}
 function loadState(){
 const raw=lsGet(SAVE_KEY);
 if(raw===null){const s=freshState();lsSet(SAVE_KEY,JSON.stringify(s));return s}
@@ -515,7 +552,7 @@ const seen=new Set();s.inv=(Array.isArray(o.inv)?o.inv:[]).filter(x=>x&&typeof x
 s.nextUid=Math.max(Number.isInteger(o.nextUid)?o.nextUid:1,1,...s.inv.map(x=>x.uid+1));
 Object.keys(s.stats).forEach(k=>{const v=o.stats?+o.stats[k]:NaN;if(Number.isFinite(v)&&v>=0)s.stats[k]=Math.floor(v)});
 const p=o.pending;if(p&&Array.isArray(p.cards)&&p.cards.length&&p.cards.every(c=>c&&cardMap.has(c.cid)))s.pending={pid:String(p.pid||Date.now()),anim:!!p.anim,cards:p.cards.map(c=>c.st==="sold"?{cid:c.cid,st:"sold",price:Math.max(0,Math.floor(+c.price)||0)}:{cid:c.cid,st:"open"})};
-s.xp=Number.isFinite(+o.xp)?Math.max(0,Math.floor(+o.xp)):0;s.seen=[...new Set([...(Array.isArray(o.seen)?o.seen:[]).filter(okCid),...s.inv.map(x=>x.cid)])];s.draft=sanDraft(o.draft);s.dlast=sanLast(o.dlast);sanDStats(o.dstats,s.dstats);s.shop=shopSan(o.shop);s.gems=Number.isFinite(+o.gems)?Math.max(0,Math.floor(+o.gems)):0;s.bp=bpSan(o.bp);s.cos=cosSan(o.cos);s.eq=eqSan(o.eq,s.cos);
+s.xp=Number.isFinite(+o.xp)?Math.max(0,Math.floor(+o.xp)):0;s.seen=[...new Set([...(Array.isArray(o.seen)?o.seen:[]).filter(okCid),...s.inv.map(x=>x.cid)])];s.draft=sanDraft(o.draft);s.dlast=sanLast(o.dlast);sanDStats(o.dstats,s.dstats);s.shop=shopSan(o.shop);s.gems=Number.isFinite(+o.gems)?Math.max(0,Math.floor(+o.gems)):0;s.bp=bpSan(o.bp);s.cos=cosSan(o.cos);s.eq=eqSan(o.eq,s.cos);s.cteam=cteamSan(o.cteam);s.cup=cupSan(o.cup);s.cupd=cupdSan(o.cupd);s.cstats=cstatsSan(o.cstats);s.cupLast=cupLastSan(o.cupLast);
 return s}catch(e){lsSet(SAVE_KEY+"_defekt_"+Date.now(),raw);const s=freshState();lsSet(SAVE_KEY,JSON.stringify(s));return s}}
 let state=null,curView="players",armed=null,armTimer=null,lastResult=null,animating=false,curModal=null;
 function tx(fn){state=loadState();const r=fn(state);state.coins=Math.max(0,state.coins);if(!lsSet(SAVE_KEY,JSON.stringify(state)))$("storeWarn").hidden=false;updateUI();flushXp();return r}
@@ -566,7 +603,7 @@ const tierCls=g=>g>=90?"g2":g>=85?"g1":"g0";
 /* ---------- UI-Update ---------- */
 function updateUI(){if(!state)return;{const gv=$("gemVal");if(gv)gv.textContent=fmt(state.gems||0)}
 const v=$("coinVal"),t=fmt(state.coins);if(v.textContent!==t){const was=v.textContent!=="–";v.textContent=t;if(was){const c=$("coinChip");c.classList.remove("bump");void c.offsetWidth;c.classList.add("bump")}}
-if(curView==="packs")renderPacks();else if(curView==="inventory")renderInventory();else if(curView==="packOpen")renderPackOpen();else if(curView==="draft")renderDraft();else if(curView==="home")renderHome();else if(curView==="stats")renderStats();else if(curView==="settings")renderSettings();else if(curView==="shop")renderShop();else if(curView==="bp")renderBp();else if(curView==="cosinv")renderCos()}
+if(curView==="packs")renderPacks();else if(curView==="inventory")renderInventory();else if(curView==="packOpen")renderPackOpen();else if(curView==="draft")renderDraft();else if(curView==="home")renderHome();else if(curView==="stats")renderStats();else if(curView==="settings")renderSettings();else if(curView==="shop")renderShop();else if(curView==="bp")renderBp();else if(curView==="cosinv")renderCos();else if(curView==="cup")renderCup();else if(curView==="cosshop")renderCosShop()}
 
 /* ---------- Spieler / Bot-Liga Listen ---------- */
 let plSort="std",botSort="ges_desc";
@@ -622,7 +659,7 @@ const kept=p.cards.filter(c=>c.st==="open").length,soldN=p.cards.length-kept,got
 box.innerHTML=`<p class="notice sellhint"><b>So funktioniert der Verkauf:</b> 1× auf eine Karte tippen = <b>verkaufen</b> (Coins sofort gutgeschrieben). Karten mit <b>über 89 GES</b> musst du <b>2× antippen</b>. Karten, die du nicht antippst, <b>behältst du</b> – sie landen im Inventar, sobald du auf „Fertig“ tippst.</p>
 <div class="pgrid">${p.cards.map((pc,i)=>{const key=p.pid+":"+i,c=cardMap.get(pc.cid);return`<div class="pcard${pc.st==="sold"?" sold":""}${armed===key?" armed":""}" data-i="${i}"><div class="pwrap">${cardTile(c,"")}<div class="stamp">VERKAUFT<br>+${fmt(pc.price||0)} 🪙</div></div><div class="plabel">${packLabel(pc,key)}</div></div>`}).join("")}</div>
 <p class="sumbar">Behalten: <b>${kept}</b> · Verkauft: <b>${soldN}</b>${soldN?` (+🪙 ${fmt(got)})`:""}</p>
-<div class="fin"><button class="primary big" onclick="finishPack()">${kept?`Fertig – ${kept} ${kept===1?"Karte":"Karten"} ins Inventar`:"Fertig – nichts behalten"}</button></div>`}
+<div class="fin">${sellAllBtn(p)}<button class="primary big" onclick="finishPack()">${kept?`Fertig – ${kept} ${kept===1?"Karte":"Karten"} ins Inventar`:"Fertig – nichts behalten"}</button></div>`}
 function onPackTap(i){const p=state.pending;if(!p)return;const pc=p.cards[i];if(!pc||pc.st!=="open")return;const c=cardMap.get(pc.cid),key=p.pid+":"+i;
 if(needsDouble(c.ges)&&armed!==key){arm(key,renderPackOpen);return}
 disarm();sellPending(p.pid,i)}
@@ -884,6 +921,7 @@ shop:'<path d="M10 24h44l-4-14H14zM14 24v30h36V24M26 54V38h12v16"/><path d="M10 
 bp:'<path d="M12 6h40v52H12z"/><path d="M20 18h24M20 28h24M20 38h12"/><circle cx="44" cy="46" r="6"/>',
 cos:'<circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="11"/>',
 gem:'<path d="M18 8h28l12 16-26 32L6 24z"/><path d="M6 24h52M24 8l-6 16 14 32 14-32-6-16"/>',
+cup:'<path d="M20 8h24v18a12 12 0 0 1-24 0z"/><path d="M20 12H10c0 10 4 14 11 14M44 12h10c0 10-4 14-11 14M32 38v10M22 56h20M26 48h12v8H26z"/>',
 home:'<path d="M8 30L32 10l24 20M14 26v28h12V38h12v16h12V26"/>'};
 const icon=n=>`<svg viewBox="0 0 64 64" aria-hidden="true">${ICONS[n]}</svg>`;
 const HOOP=`<svg class="hoop" viewBox="0 0 240 190" aria-hidden="true"><defs><linearGradient id="hbB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b6258" stop-opacity=".55"/><stop offset="1" stop-color="#2a2420" stop-opacity=".25"/></linearGradient></defs>
@@ -905,7 +943,8 @@ ${profCard(s,nm,li,pct)}
 <button class="tile" data-go="players">${icon("people")}<span class="tt"><b>SPIELER</b><small>Die Crew und ihre Werte</small></span></button>
 </div>
 <button class="tile wide" style="min-height:84px" data-go="shop">${icon("shop")}<span class="tt"><b>KARTENSHOP</b><small>Täglich 5 Karten direkt kaufen</small></span><span class="chev">›</span></button>
-<div class="rows">${trow("ranking","trophy","RANGLISTE","Sieh, wo ihr steht!")}${trow("botliga","bot","BOT-LIGA","50 fiktive KI-Spieler")}${trow("compare","compare","KARTENVERGLEICH","Zwei Karten gegenüberstellen")}${trow("cosinv","cos","PROFIL ANPASSEN","Titel, Rahmen, Banner &amp; mehr")}${trow("cosshop","gem","KOSMETIK-SHOP","Bald verfügbar")}${trow("stats","stats","STATISTIKEN","Level, Sammlung &amp; Draft-Bilanz")}${trow("settings","gear","EINSTELLUNGEN","Profil &amp; Admin")}</div>
+<button class="tile wide" style="min-height:84px" data-go="cup">${icon("cup")}<span class="tt"><b>POKAL</b><small>Mit deinem Team zum Pokalsieg</small></span>${cupBadge()}<span class="chev">›</span></button>
+<div class="rows">${trow("ranking","trophy","RANGLISTE","Sieh, wo ihr steht!")}${trow("botliga","bot","BOT-LIGA","50 fiktive KI-Spieler")}${trow("compare","compare","KARTENVERGLEICH","Zwei Karten gegenüberstellen")}${trow("cosinv","cos","PROFIL ANPASSEN","Titel, Rahmen, Banner &amp; mehr")}${trow("cosshop","gem","KOSMETIK-SHOP","Mit Gems kaufen")}${trow("stats","stats","STATISTIKEN","Level, Sammlung &amp; Draft-Bilanz")}${trow("settings","gear","EINSTELLUNGEN","Profil &amp; Admin")}</div>
 <p class="muted" style="text-align:center;margin:14px 0 0">Bald: Tauschen · weitere Kartentypen</p>`}
 
 /* ---------- Statistiken ---------- */
@@ -923,7 +962,7 @@ ${nx?`<p class="muted">Noch <b>${fmt(li.need-li.cur)} XP</b> bis Level ${nx} · 
 function renderSettings(){const s=state;if(!s||!activeProfile)return;
 $("settingsContent").innerHTML=`<div class="panel"><div class="kicker">PROFIL</div><p style="margin:8px 0">Angemeldet als <b>${esc(activeProfile.name)}</b>${activeProfile.pin?" 🔒":""}</p><div class="actions" style="margin-top:0"><button class="primary" onclick="showProfiles()">Profil wechseln</button></div></div>
 <div class="panel" style="margin-top:14px"><div class="kicker">ADMIN</div><p class="muted">Ziehwahrscheinlichkeiten der Packs einstellen (PIN nötig).</p><div class="actions" style="margin-top:0"><button class="secondary" onclick="openPin()">Admin öffnen</button></div></div>
-<div class="panel" style="margin-top:14px"><div class="kicker">INFO</div><p class="muted" style="line-height:1.55">Streetball Ultimate Team · Version 2.7<br>Dein Spielstand liegt in diesem Browser und gehört zu diesem Link. Wenn du den Browser-Speicher löschst oder einen anderen Link benutzt, startest du von vorn.</p></div>`}
+<div class="panel" style="margin-top:14px"><div class="kicker">INFO</div><p class="muted" style="line-height:1.55">Streetball Ultimate Team · Version 2.9<br>Dein Spielstand liegt in diesem Browser und gehört zu diesem Link. Wenn du den Browser-Speicher löschst oder einen anderen Link benutzt, startest du von vorn.</p></div>`}
 
 function initHome(){$("homeContent").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;const g=b.dataset.go;if(g==="compare")openCompare();else show(g)});
 document.querySelectorAll(".bnav button").forEach(b=>b.onclick=()=>show(b.dataset.view))}
@@ -1055,7 +1094,7 @@ const BP_STD=[["g",30],["title","c"],["g",40],["badge","c"],["frame","c"],["g",4
 const BP_PREM=[["g",150],["title","r"],["g",150],["badge","r"],["frame","e"],["g",150],["title","e"],["banner","r"],["g",200],["g",300],["badge","e"],["g",150],["title","e"],["g",200],["theme","r"],["g",200],["banner","e"],["g",250],["frame","l"],["banner","l"]];
 const bpCache={};
 function bpTable(m){if(bpCache[m])return bpCache[m];const mi=+m.slice(0,4)*12+ +m.slice(5,7),cnt={},res={std:[],prem:[]};
-const pick=(cat,rar)=>{const pool=COS.filter(c=>c.cat===cat&&c.rar===rar),k=cat+rar,n=cnt[k]||0;cnt[k]=n+1;return{c:pool[(mi+n)%pool.length].id}};
+const pick=(cat,rar)=>{const pool=COS.filter(c=>c.cat===cat&&c.rar===rar&&!c.cup&&!c.shop),k=cat+rar,n=cnt[k]||0;cnt[k]=n+1;return{c:pool[(mi+n)%pool.length].id}};
 for(let i=0;i<BP_LEVELS;i++){[["std",BP_STD],["prem",BP_PREM]].forEach(([t,L])=>{const r=L[i];res[t].push(r[0]==="g"?{g:r[1]}:pick(r[0],r[1]))})}
 return bpCache[m]=res}
 const bpSumGems=t=>{let s=0;for(const r of bpTable(bpMonth())[t])if(r.g)s+=r.g;return s};
@@ -1094,10 +1133,6 @@ else if(a==="all"){const r=bpClaimAll();if(r.n)toast(`${r.n} Belohnungen abgehol
 /* --- Anzeige: Kosmetik-Inventar --- */
 let cosTab="title";
 /* --- Anzeige: Kosmetik-Shop (nur Vorschau) --- */
-function renderCosShop(){if(!$("cosShopContent"))return;
-const ex={title:'<span class="ctt" style="color:#ffb347;border-color:#ffb347">The Legend</span>',frame:cosFrame("gold","🏀",54),banner:cosBanner("royal",40),badge:cosBadge("trophy",42),theme:cosTheme("emerald",46)};
-$("cosShopContent").innerHTML=`<div class="panel csoon"><div class="kicker">KOSMETIK-SHOP</div><h2 style="margin:8px 0">Gestalte dein Profil nach deinem eigenen Stil!</h2><p class="muted" style="line-height:1.5">Hier kannst du bald exklusive Titel, Profilrahmen, Banner, Abzeichen und Profil-Themes mit Gems kaufen.</p><div class="csbadge">COMING SOON</div><p class="muted" style="margin:10px 0 0">Der Kosmetik-Shop befindet sich noch in Entwicklung. Gems sammelst du bis dahin im Battle Pass.</p></div>
-<div class="cosgrid" style="margin-top:14px">${COS_CATS.map(([k,l])=>`<div class="costile soon"><div class="cosvis">${ex[k]}</div><b class="cosname">${l}</b><small class="muted">${COS.filter(c=>c.cat===k).length} Gegenstände geplant</small></div>`).join("")}</div>`}
 function initBp(){$("bpContent").addEventListener("click",onBpClick);
 $("cosContent").addEventListener("click",e=>{const t=e.target.closest("[data-ctab]");if(t){cosTab=t.dataset.ctab;renderCos()}});
 setInterval(()=>{if(curView==="bp"&&bpShown!==bpMonth())renderBp()},30000)}
@@ -1124,6 +1159,187 @@ $("cosContent").innerHTML=`<div class="kicker" style="margin:0 0 6px">DEIN PROFI
 <div class="filters costabs">${tabs}</div><div class="cosgrid">${list.map(c=>{const o=own.has(c.id),r=RAR[c.rar],on=o&&isOn(c);return `<div class="costile${o?" owned":" locked"}${on?" equipped":""}"><div class="cosvis">${cosVisual(c,true)}</div><b class="cosname">${esc(c.name)}</b><span class="cosrar" style="color:${r.col}">${r.n}</span><small class="muted">${esc(c.desc)}</small>${o?`<button class="${on?"secondary":"primary"} eqbtn" data-eq="${c.id}">${on?"✓ Ausgerüstet · Ablegen":"Ausrüsten"}</button>`:'<span class="cosst">🔒 Noch nicht freigeschaltet</span>'}</div>`}).join("")}</div>`}
 function initEq(){$("cosContent").addEventListener("click",ev=>{const b=ev.target.closest("[data-eq]");if(!b)return;const r=eqToggle(b.dataset.eq);
 if(r.ok)toast(r.off?`${r.c.name} abgelegt`:`${r.c.name} ausgerüstet`);else if(r.err==="max")toast(`Maximal ${EQ_BADGES} Abzeichen gleichzeitig – lege erst eins ab`);else toast("Diesen Gegenstand besitzt du noch nicht")})}
+/* ===================== V2.8 · Pokalmodus ===================== */
+/* --- Zentrale Einstellungen --- */
+const CUP_DAILY=2;                                              /* kostenlose Teilnahmen pro Tag */
+const CUP_REW=[[250,0],[1250,10],[2500,25],[5000,50]];          /* Coins/Gems: Aus im Viertelfinale · Halbfinale erreicht · Finale erreicht · Pokalsieg */
+const CUP_RNAMES=["Viertelfinale","Halbfinale","Finale"];
+const CUP_XP={game:30,done:20,win:100};                         /* Level-XP (zählt auch fürs Battle-Pass-XP-System) */
+const CUP_BOOST=0;                                              /* >0 macht alle Bot-Teams stärker (Rating-Punkte) */
+const CUP_GOAL=5;                                               /* Pokalsiege für die große Belohnung */
+const CUP_MS=[{w:1,items:["badge_laurel"],t:"Abzeichen „Lorbeerkranz“"},{w:3,items:["badge_trophy"],t:"Abzeichen „Goldener Pokal“"},{w:5,items:["title_kingcourt","banner_champ","frame_flame"],t:"Titel „King of the Court“, Banner „Championship“ &amp; Rahmen „Champion’s Flame“"}];
+const CUP_DNAME={1:"Leicht",2:"Mittel",3:"Schwer"};
+/* --- Feste Daten: 20 zusätzliche Bot-Spieler (nur für Pokal-Teams) und 14 feste Bot-Mannschaften à 5 Spieler (70 verschiedene Spieler) --- */
+const CUP_X=[{id:"cup:Marcus Hale",name:"Marcus Hale",pos:"Playmaker",ges:83,s:[83, 80, 88, 91, 74, 81],bot:true},{id:"cup:Devin Walsh",name:"Devin Walsh",pos:"Playmaker",ges:76,s:[80, 69, 82, 86, 67, 74],bot:true},{id:"cup:Isaiah Fleming",name:"Isaiah Fleming",pos:"Playmaker",ges:71,s:[71, 66, 75, 81, 63, 68],bot:true},{id:"cup:Trevor Banks",name:"Trevor Banks",pos:"Shooter",ges:84,s:[83, 95, 86, 82, 73, 79],bot:true},{id:"cup:Colin Reid",name:"Colin Reid",pos:"Shooter",ges:80,s:[80, 91, 81, 77, 71, 75],bot:true},{id:"cup:Zane Holloway",name:"Zane Holloway",pos:"Shooter",ges:75,s:[75, 86, 78, 71, 67, 73],bot:true},{id:"cup:Micah Dunn",name:"Micah Dunn",pos:"Shooter",ges:72,s:[73, 85, 76, 70, 63, 68],bot:true},{id:"cup:Darius Webb",name:"Darius Webb",pos:"Slasher",ges:83,s:[90, 81, 89, 78, 72, 83],bot:true},{id:"cup:Kellen Rowe",name:"Kellen Rowe",pos:"Slasher",ges:78,s:[82, 78, 86, 74, 69, 78],bot:true},{id:"cup:Austin Pierce",name:"Austin Pierce",pos:"Slasher",ges:71,s:[76, 69, 80, 65, 61, 72],bot:true},{id:"cup:Elijah Stone",name:"Elijah Stone",pos:"Defender",ges:80,s:[83, 74, 76, 80, 91, 82],bot:true},{id:"cup:Grant Sullivan",name:"Grant Sullivan",pos:"Defender",ges:73,s:[74, 65, 68, 74, 81, 75],bot:true},{id:"cup:Brandon Tate",name:"Brandon Tate",pos:"Defender",ges:71,s:[72, 63, 68, 72, 78, 72],bot:true},{id:"cup:Rashad Okafor",name:"Rashad Okafor",pos:"Center",ges:86,s:[82, 82, 76, 82, 96, 94],bot:true},{id:"cup:Marcus Doyle",name:"Marcus Doyle",pos:"Center",ges:84,s:[83, 83, 77, 79, 94, 91],bot:true},{id:"cup:Terrence Boyd",name:"Terrence Boyd",pos:"Center",ges:81,s:[79, 80, 74, 75, 92, 88],bot:true},{id:"cup:Wesley Cartwright",name:"Wesley Cartwright",pos:"Center",ges:78,s:[74, 76, 69, 74, 87, 86],bot:true},{id:"cup:Omar Fields",name:"Omar Fields",pos:"Center",ges:75,s:[72, 72, 68, 72, 83, 82],bot:true},{id:"cup:Colby Nash",name:"Colby Nash",pos:"Center",ges:70,s:[67, 68, 62, 63, 80, 78],bot:true},{id:"cup:Dominic Vega",name:"Dominic Vega",pos:"Center",ges:69,s:[67, 68, 62, 62, 79, 79],bot:true}];
+const CUP_TEAMS=[{id:"lal",name:"Los Angeles Lakers",d:3,pl:{PG:"Ryan Mitchell|Bot",SG:"Tyler Hayes|Bot",SF:"Cody James|Bot",PF:"Logan Phillips|Bot",C:"cup:Marcus Doyle"}},
+{id:"bos",name:"Boston Celtics",d:3,pl:{PG:"Caleb Morgan|Bot",SG:"cup:Colin Reid",SF:"Kellan Hayward|Bot",PF:"Marvin West|Bot",C:"cup:Terrence Boyd"}},
+{id:"mil",name:"Milwaukee Bucks",d:3,pl:{PG:"cup:Marcus Hale",SG:"Cole Murphy|Bot",SF:"cup:Darius Webb",PF:"Levi Morgan|Bot",C:"Samuel Brooks|Bot"}},
+{id:"den",name:"Denver Nuggets",d:3,pl:{PG:"Gabriel Ross|Bot",SG:"cup:Trevor Banks",SF:"Lucas Bennett|Bot",PF:"Nathan Ward|Bot",C:"cup:Rashad Okafor"}},
+{id:"chi",name:"Chicago Bulls",d:2,pl:{PG:"Finn Dawson|Bot",SG:"Malik Patterson|Bot",SF:"cup:Kellen Rowe",PF:"cup:Grant Sullivan",C:"Dean Rivera|Bot"}},
+{id:"gsw",name:"Golden State Warriors",d:2,pl:{PG:"Felix Wright|Bot",SG:"Vincent King|Bot",SF:"Hunter Lewis|Bot",PF:"Ari Richardson|Bot",C:"cup:Wesley Cartwright"}},
+{id:"phx",name:"Phoenix Suns",d:2,pl:{PG:"cup:Devin Walsh",SG:"Evan Parker|Bot",SF:"Seth Baker|Bot",PF:"Axel Ward|Bot",C:"Jasper Bell|Bot"}},
+{id:"dal",name:"Dallas Mavericks",d:2,pl:{PG:"cup:Isaiah Fleming",SG:"cup:Zane Holloway",SF:"Micah Turner|Bot",PF:"Aaron Miller|Bot",C:"Emil Price|Bot"}},
+{id:"phi",name:"Philadelphia 76ers",d:2,pl:{PG:"Damon Cruz|Bot",SG:"cup:Micah Dunn",SF:"Tristan Young|Bot",PF:"cup:Elijah Stone",C:"cup:Omar Fields"}},
+{id:"mia",name:"Miami Heat",d:1,pl:{PG:"Dante Walsh|Bot",SG:"Brady Sanders|Bot",SF:"Kian Mercer|Bot",PF:"Wesley Long|Bot",C:"cup:Dominic Vega"}},
+{id:"nyk",name:"New York Knicks",d:1,pl:{PG:"Kai Bennett|Bot",SG:"Nolan Kelly|Bot",SF:"Zion Powell|Bot",PF:"Luca Ross|Bot",C:"Otis Butler|Bot"}},
+{id:"bkn",name:"Brooklyn Nets",d:1,pl:{PG:"Alec Jenkins|Bot",SG:"Cruz Griffin|Bot",SF:"Gavin Alexander|Bot",PF:"Ibrahim Foster|Bot",C:"Nico Foster|Bot"}},
+{id:"tor",name:"Toronto Raptors",d:1,pl:{PG:"Reece Cook|Bot",SG:"Jaxon Miller|Bot",SF:"cup:Austin Pierce",PF:"Miles Anderson|Bot",C:"Kobe Flores|Bot"}},
+{id:"cle",name:"Cleveland Cavaliers",d:1,pl:{PG:"Trent Russell|Bot",SG:"Arlo Gray|Bot",SF:"Jude Hayes|Bot",PF:"cup:Brandon Tate",C:"cup:Colby Nash"}}];
+
+{const f={id:"frame_flame",cat:"frame",key:"flame",name:"Champion’s Flame",rar:"l",desc:"Goldener Ring mit Flammenspitzen. Nur durch 5 Pokalsiege.",price:null,cup:true};COS.push(f);cosMap.set(f.id,f)}
+const cupPl=new Map(CUP_X.map(p=>[p.id,p]));
+const cupP=id=>cardMap.get(id)||cupPl.get(id)||null;
+const cupTm=new Map(CUP_TEAMS.map(t=>[t.id,t]));
+const cupTObj=id=>{const t=cupTm.get(id),o={};DSLOTS.forEach(k=>o[k]=cupP(t.pl[k]));return o};
+const cupRate=id=>evalObj(cupTObj(id)).R;
+function evalObj(sl){const L=DSLOTS.map(k=>({c:sl[k],e:effOf(sl[k],k)})),avg=f=>L.reduce((a,x)=>a+f(x.c),0)/5;
+const mean=L.reduce((a,x)=>a+x.e,0)/5,O=avg(c=>(c.s[1]+c.s[2])/2),D=avg(c=>(c.s[4]+c.s[5])/2),P=avg(c=>c.s[3]);
+const syn=Math.max(-1.5,Math.min(1.5,-.12*Math.max(0,Math.abs(O-D)-3)+.03*(P-mean)));return{mean,syn,R:mean+syn}}
+/* --- Speicher-Prüfung (alle neuen Felder optional) --- */
+const cupSanName=n=>{n=String(n==null?"":n).replace(/\s+/g," ").trim().slice(0,24);return n||"Mein Team"};
+const cteamSan=o=>({name:cupSanName(o&&o.name),slots:cleanSlots(o&&o.slots)});
+function cupRoundsSan(rs){if(!Array.isArray(rs)||!rs.length||rs.length>3)return null;const okId=id=>id==="me"||cupTm.has(id),num=v=>Number.isFinite(+v)&&v!==null?Math.max(0,Math.floor(+v)):null;
+const out=[];for(let i=0;i<rs.length;i++){const r=rs[i];if(!Array.isArray(r)||r.length!==(4>>i))return null;const row=[];for(const m of r){if(!m||!okId(m.x)||!okId(m.y)||m.x===m.y)return null;row.push({x:m.x,y:m.y,sx:num(m.sx),sy:num(m.sy),w:(m.w===m.x||m.w===m.y)?m.w:null})}out.push(row)}return out}
+function cupSan(c){if(!c||typeof c!=="object")return null;const sl=cleanSlots(c.slots);if(!DSLOTS.every(k=>sl[k]))return null;const rounds=cupRoundsSan(c.rounds);if(!rounds)return null;
+if(!rounds[rounds.length-1].some(m=>(m.x==="me"||m.y==="me")&&m.w===null))return null;return{id:String(c.id||Date.now().toString(36)),name:cupSanName(c.name),slots:sl,rounds}}
+function cstatsSan(o){const r={n:0,w:0,f:0,sf:0,g:0,ms:[]};if(!o||typeof o!=="object")return r;["n","w","f","sf","g"].forEach(k=>{const v=+o[k];if(Number.isFinite(v)&&v>=0)r[k]=Math.min(999999,Math.floor(v))});r.ms=CUP_MS.map(m=>m.w).filter(w=>Array.isArray(o.ms)&&o.ms.includes(w));return r}
+function cupdSan(o){if(!o||typeof o!=="object"||typeof o.day!=="string"||!/^\d{4}-\d\d-\d\d$/.test(o.day))return null;const n=Math.floor(+o.n);return{day:o.day,n:Number.isFinite(n)?Math.max(0,Math.min(99,n)):0}}
+function cupLastSan(o){if(!o||typeof o!=="object")return null;const rounds=cupRoundsSan(o.rounds);if(!rounds)return null;const idx=Math.floor(+o.idx);if(!(idx>=0&&idx<=3))return null;const v=x=>Number.isFinite(+x)?Math.max(0,Math.floor(+x)):0;
+return{name:cupSanName(o.name),rounds,idx,win:o.win===true,coins:v(o.coins),gems:v(o.gems),items:(Array.isArray(o.items)?o.items:[]).filter(cosOk)}}
+/* --- Spiellogik --- */
+const cupToday=()=>shopDay();
+const cupLeft=s=>{const d=s.cupd&&s.cupd.day===cupToday()?s.cupd:{n:0};return Math.max(0,CUP_DAILY-d.n)};
+const cupOwned=s=>new Set(s.inv.map(x=>x.cid));
+function cupShuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function cupTeamCheck(s){const own=cupOwned(s),sl=s.cteam.slots,names=new Set();for(const k of DSLOTS){const id=sl[k];if(!id||!own.has(id))return{err:"team"};const n=cardMap.get(id).name;if(names.has(n))return{err:"dup"};names.add(n)}return{ok:true}}
+function cupNextRound(rd){const n=[];for(let i=0;i<rd.length;i+=2)n.push({x:rd[i].w,y:rd[i+1].w,sx:null,sy:null,w:null});return n}
+function cupSim(m){const A=evalObj(cupTObj(m.x)),B=evalObj(cupTObj(m.y)),r=scoreGame(A.R-B.R);m.sx=r.a;m.sy=r.b;m.w=r.a>r.b?m.x:m.y}
+function cupStart(){return tx(s=>{if(s.cup)return{err:"active"};const day=cupToday(),cd=s.cupd&&s.cupd.day===day?s.cupd:{day,n:0};if(cd.n>=CUP_DAILY)return{err:"limit"};
+const ck=cupTeamCheck(s);if(!ck.ok)return ck;s.cupd=cd;
+const light=CUP_TEAMS.filter(t=>t.d<3),all=CUP_TEAMS.slice(),opp=light[Math.floor(rnd()*light.length)],rest=cupShuffle(all.filter(t=>t.id!==opp.id)).slice(0,6).map(t=>t.id);
+const pos=Array(8).fill(null),mi=Math.floor(rnd()*8);pos[mi]="me";pos[mi^1]=opp.id;let q=0;for(let i=0;i<8;i++)if(!pos[i])pos[i]=rest[q++];
+const rd=[];for(let i=0;i<8;i+=2)rd.push({x:pos[i],y:pos[i+1],sx:null,sy:null,w:null});
+s.cupd.n++;s.cstats.n++;s.cup={id:Date.now().toString(36)+Math.floor(rnd()*1e6).toString(36),name:s.cteam.name,slots:Object.assign({},s.cteam.slots),rounds:[rd]};return{ok:true}})}
+function cupFinish(s,win,r){const c=s.cup,idx=win?3:r,[coins,gems]=CUP_REW[idx],cs=s.cstats,items=[];
+s.coins+=coins;s.gems+=gems;if(idx>=1)cs.sf++;if(idx>=2)cs.f++;if(win)cs.w++;
+CUP_MS.forEach(m=>{if(cs.w>=m.w&&!cs.ms.includes(m.w)){cs.ms.push(m.w);m.items.forEach(id=>{if(!s.cos.includes(id)){s.cos.push(id);items.push(id)}})}});
+addXp(s,CUP_XP.done+(win?CUP_XP.win:0));
+s.cupLast={name:c.name,rounds:c.rounds,idx,win,coins,gems,items};s.cup=null;return{ok:true,done:true,win,idx,coins,gems,items}}
+function cupPlay(){return tx(s=>{const c=s.cup;if(!c)return null;const r=c.rounds.length-1,rd=c.rounds[r],m=rd.find(q=>(q.x==="me"||q.y==="me")&&q.w===null);if(!m)return null;
+const opp=m.x==="me"?m.y:m.x,mine={};DSLOTS.forEach(k=>mine[k]=cardMap.get(c.slots[k]));
+const A=evalObj(mine),B=evalObj(cupTObj(opp)),res=scoreGame(A.R-B.R-CUP_BOOST),win=res.a>res.b;
+if(m.x==="me"){m.sx=res.a;m.sy=res.b}else{m.sx=res.b;m.sy=res.a}m.w=win?"me":opp;
+rd.forEach(q=>{if(q.w===null)cupSim(q)});
+let out;if(win){s.cstats.g++;addXp(s,CUP_XP.game);if(r<2){c.rounds.push(cupNextRound(rd));out={ok:true,win:true,done:false}}else out=cupFinish(s,true,r)}
+else{let cur=rd;for(let i=r+1;i<3;i++){cur=cupNextRound(cur);cur.forEach(cupSim);c.rounds.push(cur)}out=cupFinish(s,false,r)}
+out.a=res.a;out.b=res.b;out.opp=opp;out.r=r;return out})}
+function cupQuit(){return tx(s=>{const c=s.cup;if(!c)return null;let r=c.rounds.length-1,cur=c.rounds[r];const m=cur.find(q=>(q.x==="me"||q.y==="me")&&q.w===null);if(!m)return null;
+m.w=m.x==="me"?m.y:m.x;cur.forEach(q=>{if(q.w===null)cupSim(q)});for(let i=r+1;i<3;i++){cur=cupNextRound(cur);cur.forEach(cupSim);c.rounds.push(cur)}return cupFinish(s,false,r)})}
+function cupSetName(n){return tx(s=>{s.cteam.name=cupSanName(n);return{ok:true}})}
+function cupSetSlot(k,id){return tx(s=>{if(s.cup||!DSLOTS.includes(k))return{err:"bad"};if(id===null){s.cteam.slots[k]=null;return{ok:true}}if(!cupOwned(s).has(id)||!cardMap.has(id))return{err:"own"};
+const n=cardMap.get(id).name;for(const j of DSLOTS)if(j!==k&&s.cteam.slots[j]&&cardMap.get(s.cteam.slots[j]).name===n)return{err:"dup"};s.cteam.slots[k]=id;return{ok:true}})}
+function cupAuto(){return tx(s=>{if(s.cup)return{err:"bad"};const own=[...cupOwned(s)].map(id=>cardMap.get(id)).filter(Boolean),pairs=[];own.forEach(c=>DSLOTS.forEach(k=>pairs.push({c,k,e:effOf(c,k)})));pairs.sort((a,b)=>b.e-a.e);
+const sl=cleanSlots(null),nm=new Set();for(const p of pairs){if(sl[p.k]||nm.has(p.c.name))continue;sl[p.k]=p.c.id;nm.add(p.c.name)}s.cteam.slots=sl;return{ok:true}})}
+/* --- Anzeige --- */
+const cupNm=(id,my)=>id==="me"?my:cupTm.get(id).name;
+function cupBracket(rounds,my){let h="";for(let r=0;r<3;r++){h+=`<div class="kicker cprh">${CUP_RNAMES[r]}</div>`;const rd=rounds[r];
+if(!rd){h+=`<div class="cpm future"><span class="muted">folgt</span></div>`;continue}
+h+=rd.map(m=>`<div class="cpm${m.x==="me"||m.y==="me"?" mine":""}"><span class="cpt${m.w===m.x?" win":""}${m.x==="me"?" me":""}">${esc(cupNm(m.x,my))}</span><b class="cps">${m.w?m.sx+" : "+m.sy:"–"}</b><span class="cpt r${m.w===m.y?" win":""}${m.y==="me"?" me":""}">${esc(cupNm(m.y,my))}</span></div>`).join("")}return h}
+function cupRoster(id){const o=cupTObj(id);return `<div class="cpro">${DSLOTS.map(k=>`<div><span class="muted">${k}</span> ${esc(o[k].name)} <b>${o[k].ges}</b></div>`).join("")}</div>`}
+function cupSlots(s,edit){const own=cupOwned(s);return `<div class="dteam">${DSLOTS.map(k=>{const id=(edit?s.cteam.slots:s.cup.slots)[k],c=id&&(edit?own.has(id):true)?cardMap.get(id):null;
+return `<div class="dtm${edit?" cslot":""}" ${edit?`data-cslot="${k}"`:""}><div class="dlab">${k}</div>${c?cardTile(c,""):`<div class="dempty">${edit?"+":"–"}</div>`}<div class="dcap">${c?esc(c.name.split(" ").pop())+" · "+c.ges:""}</div></div>`}).join("")}</div>`}
+function cupSummary(L){const w=L.win,it=L.items.map(id=>cosMap.get(id).name);const ch=L.rounds[2]&&L.rounds[2][0].w;
+return `<div class="panel cplast"><div class="kicker">LETZTES TURNIER · ${esc(L.name)}</div><h3 style="margin:6px 0">${w?"🏆 Pokalsieger!":L.idx===0?"Aus im Viertelfinale":L.idx===1?"Aus im Halbfinale":"Finale verloren"}</h3>
+<p style="margin:0 0 8px">Belohnung: <b>🪙 ${fmt(L.coins)}</b>${L.gems?` · <b>${GEM_SVG} ${fmt(L.gems)}</b>`:""}</p>${it.length?`<p style="margin:0 0 8px">Neu freigeschaltet: <b>${it.map(esc).join(", ")}</b></p>`:""}${ch&&ch!=="me"?`<p class="muted" style="margin:0 0 8px">Pokalsieger: ${esc(cupNm(ch,L.name))}</p>`:""}<details class="bpxp"><summary>Turnierbaum ansehen</summary>${cupBracket(L.rounds,L.name)}</details></div>`}
+function renderCup(){const s=state;if(!s||!$("cupContent"))return;const cs=s.cstats,c=s.cup,left=cupLeft(s),team=s.cteam,pct=Math.min(100,Math.round(cs.w/CUP_GOAL*100));
+let h=`<div class="panel"><div class="kicker">POKAL</div><div class="bplv" style="margin-top:6px"><b>${Math.min(cs.w,CUP_GOAL)} / ${CUP_GOAL}</b><span class="muted"> Pokalsiege</span><span class="grow"></span><span class="muted">Heute frei: <b style="color:var(--gold)">${left} / ${CUP_DAILY}</b></span></div><div class="xpb bpbar"><i style="width:${pct}%"></i></div>
+<div class="cpms">${CUP_MS.map(m=>`<div class="${cs.ms.includes(m.w)?"done":""}"><b>${m.w} ${m.w===1?"Sieg":"Siege"}${cs.ms.includes(m.w)?" ✓":""}</b><span>${m.t}</span></div>`).join("")}</div>
+<p class="muted" style="margin:10px 0 0;font-size:12px">Gewinne ${CUP_GOAL}× den Pokal (nicht in Folge) für die große Belohnung. Teilnahme kostenlos, ${CUP_DAILY} pro Tag. Belohnung je nach Runde: Viertelfinale 🪙 250 · Halbfinale 🪙 1.250 + 10 Gems · Finale 🪙 2.500 + 25 Gems · Sieg 🪙 5.000 + 50 Gems.</p></div>`;
+if(c){const r=c.rounds.length-1,m=c.rounds[r].find(q=>(q.x==="me"||q.y==="me")&&q.w===null),opp=m.x==="me"?m.y:m.x,mine={};DSLOTS.forEach(k=>mine[k]=cardMap.get(c.slots[k]));const A=evalObj(mine).R,B=cupRate(opp),T=cupTm.get(opp);
+h+=`<div class="panel" style="margin-top:14px"><div class="kicker">${CUP_RNAMES[r].toUpperCase()} · ${esc(c.name)}</div><h3 style="margin:6px 0">${esc(c.name)} <span class="muted">gegen</span> ${esc(T.name)}</h3>
+<div class="dstat"><span>Gegner <b>${CUP_DNAME[T.d]}</b></span><span>Dein Team <b>${dR(A)}</b></span><span>Gegner <b>${dR(B)}</b></span></div>${cupRoster(opp)}
+<div class="fin"><button class="primary big" data-cup="play">Spiel starten</button></div></div>
+<div class="panel" style="margin-top:14px"><div class="kicker">TURNIERBAUM</div>${cupBracket(c.rounds,c.name)}</div>
+<div class="panel" style="margin-top:14px"><div class="kicker">DEIN TEAM</div>${cupSlots(s,false)}<div class="actions"><button class="secondary${armed==="cquit"?" arm":""}" data-cup="quit">${armed==="cquit"?"Nochmal tippen: Turnier aufgeben":"Turnier aufgeben"}</button></div></div>`}
+else{const ck=cupTeamCheck(s),A=ck.ok?(()=>{const o={};DSLOTS.forEach(k=>o[k]=cardMap.get(team.slots[k]));return evalObj(o).R})():null;
+h+=(s.cupLast?`<div style="margin-top:14px">${cupSummary(s.cupLast)}</div>`:"")+`<div class="panel" style="margin-top:14px"><div class="kicker">DEIN POKAL-TEAM</div>
+<div class="cpname"><input id="cupName" maxlength="24" value="${esc(team.name)}" aria-label="Teamname"><button class="secondary" data-cup="name">Speichern</button></div>
+${cupSlots(s,true)}<p class="muted" style="margin:0 0 10px;font-size:12px">Tippe auf einen Platz, um eine Karte aus deiner Sammlung zu wählen. Derselbe Spieler (Name) darf nur einmal im Team stehen.${A!==null?` Teamwertung: <b>${dR(A)}</b>`:""}</p>
+<div class="actions"><button class="secondary" data-cup="auto">Beste Aufstellung</button><button class="primary big" data-cup="start"${left<1||!ck.ok?" disabled":""}>Turnier starten</button></div>
+<p class="muted" style="margin:8px 0 0;font-size:12px">${left<1?"Heute hast du keine Teilnahme mehr frei. Morgen gibt es neue.":!ck.ok?(ck.err==="dup"?"Im Team steht ein Spieler doppelt.":"Stelle erst alle 5 Plätze mit Karten aus deiner Sammlung auf."):""}</p></div>`}
+h+=`<div class="panel" style="margin-top:14px"><div class="kicker">STATISTIK</div><div class="cpst"><div><b>${cs.n}</b>Teilnahmen</div><div><b>${cs.w}</b>Pokalsiege</div><div><b>${cs.f}</b>Finals erreicht</div><div><b>${cs.sf}</b>Halbfinals erreicht</div><div><b>${cs.g}</b>Spiele gewonnen</div></div></div>`;
+$("cupContent").innerHTML=h}
+function cupPicker(k){const s=state,own=cupOwned(s),cur=s.cteam.slots[k],used=new Set();DSLOTS.forEach(j=>{if(j!==k&&s.cteam.slots[j])used.add(cardMap.get(s.cteam.slots[j]).name)});
+const list=[...own].map(id=>cardMap.get(id)).filter(c=>c&&!used.has(c.name)).sort((a,b)=>effOf(b,k)-effOf(a,k));
+openModal(`<h3 style="margin:0 0 4px">Platz ${k} · ${DSLOT_POS[k]}</h3><p class="muted" style="margin:0 0 8px;font-size:12px">Sortiert nach Eignung für diesen Platz.</p><div class="cppick">${cur?`<button class="cprow" data-cpick="" data-k="${k}"><b>Platz leeren</b></button>`:""}${list.length?list.map(c=>`<button class="cprow${c.id===cur?" on":""}" data-cpick="${esc(c.id)}" data-k="${k}"><span class="cpg">${c.ges}</span><span class="cpn"><b>${esc(c.name)}</b><small class="muted">${esc(c.pos)} · ${esc(setLabel(c.type))}</small></span><span class="cpe">${dR(effOf(c,k))}</span></button>`).join(""):'<p class="muted">Du hast noch keine passenden Karten.</p>'}</div><div class="actions"><button class="secondary" data-act="close">Schließen</button></div>`)}
+function cupMsg(r){if(r.err==="own")toast("Diese Karte besitzt du nicht (mehr)");else if(r.err==="dup")toast("Derselbe Spieler darf nur einmal im Team stehen");else if(r.err==="team")toast("Stelle erst alle 5 Plätze auf");else if(r.err==="limit")toast("Heute keine Teilnahme mehr frei");else if(r.err==="active")toast("Es läuft schon ein Turnier")}
+function onCupClick(e){const sl=e.target.closest("[data-cslot]");if(sl&&!state.cup){cupPicker(sl.dataset.cslot);return}
+const b=e.target.closest("[data-cup]");if(!b)return;const a=b.dataset.cup;
+if(a==="start"){const r=cupStart();if(r.ok)toast("Turnier gestartet – viel Erfolg!");else cupMsg(r)}
+else if(a==="play"){const r=cupPlay();if(!r)return;if(!r.done)toast(`Sieg ${r.a} : ${r.b}! Weiter im ${CUP_RNAMES[r.r+1]}`);else if(r.win)toast(`🏆 Pokalsieg! +${fmt(r.coins)} Coins · +${r.gems} Gems`);else toast(`Niederlage ${r.a} : ${r.b} · +${fmt(r.coins)} Coins`+(r.gems?` · +${r.gems} Gems`:""))}
+else if(a==="quit"){if(armed!=="cquit"){arm("cquit",renderCup);return}disarm();const r=cupQuit();if(r)toast(`Turnier beendet · +${fmt(r.coins)} Coins`+(r.gems?` · +${r.gems} Gems`:""))}
+else if(a==="name"){const v=$("cupName").value;cupSetName(v);toast("Teamname gespeichert")}
+else if(a==="auto"){cupAuto();toast("Beste Aufstellung gesetzt")}}
+const cupBadge=()=>{if(!state)return"";if(state.cup)return `<span class="tbadge">LÄUFT</span>`;const l=cupLeft(state);return l?`<span class="tbadge">${l} FREI</span>`:""};
+function initCup(){$("cupContent").addEventListener("click",onCupClick);
+$("modal").addEventListener("click",e=>{const b=e.target.closest("[data-cpick]");if(!b)return;const r=cupSetSlot(b.dataset.k,b.dataset.cpick||null);if(r.ok)closeModal();else cupMsg(r)})}
+/* ===================== V2.9 · Kosmetik-Shop (Gems) · neue Gegenstände · Alle verkaufen ===================== */
+/* --- 37 neue Gegenstände, nur im Kosmetik-Shop erhältlich (nicht im Battle Pass) --- */
+{const N=[
+["title","gymrat","Gym Rat","c","Immer als Erster in der Halle.",1000],["title","streetballer","Streetballer","c","Auf dem Asphalt zu Hause.",1000],["title","nightowl","Night Owl","c","Spielt auch spät noch.",1000],
+["title","rimprotector","Rim Protector","r","Der Ring gehört dir.",2500],["title","triplethreat","Triple Threat","r","Wurf, Pass, Dribbling.",2500],["title","buzzerbeater","Buzzer Beater","r","Kalt wie Eis in der letzten Sekunde.",2500],["title","fastbreak","Fast Break","r","Schneller als jede Verteidigung.",2500],
+["title","heatcheck","Heat Check","e","Gerade nicht zu stoppen.",5000],["title","moneytime","Money Time","e","Wenn es zählt, bist du da.",5000],["title","pureshooter","Pure Shooter","e","Reiner Wurf, reines Netz.",5000],
+["title","goat","G.O.A.T.","l","Der Größte aller Zeiten.",12000],["title","halloffamer","Hall of Famer","l","Für die Ewigkeit.",10000],
+["frame","bronze","Bronze Ring","c","Warmer Bronzerahmen.",2000],["frame","emerald","Emerald Glow","r","Grüner Rahmen mit sanftem Leuchten.",4000],["frame","crimson","Crimson Edge","r","Dunkelroter Rahmen mit scharfer Kante.",4000],
+["frame","frost","Frozen Crystal","e","Eiskristall-Rahmen in kaltem Blau.",6000],["frame","neon","Neon Pulse","e","Pink-türkiser Neon-Rahmen.",6000],["frame","obsidian","Obsidian Crown","l","Schwarzer Rahmen mit goldenem Rand.",12000],
+["banner","streetlights","Street Lights","c","Straßenlaternen bei Nacht.",5000],["banner","sunset","Sunset Court","c","Sonnenuntergang über dem Court.",5000],["banner","neoncity","Neon City","r","Skyline in Pink und Türkis.",7500],["banner","desert","Desert Heat","r","Heiße Dünen im Abendlicht.",7500],["banner","aurora","Aurora","e","Polarlichter am Nachthimmel.",10000],["banner","galaxy","Galaxy Arena","l","Sterne, Planet und Ring.",15000],
+["badge","sneaker","Sneaker","c","Frisch geschnürt.",1500],["badge","whistle","Pfeife","c","Das Spiel beginnt.",1500],["badge","scoreboard","Anzeigetafel","r","Der Stand zählt.",3000],["badge","medal","Medaille","r","Für starke Leistungen.",3000],["badge","rocket","Raketenstart","e","Abheben!",5000],["badge","snow","Eiskristall","e","Kühl und selten.",5000],["badge","ring","Meisterring","l","Für echte Meister.",7500],["badge","goldball","Goldener Ball","l","Der Ball aus Gold.",7500],
+["theme","ocean","Ocean Blue","c","Tiefblau mit hellblauen Akzenten.",6000],["theme","forest","Forest","r","Dunkelgrün mit frischem Grün.",9000],["theme","rose","Rose Quartz","r","Dunkles Magenta mit rosa Akzenten.",9000],["theme","neon","Neon Night","e","Tiefes Violett mit Neon-Grün.",12000],["theme","platinum","Platinum","l","Anthrazit mit Platin-Glanz.",18000]];
+N.forEach(x=>{const c={id:x[0]+"_"+x[1],cat:x[0],key:x[1],name:x[2],rar:x[3],desc:x[4],price:x[5],shop:true};COS.push(c);cosMap.set(c.id,c)});
+["title_kingcourt","badge_trophy"].forEach(id=>{const c=cosMap.get(id);if(c)c.noshop=true})}
+Object.assign(THEMES,{ocean:{a:"#35c4ff",b1:"#03162b",b2:"#06385c"},forest:{a:"#7fdc6a",b1:"#04140a",b2:"#0e3a1a"},rose:{a:"#ff8ab8",b1:"#1a0612",b2:"#4a1030"},neon:{a:"#2bffb4",b1:"#05020f",b2:"#1a0a44"},platinum:{a:"#e6ebf2",b1:"#141820",b2:"#3a4250"}});
+Object.assign(BADGE_SVG,{
+sneaker:'<path d="M6 30c8 0 10-10 14-12l6 6c4 2 8 2 14 6v8H6z" fill="#e8e8f0" stroke="#5a6070" stroke-width="2" stroke-linejoin="round"/><path d="M6 38h36" stroke="#ff6a00" stroke-width="3"/><path d="M22 24l4 4M28 26l3 3" stroke="#5a6070" stroke-width="1.6"/>',
+whistle:'<circle cx="18" cy="28" r="12" fill="#c9ced6" stroke="#5a6070" stroke-width="2"/><rect x="26" y="16" width="18" height="10" rx="3" fill="#aeb4bd" stroke="#5a6070" stroke-width="2"/><circle cx="18" cy="28" r="4" fill="#2a2f3a"/><path d="M30 12V8" stroke="#5a6070" stroke-width="2"/>',
+scoreboard:'<rect x="6" y="10" width="36" height="24" rx="3" fill="#10131c" stroke="#4db3ff" stroke-width="2"/><path d="M14 16v12M14 16h6v12M28 16h8M36 16v12M28 28h8M28 22h8" fill="none" stroke="#ffd23a" stroke-width="2.4"/><path d="M18 34v8M30 34v8M12 42h24" stroke="#4db3ff" stroke-width="2"/>',
+medal:'<path d="M14 4l8 14M34 4l-8 14" stroke="#4db3ff" stroke-width="5"/><circle cx="24" cy="30" r="13" fill="#4db3ff" stroke="#d9efff" stroke-width="2"/><path d="M24 22l3 6 6 1-4.5 4 1.5 6-6-3-6 3 1.5-6-4.5-4 6-1z" fill="#fff"/>',
+rocket:'<path d="M24 4c8 6 10 16 8 26H16c-2-10 0-20 8-26z" fill="#e6e9ee" stroke="#5a6070" stroke-width="2"/><circle cx="24" cy="18" r="4" fill="#b46cff" stroke="#5a6070" stroke-width="1.6"/><path d="M16 26l-6 8 8-2M32 26l6 8-8-2" fill="#b46cff"/><path d="M20 34c0 6 4 10 4 10s4-4 4-10z" fill="#ff8a1f"/>',
+snow:'<g stroke="#8fd8ff" stroke-width="3" stroke-linecap="round"><path d="M24 4v40M7 14l34 20M41 14L7 34"/></g><g stroke="#d9f3ff" stroke-width="2" fill="none"><path d="M19 8l5 4 5-4M19 40l5-4 5 4"/></g><circle cx="24" cy="24" r="4" fill="#d9f3ff"/>',
+ring:'<ellipse cx="24" cy="30" rx="14" ry="11" fill="none" stroke="#f2c94c" stroke-width="5"/><path d="M14 14h20l4 8H10z" fill="#f2c94c" stroke="#7a5a00" stroke-width="2" stroke-linejoin="round"/><path d="M18 14l6 8 6-8" fill="#ff4a5a" stroke="#7a5a00" stroke-width="1.4"/>',
+goldball:'<circle cx="24" cy="24" r="18" fill="#f2c94c" stroke="#7a5a00" stroke-width="2"/><path d="M6 24h36M24 6v36M11 11c9 6 9 20 0 26M37 11c-9 6-9 20 0 26" fill="none" stroke="#7a5a00" stroke-width="1.8"/><path d="M14 12l3 3M32 10l2 4" stroke="#fff" stroke-width="2"/>'});
+Object.assign(BANNER_SVG,{
+streetlights:'<g stroke="#556" stroke-width="2"><path d="M50 20V80M150 14V80M250 22V80"/></g><g fill="#ffe9a8" opacity=".18"><circle cx="50" cy="20" r="18"/><circle cx="150" cy="14" r="18"/><circle cx="250" cy="22" r="18"/></g><g fill="#ffe9a8"><circle cx="50" cy="20" r="3"/><circle cx="150" cy="14" r="3"/><circle cx="250" cy="22" r="3"/></g>',
+sunset:'<circle cx="150" cy="58" r="26" fill="#ffd27a" opacity=".85"/><path d="M0 62h300v18H0z" fill="#1a0d26"/><path d="M0 70h300" stroke="#ff9a5a" stroke-width="1"/>',
+neoncity:'<g fill="#120a2a"><rect x="10" y="40" width="28" height="40"/><rect x="48" y="26" width="24" height="54"/><rect x="82" y="46" width="30" height="34"/><rect x="124" y="20" width="26" height="60"/><rect x="162" y="38" width="30" height="42"/><rect x="204" y="30" width="24" height="50"/><rect x="238" y="44" width="40" height="36"/></g><g stroke="#ff2bd6" stroke-width="1.5"><path d="M10 40h28M48 26h24M124 20h26M204 30h24"/></g><g stroke="#2bd9ff" stroke-width="1.5"><path d="M82 46h30M162 38h30M238 44h40"/></g>',
+desert:'<circle cx="230" cy="22" r="12" fill="#fff0c0" opacity=".85"/><path d="M0 80V56c40-16 80 8 130-6s110 6 170-4v34z" fill="#7a2a0a" opacity=".7"/><path d="M0 80V66c60-12 110 6 170-2s90 2 130-4v20z" fill="#3a1205" opacity=".8"/>',
+aurora:'<path d="M0 50c50-30 90 10 150-12s100 8 150-14V0H0z" fill="#3dffb0" opacity=".28"/><path d="M0 62c60-26 100 8 160-10s90 6 140-12" fill="none" stroke="#7affd6" stroke-width="3" opacity=".6"/><path d="M0 40c60-26 90 6 150-8s100 6 150-10" fill="none" stroke="#b46cff" stroke-width="3" opacity=".5"/><g fill="#fff"><circle cx="30" cy="14" r="1"/><circle cx="210" cy="10" r="1.2"/><circle cx="270" cy="30" r="1"/></g>',
+galaxy:'<g fill="#fff"><circle cx="20" cy="14" r="1.2"/><circle cx="70" cy="60" r="1"/><circle cx="130" cy="20" r="1.4"/><circle cx="190" cy="66" r="1"/><circle cx="260" cy="16" r="1.3"/><circle cx="280" cy="58" r="1"/></g><circle cx="220" cy="40" r="18" fill="#7a4aff"/><ellipse cx="220" cy="40" rx="30" ry="7" fill="none" stroke="#ffd35a" stroke-width="2" transform="rotate(-18 220 40)"/>'});
+/* --- Kosmetik-Shop --- */
+const bpNowIds=()=>{const t=bpTable(bpMonth());return new Set([...t.std,...t.prem].filter(r=>r.c).map(r=>r.c))};
+function cosShopState(s,c,now){if(s.cos.includes(c.id))return"own";if(c.cup||c.noshop||typeof c.price!=="number")return"cup";if((now||bpNowIds()).has(c.id))return"bp";return"buy"}
+function cosBuy(id){return tx(s=>{const c=cosMap.get(id);if(!c)return{err:"bad"};const st=cosShopState(s,c);if(st==="own")return{err:"own"};if(st==="cup")return{err:"cup"};if(st==="bp")return{err:"bp"};
+if(s.gems<c.price)return{err:"gems",price:c.price};s.gems-=c.price;s.cos.push(c.id);return{ok:true,c,price:c.price}})}
+let cosShopTab="title",cosShopSort="rar";
+function renderCosShop(){const s=state;if(!s||!$("cosShopContent"))return;const now=bpNowIds(),rk={c:0,r:1,e:2,l:3};
+const tabs=COS_CATS.map(([k,l])=>{const all=COS.filter(c=>c.cat===k),b=all.filter(c=>cosShopState(s,c,now)==="buy").length;return `<button class="${k===cosShopTab?"active":""}" data-stab="${k}">${l} <small>${b}</small></button>`}).join("");
+const list=COS.filter(c=>c.cat===cosShopTab).sort((a,b)=>cosShopSort==="price"?((a.price||1e9)-(b.price||1e9)):(rk[a.rar]-rk[b.rar]||(a.price||1e9)-(b.price||1e9)));
+$("cosShopContent").innerHTML=`<div class="panel" style="margin-bottom:12px"><div class="shbal">Deine Gems<b style="color:#4de1ff">${gemTxt(s.gems)}</b></div><p class="muted" style="margin:6px 0 0;font-size:12.5px">Gems bekommst du im Battle Pass und im Pokal. Gekaufte Gegenstände rüstest du unter „Profil anpassen“ aus. Was diesen Monat im Battle Pass steckt, kannst du hier nicht kaufen.</p></div>
+<div class="filters costabs">${tabs}</div><div class="cossort"><span class="muted">Sortieren:</span><button class="${cosShopSort==="rar"?"active":""}" data-ssort="rar">Seltenheit</button><button class="${cosShopSort==="price"?"active":""}" data-ssort="price">Preis</button></div>
+<div class="cosgrid">${list.map(c=>{const st=cosShopState(s,c,now),r=RAR[c.rar],isArm=armed==="cb_"+c.id,poor=st==="buy"&&s.gems<c.price;
+const foot=st==="own"?'<span class="cosst" style="color:#6ed08a">✓ Im Besitz</span>':st==="bp"?'<span class="cosst">🔒 Diesen Monat im Battle Pass</span>':st==="cup"?'<span class="cosst">🏆 Nicht im Shop (Pokal-Belohnung)</span>':`<button class="primary eqbtn${isArm?" arm":""}${poor?" poor":""}" data-sbuy="${c.id}">${isArm?"Nochmal tippen: ":""}${GEM_SVG} ${fmt(c.price)}</button>`;
+return `<div class="costile${st==="own"?" owned":""}${st==="bp"||st==="cup"?" locked":""}"><div class="cosvis">${cosVisual(c,true)}</div><b class="cosname">${esc(c.name)}</b><span class="cosrar" style="color:${r.col}">${r.n}</span><small class="muted">${esc(c.desc)}</small>${foot}</div>`}).join("")}</div>`}
+function initCosShop(){$("cosShopContent").addEventListener("click",e=>{const t=e.target.closest("[data-stab]"),so=e.target.closest("[data-ssort]"),b=e.target.closest("[data-sbuy]");
+if(t){cosShopTab=t.dataset.stab;renderCosShop();return}if(so){cosShopSort=so.dataset.ssort;renderCosShop();return}if(!b)return;
+const id=b.dataset.sbuy,c=cosMap.get(id);if(!c)return;if(state.gems<c.price){disarm();toast(`Nicht genug Gems – du brauchst ${fmt(c.price)}`);renderCosShop();return}
+if(armed!=="cb_"+id){arm("cb_"+id,renderCosShop);return}disarm();const r=cosBuy(id);
+if(r.ok)toast(`${r.c.name} gekauft · −${fmt(r.price)} Gems · rüste ihn unter „Profil anpassen“ aus`);else if(r.err==="gems")toast(`Nicht genug Gems – du brauchst ${fmt(r.price)}`);else if(r.err==="bp")toast("Dieser Gegenstand steckt diesen Monat im Battle Pass");else if(r.err==="own")toast("Das hast du schon")})}
+/* --- Alle Karten eines Packs auf einmal verkaufen --- */
+function sellAllPending(pid){return tx(s=>{const p=s.pending;if(!p||p.pid!==pid)return null;let n=0,sum=0;p.cards.forEach(c=>{if(c.st!=="open")return;const pr=priceOf(cardMap.get(c.cid));c.st="sold";c.price=pr;s.coins+=pr;s.stats.sold++;s.stats.soldCoins+=pr;n++;sum+=pr});return n?{n,sum}:null})}
+function sellAllBtn(p){const open=p.cards.filter(c=>c.st==="open");if(!open.length)return"";const sum=open.reduce((a,c)=>a+priceOf(cardMap.get(c.cid)),0),need=open.some(c=>needsDouble(cardMap.get(c.cid).ges)),isArm=armed==="sellall";
+return `<button class="secondary big${isArm?" arm":""}" onclick="onSellAll()">${isArm?`Nochmal tippen: alle ${open.length} verkaufen (enthält Karte über 89 GES)`:`Alle ${open.length} verkaufen · +🪙 ${fmt(sum)}`}</button>`}
+function onSellAll(){const p=state.pending;if(!p)return;const open=p.cards.filter(c=>c.st==="open");if(!open.length)return;
+if(open.some(c=>needsDouble(cardMap.get(c.cid).ges))&&armed!=="sellall"){arm("sellall",renderPackOpen);return}
+disarm();const r=sellAllPending(p.pid);if(r){toast(`${r.n} ${r.n===1?"Karte":"Karten"} verkauft · +🪙 ${fmt(r.sum)}`);finishPack()}}
 /* ---------- Start ---------- */
 function initV18(){
 $("modal").addEventListener("click",e=>{if(e.target.id==="modal"){closeModal();return}const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;
@@ -1133,7 +1349,7 @@ $("packOpenContent").addEventListener("click",e=>{const c=e.target.closest(".pca
 $("invGrid").addEventListener("click",e=>{const t=e.target.closest("[data-cid]");if(t)openInv(t.dataset.cid)});
 $("dupBtn").onclick=openDupConfirm;
 $("draftContent").addEventListener("click",onDraftClick);
-initShop();initBp();initEq();
+initShop();initBp();initEq();initCup();initCosShop();
 initHome();
 $("adminLink").onclick=e=>{e.preventDefault();openPin()};
 $("plSort").onchange=e=>{plSort=e.target.value;renderPlayers()};
