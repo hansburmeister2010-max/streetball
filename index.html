@@ -450,7 +450,7 @@ body[data-skin] :is(.pack,.cfr,.cbn,.cbd,.cth,.ctt,.pcard[style*="--pa"]){--gold
 <section id="cup" class="view hidden"><div class="head"><h3>Pokal</h3><p>K.-o.-Turnier mit deinem eigenen Team</p></div><div id="cupContent"></div></section>
 <section id="league" class="view hidden"><div class="head"><h3>Liga</h3><p>20 Teams · 2 Spiele pro Tag · bis Monatsende</p></div><div id="leagueContent"></div></section>
 <section id="admin" class="view hidden"><button class="secondary" onclick="show('packs')">← Packs</button><div class="head"><h3>Admin · Zieh-Wahrscheinlichkeiten</h3><p>Chancen pro GES-Bereich für den Standard-Pack</p></div><div id="adminContent"></div></section>
-</main><footer><span>STREETBALL ULTIMATE TEAM · VERSION 4.6 · <a href="#" id="adminLink">Admin</a></span><span>Eine Liga. Ein Court. Eure Geschichte.</span></footer></div>
+</main><footer><span>STREETBALL ULTIMATE TEAM · VERSION 4.7 · <a href="#" id="adminLink">Admin</a></span><span>Eine Liga. Ein Court. Eure Geschichte.</span></footer></div>
 <nav class="bnav off" id="bnav" aria-label="Hauptmenü"><button data-view="home"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30L32 10l24 20M14 26v28h12V38h12v16h12V26"/></svg><span>Start</span></button><button data-view="packs" data-also="packs packOpen shop"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="6" width="36" height="52" rx="4"/><path d="M14 14h36M14 50h36"/><circle cx="32" cy="32" r="9"/><path d="M23 32h18M32 23v18"/></svg><span>Packs</span></button><button data-view="draft"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="10" width="36" height="46" rx="3"/><path d="M26 10V5h12v5M22 24l8 8m0-8l-8 8"/><circle cx="41" cy="43" r="3.5"/><path d="M24 46c9 0 13-6 15-13"/></svg><span>Draft</span></button><button data-view="inventory" data-also="inventory collection cardDetail compare types"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="14" width="26" height="38" rx="3"/><rect x="28" y="10" width="26" height="38" rx="3" transform="rotate(8 41 29)"/></svg><span>Sammlung</span></button></nav><div id="overlay" aria-live="polite"></div><div id="modal"></div><div id="toast" role="status"></div>
 <script>
 const lsSafeGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
@@ -1028,7 +1028,7 @@ ${nx?`<p class="muted">Noch <b>${fmt(li.need-li.cur)} XP</b> bis Level ${nx} · 
 function renderSettings(){const s=state;if(!s||!activeProfile)return;
 $("settingsContent").innerHTML=`<div class="panel"><div class="kicker">PROFIL</div><p style="margin:8px 0">Angemeldet als <b>${esc(activeProfile.name)}</b>${activeProfile.pin?" 🔒":""}</p><div class="actions" style="margin-top:0"><button class="primary" onclick="showProfiles()">Profil wechseln</button></div></div>
 <div class="panel" style="margin-top:14px"><div class="kicker">ADMIN</div><p class="muted">Ziehwahrscheinlichkeiten der Packs einstellen (PIN nötig).</p><div class="actions" style="margin-top:0"><button class="secondary" onclick="openPin()">Admin öffnen</button></div></div>
-<div class="panel" style="margin-top:14px"><div class="kicker">INFO</div><p class="muted" style="line-height:1.55">Streetball Ultimate Team · Version 4.6<br>Dein Spielstand liegt in diesem Browser und gehört zu diesem Link. Wenn du den Browser-Speicher löschst oder einen anderen Link benutzt, startest du von vorn.</p></div>`}
+<div class="panel" style="margin-top:14px"><div class="kicker">INFO</div><p class="muted" style="line-height:1.55">Streetball Ultimate Team · Version 4.7<br>Dein Spielstand liegt in diesem Browser und gehört zu diesem Link. Wenn du den Browser-Speicher löschst oder einen anderen Link benutzt, startest du von vorn.</p></div>`}
 
 function initHome(){$("homeContent").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;const g=b.dataset.go;if(g==="compare")openCompare();else show(g)});
 document.querySelectorAll(".bnav button").forEach(b=>b.onclick=()=>show(b.dataset.view))}
@@ -1466,7 +1466,7 @@ let l=DTEAMS.filter(t=>t.d===tier&&!used.includes(t.id));if(!l.length)l=DTEAMS.f
 
 
 /* ===================== V4.5 · Liga ===================== */
-const LG_DAILY=2,LG_MAX=57,LG_XP={game:120,win:80,done:400};
+const LG_DAILY=2,LG_MAX=62,LG_XP={game:120,win:80,done:400};
 const LG_REW=[25000,15000,10000,6000,6000,6000,3000,3000,3000,3000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000];   /* Coins je Platz 1-20, Gems = Coins ÷ 10 */
 const LG_PK={1:["title_lg1","frame_lg1","banner_lg1","badge_lg1"],2:["title_lg2","banner_lg2","badge_lg2"],3:["title_lg3","banner_lg3","badge_lg3"],4:["title_lg4","badge_lg4"],5:["title_lg5","badge_lg5"]};
 {const N=[["title","lg1","Ligameister","l","Platz 1 in der Liga."],["title","lg2","Vizemeister","l","Platz 2 in der Liga."],["title","lg3","Liga-Podium","e","Platz 3 in der Liga."],["title","lg4","Liga-Elite","e","Platz 4 in der Liga."],["title","lg5","Liga-Stammspieler","r","Platz 5 in der Liga."],
@@ -1504,51 +1504,58 @@ function lgSimBots(lg,md){const o=lgOrd(lg.m),rows=[];for(const [i,j] of lgPairs
 function lgRank(t){return Object.keys(t).sort((a,b)=>{const A=t[a],B=t[b];return B[0]-A[0]||(B[4]-B[5])-(A[4]-A[5])||B[4]-A[4]||(a<b?-1:1)})}
 const lgMonth=()=>cupToday().slice(0,7);
 function lgNewSeason(s){const day=cupToday(),p=day.split("-").map(Number),dim=new Date(p[0],p[1],0).getDate(),left=dim-p[2]+1,N=Math.max(2,Math.min(LG_MAX,left*LG_DAILY)),tbl={};
-lgOrd(day.slice(0,7)).forEach(id=>tbl[id]=lgZero());s.lg={m:day.slice(0,7),N,md:0,tname:s.cteam.name,tset:false,d:{day:"",n:0},tbl,hist:[],last:null,done:false,place:0}}
-function lgFinish(s,forfeit){const lg=s.lg;if(!lg||lg.done)return null;
-while(lg.md<lg.N){const md=lg.md,opp=lgMyOpp(lg,md);lgSimBots(lg,md);lg.tbl.me[3]++;lg.tbl[opp][0]+=3;lg.tbl[opp][1]++;lg.md++}
+lgOrd(day.slice(0,7)).forEach(id=>tbl[id]=lgZero());s.lg={m:day.slice(0,7),N,st:day,md:0,au:0,tname:s.cteam.name,tset:false,d:{day:"",n:0},tbl,hist:[],last:null,done:false,place:0}}
+/* Spieltage laufen nach dem Kalender: 2 pro Tag. Was du bis Tagesende nicht selbst spielst, wird automatisch mit deiner Aufstellung gespielt. */
+function lgDi(lg){const a=lg.st.split("-").map(Number),b=cupToday().split("-").map(Number);return Math.max(0,Math.round((Date.UTC(b[0],b[1]-1,b[2])-Date.UTC(a[0],a[1]-1,a[2]))/864e5))}
+function lgAuto(s,lg){const md=lg.md,opp=lgMyOpp(lg,md),ck=cupTeamCheck(s);let a=0,b=20;
+if(ck.ok){const mine={};DSLOTS.forEach(k=>mine[k]=cardMap.get(s.cteam.slots[k]));const r=lgScore(evalObj(mine).R-lgRate(opp));a=r.a;b=r.b}
+lgBook(lg.tbl,"me",opp,a,b);const rows=lgSimBots(lg,md);lg.last={md:md+1,rows:[["me",opp,a,b],...rows]};lg.hist.unshift([md+1,opp,a,b,1]);lg.hist=lg.hist.slice(0,8);lg.md++;lg.au=(lg.au||0)+1}
+function lgCatchUp(s,full){const lg=s.lg;if(!lg||lg.done)return;const t=full?lg.N:Math.min(lg.N,2*lgDi(lg));while(lg.md<t)lgAuto(s,lg);if(lg.md>=lg.N&&!lg.done)lgFinish(s)}
+function lgFinish(s){const lg=s.lg;if(!lg||lg.done)return null;
+while(lg.md<lg.N)lgAuto(s,lg);
 const rk=lgRank(lg.tbl),place=rk.indexOf("me")+1,coins=LG_REW[place-1]||1000,gems=Math.floor(coins/10),items=[];
 s.coins+=coins;s.gems+=gems;(LG_PK[place]||[]).forEach(id=>{if(!s.cos.includes(id)){s.cos.push(id);items.push(id)}});addXp(s,LG_XP.done);
-lg.done=true;lg.place=place;s.lgLast={m:lg.m,place,pts:lg.tbl.me[0],coins,gems,items,tname:lg.tname,forfeit:!!forfeit};return{place,coins,gems,items}}
-function lgEnsure(){const s=state;if(!s)return;const m=lgMonth();if(s.lg&&s.lg.m===m)return;
-tx(s=>{if(s.lg&&!s.lg.done)lgFinish(s,true);lgNewSeason(s)})}
-function lgPlay(){return tx(s=>{const lg=s.lg;if(!lg||lg.done||lg.m!==lgMonth())return{err:"none"};const day=cupToday(),d=lg.d.day===day?lg.d:{day,n:0};if(d.n>=LG_DAILY)return{err:"limit"};const ck=cupTeamCheck(s);if(!ck.ok)return ck;
+lg.done=true;lg.place=place;s.lgLast={m:lg.m,place,pts:lg.tbl.me[0],coins,gems,items,tname:lg.tname,au:lg.au||0};return{place,coins,gems,items}}
+function lgEnsure(){const s=state;if(!s)return;const m=lgMonth(),L=s.lg;
+if(L&&L.m===m&&(L.done||L.md>=Math.min(L.N,2*lgDi(L))))return;
+tx(s=>{if(s.lg&&s.lg.m!==m){lgCatchUp(s,true);if(!s.lg.done)lgFinish(s)}else if(s.lg)lgCatchUp(s,false);if(!s.lg||s.lg.m!==m)lgNewSeason(s)})}
+function lgPlay(){return tx(s=>{let lg=s.lg;if(!lg||lg.m!==lgMonth())return{err:"none"};lgCatchUp(s,false);lg=s.lg;if(lg.done)return{err:"none"};const day=cupToday(),d=lg.d.day===day?lg.d:{day,n:0};if(Math.min(lg.N,2*(lgDi(lg)+1))-lg.md<1)return{err:"limit"};const ck=cupTeamCheck(s);if(!ck.ok)return ck;
 const md=lg.md,opp=lgMyOpp(lg,md),mine={};DSLOTS.forEach(k=>mine[k]=cardMap.get(s.cteam.slots[k]));
 const A=evalObj(mine).R,B=lgRate(opp),r=lgScore(A-B);lgBook(lg.tbl,"me",opp,r.a,r.b);const rows=lgSimBots(lg,md);
 lg.last={md:md+1,rows:[["me",opp,r.a,r.b],...rows]};lg.hist.unshift([md+1,opp,r.a,r.b]);lg.hist=lg.hist.slice(0,8);d.n++;lg.d=d;lg.md++;addXp(s,LG_XP.game+(r.a>r.b?LG_XP.win:0));
 const out={ok:true,a:r.a,b:r.b,opp,md:md+1};if(lg.md>=lg.N)out.fin=lgFinish(s,false);return out})}
 function lgSetName(n){return tx(s=>{const lg=s.lg;if(!lg)return{err:"none"};if(lg.tset)return{err:"nameset"};lg.tname=cupSanName(n);lg.tset=true;return{ok:true}})}
-const lgLeft=s=>{const lg=s&&s.lg;if(!lg||lg.done)return 0;const d=lg.d.day===cupToday()?lg.d.n:0;return Math.max(0,Math.min(LG_DAILY-d,lg.N-lg.md))};
+const lgLeft=s=>{const lg=s&&s.lg;if(!lg||lg.done)return 0;return Math.max(0,Math.min(LG_DAILY,Math.min(lg.N,2*(lgDi(lg)+1))-lg.md))};
 const lgBadge=()=>{const l=state&&state.lg&&state.lg.m===lgMonth()?lgLeft(state):LG_DAILY;return l?`<span class="tbadge">${l} FREI</span>`:""};
 /* --- Speicher-Prüfung (alles optional) --- */
 function lgSan(o){if(!o||typeof o!=="object"||typeof o.m!=="string"||!/^\d{4}-\d\d$/.test(o.m))return null;const N=Math.floor(+o.N),md=Math.floor(+o.md);if(!(N>=2&&N<=LG_MAX&&md>=0&&md<=N))return null;
-const ids=lgOrd(o.m),tbl={};for(const id of ids){const r=o.tbl&&o.tbl[id];if(!Array.isArray(r)||r.length!==6||!r.every(v=>Number.isFinite(+v)&&+v>=0))return null;tbl[id]=r.map(v=>Math.min(99999,Math.floor(+v)))}
+const dim=new Date(+o.m.slice(0,4),+o.m.slice(5,7),0).getDate(),st=typeof o.st==="string"&&/^\d{4}-\d\d-\d\d$/.test(o.st)?o.st:o.m+"-"+String(Math.max(1,dim-Math.floor(N/2)+1)).padStart(2,"0");const ids=lgOrd(o.m),tbl={};for(const id of ids){const r=o.tbl&&o.tbl[id];if(!Array.isArray(r)||r.length!==6||!r.every(v=>Number.isFinite(+v)&&+v>=0))return null;tbl[id]=r.map(v=>Math.min(99999,Math.floor(+v)))}
 const d=o.d&&typeof o.d.day==="string"&&/^\d{4}-\d\d-\d\d$/.test(o.d.day)?{day:o.d.day,n:Math.max(0,Math.min(9,Math.floor(+o.d.n)||0))}:{day:"",n:0},okT=id=>id==="me"||lgTm.has(id),nn=v=>Math.max(0,Math.floor(+v)||0);
-const hist=(Array.isArray(o.hist)?o.hist:[]).filter(h=>Array.isArray(h)&&h.length===4&&okT(h[1])).slice(0,8).map(h=>[nn(h[0]),h[1],nn(h[2]),nn(h[3])]);
+const hist=(Array.isArray(o.hist)?o.hist:[]).filter(h=>Array.isArray(h)&&(h.length===4||h.length===5)&&okT(h[1])).slice(0,8).map(h=>[nn(h[0]),h[1],nn(h[2]),nn(h[3]),h[4]?1:0]);
 let last=null;if(o.last&&Array.isArray(o.last.rows)){const rows=o.last.rows.filter(r=>Array.isArray(r)&&r.length===4&&okT(r[0])&&okT(r[1])).slice(0,10).map(r=>[r[0],r[1],nn(r[2]),nn(r[3])]);if(rows.length)last={md:Math.max(1,nn(o.last.md)),rows}}
-return{m:o.m,N,md,tname:cupSanName(o.tname),tset:o.tset===true,d,tbl,hist,last,done:o.done===true&&md>=N,place:Math.min(20,nn(o.place))}}
+return{m:o.m,N,st,au:nn(o.au),md,tname:cupSanName(o.tname),tset:o.tset===true,d,tbl,hist,last,done:o.done===true&&md>=N,place:Math.min(20,nn(o.place))}}
 function lgLastSan(o){if(!o||typeof o!=="object"||typeof o.m!=="string"||!/^\d{4}-\d\d$/.test(o.m))return null;const pl=Math.floor(+o.place);if(!(pl>=1&&pl<=20))return null;const nn=v=>Math.max(0,Math.floor(+v)||0);
-return{m:o.m,place:pl,pts:nn(o.pts),coins:nn(o.coins),gems:nn(o.gems),items:(Array.isArray(o.items)?o.items:[]).filter(cosOk),tname:cupSanName(o.tname),forfeit:o.forfeit===true}}
+return{m:o.m,place:pl,pts:nn(o.pts),coins:nn(o.coins),gems:nn(o.gems),items:(Array.isArray(o.items)?o.items:[]).filter(cosOk),tname:cupSanName(o.tname),au:nn(o.au)}}
 /* --- Anzeige --- */
 const LG_MN=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
 const lgMName=m=>LG_MN[+m.slice(5,7)-1]+" "+m.slice(0,4);
 const lgPlaceTxt=p=>p===1?"🏆 Ligameister":p===2?"🥈 Vizemeister":p===3?"🥉 Platz 3":"Platz "+p;
 function lgRoster(id){const o=lgObj(id);return `<div class="cpro">${DSLOTS.map(k=>`<div><span class="muted">${k}</span> ${esc(o[k].name)} <b>${o[k].ges}</b></div>`).join("")}</div>`}
 function lgSummary(L){const it=L.items.map(id=>cosMap.get(id).name);return `<div class="panel cplast"><div class="kicker">ABGESCHLOSSENE SAISON · ${esc(lgMName(L.m).toUpperCase())}</div><h3 style="margin:6px 0">${lgPlaceTxt(L.place)} <span class="muted" style="font-size:13px">· ${L.pts} Punkte</span></h3>
-<p style="margin:0 0 8px">Belohnung: <b>🪙 ${fmt(L.coins)}</b> · <b>${GEM_SVG} ${fmt(L.gems)}</b></p>${it.length?`<p style="margin:0 0 8px">Neu freigeschaltet: <b>${it.map(esc).join(", ")}</b></p>`:""}${L.forfeit?`<p class="muted" style="margin:0;font-size:12px">Nicht gespielte Spiele wurden als Niederlage gewertet.</p>`:""}</div>`}
+<p style="margin:0 0 8px">Belohnung: <b>🪙 ${fmt(L.coins)}</b> · <b>${GEM_SVG} ${fmt(L.gems)}</b></p>${it.length?`<p style="margin:0 0 8px">Neu freigeschaltet: <b>${it.map(esc).join(", ")}</b></p>`:""}${L.au?`<p class="muted" style="margin:0;font-size:12px">${L.au} ${L.au===1?"Spiel wurde":"Spiele wurden"} automatisch für dich gespielt.</p>`:""}</div>`}
 function renderLeague(){const s=state;if(!s||!$("leagueContent"))return;const lg=s.lg;if(!lg||lg.m!==lgMonth()){$("leagueContent").innerHTML=(s.lgLast?`<div style="margin-bottom:14px">${lgSummary(s.lgLast)}</div>`:"")+`<div class="panel muted">Neue Saison wird vorbereitet …</div>`;return}
 const my=lg.tname,left=lgLeft(s),rk=lgRank(lg.tbl),place=rk.indexOf("me")+1,T=lg.tbl.me,pct=Math.round(lg.md/lg.N*100),ck=cupTeamCheck(s),
  mine=ck.ok?(()=>{const o={};DSLOTS.forEach(k=>o[k]=cardMap.get(s.cteam.slots[k]));return evalObj(o).R})():null;
 let h=`<div class="panel"><div class="kicker">LIGA · ${esc(lgMName(lg.m).toUpperCase())}</div><div class="bplv" style="margin-top:6px"><b>Spieltag ${Math.min(lg.md+(lg.done?0:1),lg.N)} / ${lg.N}</b><span class="grow"></span><span class="muted">Heute frei: <b style="color:var(--tx)">${left} / ${LG_DAILY}</b></span></div><div class="xpb bpbar"><i style="width:${pct}%"></i></div>
 <div class="cpst"><div><b>${lg.md?place+".":"–"}</b>Platz</div><div><b>${T[0]}</b>Punkte</div><div><b>${T[1]}-${T[2]}-${T[3]}</b>S-U-N</div></div>
-<p class="muted" style="margin:10px 0 0;font-size:12px">${LG_DAILY} Spiele pro Tag gegen die 19 Bot-Teams. Sieg 3 Punkte, Unentschieden 1, Niederlage 0. Die Saison endet am Monatsende – nicht gespielte Spiele zählen dann als Niederlage. Dein Team darfst du jederzeit ändern.</p></div>`;
+<p class="muted" style="margin:10px 0 0;font-size:12px">${LG_DAILY} Spiele pro Tag gegen die 19 Bot-Teams. Sieg 3 Punkte, Unentschieden 1, Niederlage 0. Jeder Tag hat 2 Spieltage. Was du bis zum Tagesende nicht selbst spielst, wird automatisch mit deiner gespeicherten Aufstellung gespielt (fehlt ein Spieler im Team, zählt es als Niederlage). Die Saison endet am Monatsende. Dein Team darfst du jederzeit ändern.</p></div>`;
 if(lg.done)h+=`<div style="margin-top:14px">${s.lgLast?lgSummary(s.lgLast):""}<p class="muted" style="margin:10px 0 0;font-size:12px">Die nächste Saison startet am Monatsersten.</p></div>`;
 else{const opp=lgMyOpp(lg,lg.md),B=lgRate(opp),Tm=lgTm.get(opp);
 h+=`<div class="panel" style="margin-top:14px"><div class="kicker">SPIELTAG ${lg.md+1}</div><h3 style="margin:6px 0">${esc(my)} <span class="muted">gegen</span> ${esc(Tm.name)}</h3>
 <div class="dstat"><span>Gegner <b>${CUP_DNAME[Tm.d]}</b></span><span>Dein Team <b>${mine!==null?dR(mine):"–"}</b></span><span>Gegner <b>${dR(B)}</b></span></div>${lgRoster(opp)}
 <div class="fin"><button class="primary big" data-lg="play"${left<1||!ck.ok?" disabled":""}>Spiel starten</button></div>
 <p class="muted" style="margin:8px 0 0;font-size:12px">${left<1?"Heute hast du keine Spiele mehr frei. Morgen gibt es neue.":!ck.ok?(ck.err==="dup"?"Im Team steht ein Spieler doppelt.":"Stelle erst alle 5 Plätze mit Karten aus deiner Sammlung auf."):""}</p></div>`}
-if(lg.hist.length){const q=lg.hist[0],w=q[2]>q[3],dr=q[2]===q[3];h+=`<div class="panel" style="margin-top:14px"><div class="kicker">LETZTES SPIEL · SPIELTAG ${q[0]}</div><h3 style="margin:6px 0">${dr?"Unentschieden":w?"Sieg":"Niederlage"} ${q[2]} : ${q[3]} <span class="muted" style="font-size:13px">gegen ${esc(lgNm(q[1],my))}</span></h3></div>`}
+if(lg.hist.length){const q=lg.hist[0],w=q[2]>q[3],dr=q[2]===q[3];h+=`<div class="panel" style="margin-top:14px"><div class="kicker">LETZTES SPIEL · SPIELTAG ${q[0]}</div><h3 style="margin:6px 0">${dr?"Unentschieden":w?"Sieg":"Niederlage"} ${q[2]} : ${q[3]} <span class="muted" style="font-size:13px">gegen ${esc(lgNm(q[1],my))}${q[4]?" · automatisch gespielt":""}</span></h3></div>`}
 h+=`<div class="panel" style="margin-top:14px"><div class="kicker">TABELLE</div><div class="lgt"><div class="lgh"><span>#</span><span>Team</span><span>Sp</span><span>S</span><span>U</span><span>N</span><span>Diff</span><span>Pkt</span></div>${rk.map((id,i)=>{const r=lg.tbl[id],df=r[4]-r[5];return `<div class="lgr${id==="me"?" me":""}${i<5?" top":""}${i===4?" cut":""}"><span>${i+1}</span><span class="lgn">${esc(lgNm(id,my))}</span><span>${r[1]+r[2]+r[3]}</span><span>${r[1]}</span><span>${r[2]}</span><span>${r[3]}</span><span>${df>0?"+":""}${df}</span><b>${r[0]}</b></div>`}).join("")}</div>
 <p class="muted" style="margin:8px 0 0;font-size:12px">Die Plätze 1–5 (markiert) bekommen zusätzlich Titel &amp; Kosmetik.</p></div>`;
 h+=`<div class="panel" style="margin-top:14px"><div class="kicker">DEIN LIGA-TEAM</div><div class="cpname"><input id="lgName" maxlength="24" value="${esc(lg.tname)}" aria-label="Teamname"${lg.tset?" disabled":""}><button class="secondary" data-lg="name"${lg.tset?" disabled":""}>${lg.tset?"Gesperrt":"Speichern"}</button></div>
