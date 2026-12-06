@@ -337,6 +337,8 @@ footer a{color:#8b8a96}
 .b2 .b2g{font-size:50px;font-weight:900;fill:#ffffff}.b2 .b2p{font-size:12px;fill:#2fd4b0;letter-spacing:.14em;font-weight:700}.b2 .b2n{fill:#ffffff;font-weight:900;font-style:italic;letter-spacing:.02em}.b2 .b2l{font-size:12px;fill:#7fe5cf}.b2 .b2v{font-size:15px;fill:#ffffff;font-weight:900}
 .avatar.bot2{font-size:10px;background:#0b1512;border-color:#2fd4b0;color:#2fd4b0}
 
+/* V3.9 Ergebnis nach dem Pack */
+.rbtns{display:grid;gap:10px;margin-top:16px}.rbtns button{width:100%}
 /* V3.5 Pack-Ansicht: alles auf einen Blick, ohne Scrollen */
 #packOpen .head{display:none}
 body:has(#packOpen:not(.hidden) .pokwrap) header.top,body:has(#packOpen:not(.hidden) .pokwrap) .bnav,body:has(#packOpen:not(.hidden) .pokwrap) #mainNav{display:none!important}
@@ -436,7 +438,7 @@ body:where([data-skin="silver"]){background:radial-gradient(ellipse at 50% -20%,
 <section id="cosshop" class="view hidden"><div class="head"><h3>Kosmetik-Shop</h3><p>Gestalte dein Profil mit Gems</p></div><div id="cosShopContent"></div></section>
 <section id="cup" class="view hidden"><div class="head"><h3>Pokal</h3><p>K.-o.-Turnier mit deinem eigenen Team</p></div><div id="cupContent"></div></section>
 <section id="admin" class="view hidden"><button class="secondary" onclick="show('packs')">← Packs</button><div class="head"><h3>Admin · Zieh-Wahrscheinlichkeiten</h3><p>Chancen pro GES-Bereich für den Standard-Pack</p></div><div id="adminContent"></div></section>
-</main><footer><span>STREETBALL ULTIMATE TEAM · VERSION 3.8 · <a href="#" id="adminLink">Admin</a></span><span>Eine Liga. Ein Court. Eure Geschichte.</span></footer></div>
+</main><footer><span>STREETBALL ULTIMATE TEAM · VERSION 4.2 · <a href="#" id="adminLink">Admin</a></span><span>Eine Liga. Ein Court. Eure Geschichte.</span></footer></div>
 <nav class="bnav off" id="bnav" aria-label="Hauptmenü"><button data-view="home"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30L32 10l24 20M14 26v28h12V38h12v16h12V26"/></svg><span>Start</span></button><button data-view="packs" data-also="packs packOpen shop"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="6" width="36" height="52" rx="4"/><path d="M14 14h36M14 50h36"/><circle cx="32" cy="32" r="9"/><path d="M23 32h18M32 23v18"/></svg><span>Packs</span></button><button data-view="draft"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="10" width="36" height="46" rx="3"/><path d="M26 10V5h12v5M22 24l8 8m0-8l-8 8"/><circle cx="41" cy="43" r="3.5"/><path d="M24 46c9 0 13-6 15-13"/></svg><span>Draft</span></button><button data-view="inventory" data-also="inventory collection cardDetail compare types"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="14" width="26" height="38" rx="3"/><rect x="28" y="10" width="26" height="38" rx="3" transform="rotate(8 41 29)"/></svg><span>Sammlung</span></button></nav><div id="overlay" aria-live="polite"></div><div id="modal"></div><div id="toast" role="status"></div>
 <script>
 const lsSafeGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
@@ -663,8 +665,9 @@ ${pend?`<p class="muted">Schließe zuerst dein offenes Pack ab.</p>`:`<button cl
 <div class="panel" style="margin-top:14px"><div class="kicker">ZIEH-WAHRSCHEINLICHKEITEN</div><p class="muted">Chance pro gezogener Karte. Bereiche ohne verfügbare Karten sind leer – ihre Chance wird auf die übrigen Bereiche verteilt.</p>${rows.map(r=>`<div class="oddrow${r.p>0?"":" off"}"><span>${r.key} GES · ${r.list.length} Karten</span><b>${r.p>0?pct(r.p):"–"}</b></div>`).join("")}</div>
 <div class="panel" style="margin-top:14px"><div class="kicker">DEINE STATISTIK</div><div class="statline"><div><b>${s.stats.bought}</b><span class="muted">Packs gekauft</span></div><div><b>${s.stats.opened}</b><span class="muted">Packs geöffnet</span></div><div><b>${s.stats.kept}</b><span class="muted">Karten behalten</span></div><div><b>${s.stats.sold}</b><span class="muted">Karten verkauft</span></div></div></div>`}
 function preload(list){return Promise.race([Promise.all(list.map(c=>c.image?new Promise(r=>{const i=new Image();i.onload=i.onerror=r;i.src=c.image;i.decode&&i.decode().then(r,r)}):0)),new Promise(r=>setTimeout(r,700))])}
-async function buyAndOpen(kind){if(animating)return;animating=true;
-const r=buyPack(kind);
+const PACK_CD=500;let lastPackAt=0;   /* Pause zwischen zwei Pack-Käufen in Millisekunden – hier anpassbar */
+async function buyAndOpen(kind){if(animating)return;if(Date.now()-lastPackAt<PACK_CD)return;animating=true;
+const r=buyPack(kind);if(r&&r.ok)lastPackAt=Date.now();
 if(r.err==="pending"){animating=false;show("packOpen");return}
 if(r.err){animating=false;toast("Nicht genug Coins");return}
 lastResult=null;
@@ -672,12 +675,12 @@ await preload(state.pending.cards.map(c=>cardMap.get(c.cid)));playPackAnimation(
 
 /* ---------- Pack-Animation ---------- */
 let animTimers=[];const later=(fn,ms)=>animTimers.push(setTimeout(fn,ms));
-function finishAnim(){animTimers.forEach(clearTimeout);animTimers=[];animating=false;const ov=$("overlay");ov.className="";ov.innerHTML="";tx(s=>{if(s.pending)s.pending.anim=true});show("packOpen")}
+function finishAnim(){lastPackAt=Date.now();animTimers.forEach(clearTimeout);animTimers=[];animating=false;const ov=$("overlay");ov.className="";ov.innerHTML="";tx(s=>{if(s.pending)s.pending.anim=true});show("packOpen")}
 function playPackAnimation(){const p=state.pending;if(!p){animating=false;return}
 if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){finishAnim();return}
 const ov=$("overlay");ov.className="on";
 ov.innerHTML=`<div class="stage"><div class="stagebox" id="stageBox">${packArt()}</div><div class="dots">${p.cards.map(()=>"<i></i>").join("")}</div><button class="skip" id="skipBtn">Überspringen ›</button></div>`;
-$("skipBtn").onclick=finishAnim;const pk=ov.querySelector(".pack");pk.classList.add("shake");later(()=>reveal(0),850)}
+$("skipBtn").onclick=()=>{if(Date.now()-lastPackAt<PACK_CD)return;finishAnim()};const pk=ov.querySelector(".pack");pk.classList.add("shake");later(()=>reveal(0),850)}
 function reveal(i){const p=state.pending||{cards:[]};if(i>=p.cards.length){later(finishAnim,150);return}
 const c=cardMap.get(p.cards[i].cid),box=$("stageBox");if(!box)return;
 box.innerHTML=`<div class="stage"><div class="rev ${tierCls(c.ges)}"><div class="flip"><div class="face back">🏀</div><div class="face front">${cardTile(c,"").replace(' loading="lazy"',"")}</div></div></div></div>`;
@@ -699,7 +702,7 @@ box.innerHTML=`<div class="panel"><div class="kicker">PACK ABGESCHLOSSEN</div><h
 <p class="muted">${r.kept.length?r.kept.map(id=>{const c=cardMap.get(id);return`${c.name} (${c.ges})`}).join(" · "):"Du hast nichts behalten."}</p>
 <p class="muted">Verkauft: ${r.sold.length} ${r.sold.length===1?"Karte":"Karten"} · +🪙 ${fmt(got)}</p>
 ${r.xp?`<p class="muted">+${r.xp} XP${r.nw?` · ${r.nw} neue ${r.nw===1?"Karte":"Karten"} entdeckt`:""}</p>`:""}
-<div class="actions"><button class="primary" onclick="buyAndOpen(${r.kind?"'mega'":""})">${r.kind==="mega"?"Noch ein Mega-Pack (🪙 "+fmt(PACK_MEGA.price)+")":state.coins<PACK_PRICE?"🎁 Gratis-Pack":"Noch ein Pack (🪙 "+fmt(PACK_PRICE)+")"}</button><button class="secondary" onclick="show('inventory')">Zum Inventar</button></div></div>`;return}
+<div class="rbtns">${r.kind==="mega"?`<button class="primary big" onclick="buyAndOpen('mega')">Noch ein Mega-Pack · 🪙 ${fmt(PACK_MEGA.price)}</button><button class="secondary big" onclick="buyAndOpen()">${state.coins<PACK_PRICE?"🎁 Gratis-Pack":"Standard-Pack · 🪙 "+fmt(PACK_PRICE)}</button>`:`<button class="primary big" onclick="buyAndOpen()">${state.coins<PACK_PRICE?"🎁 Gratis-Pack öffnen":"Noch ein Pack · 🪙 "+fmt(PACK_PRICE)}</button><button class="secondary big" onclick="buyAndOpen('mega')">Mega-Pack · 🪙 ${fmt(PACK_MEGA.price)}</button>`}<button class="secondary big" onclick="show('inventory')">Zum Inventar</button></div></div>`;return}
 const kept=p.cards.filter(c=>c.st==="open").length,soldN=p.cards.length-kept,got=p.cards.reduce((a,c)=>a+(c.st==="sold"?c.price:0),0);
 const anyBig=p.cards.some(c=>c.st==="open"&&needsDouble(cardMap.get(c.cid).ges));
 box.innerHTML=`<div class="pokwrap"><div class="pocoin">🪙 <b>${fmt(state.coins)}</b> &nbsp;·&nbsp; 💎 <b>${fmt(state.gems||0)}</b></div><div class="pgrid${p.cards.length>4?" g6":""}">${p.cards.map((pc,i)=>{const key=p.pid+":"+i,c=cardMap.get(pc.cid);return`<div class="pcard${pc.st==="sold"?" sold":""}${armed===key?" armed":""}" data-i="${i}"><div class="pwrap">${cardTile(c,"")}<div class="stamp">VERKAUFT<br>+${fmt(pc.price||0)} 🪙</div></div><div class="plabel">${packLabel(pc,key)}</div></div>`}).join("")}</div>
@@ -1008,21 +1011,21 @@ ${nx?`<p class="muted">Noch <b>${fmt(li.need-li.cur)} XP</b> bis Level ${nx} · 
 function renderSettings(){const s=state;if(!s||!activeProfile)return;
 $("settingsContent").innerHTML=`<div class="panel"><div class="kicker">PROFIL</div><p style="margin:8px 0">Angemeldet als <b>${esc(activeProfile.name)}</b>${activeProfile.pin?" 🔒":""}</p><div class="actions" style="margin-top:0"><button class="primary" onclick="showProfiles()">Profil wechseln</button></div></div>
 <div class="panel" style="margin-top:14px"><div class="kicker">ADMIN</div><p class="muted">Ziehwahrscheinlichkeiten der Packs einstellen (PIN nötig).</p><div class="actions" style="margin-top:0"><button class="secondary" onclick="openPin()">Admin öffnen</button></div></div>
-<div class="panel" style="margin-top:14px"><div class="kicker">INFO</div><p class="muted" style="line-height:1.55">Streetball Ultimate Team · Version 3.8<br>Dein Spielstand liegt in diesem Browser und gehört zu diesem Link. Wenn du den Browser-Speicher löschst oder einen anderen Link benutzt, startest du von vorn.</p></div>`}
+<div class="panel" style="margin-top:14px"><div class="kicker">INFO</div><p class="muted" style="line-height:1.55">Streetball Ultimate Team · Version 4.2<br>Dein Spielstand liegt in diesem Browser und gehört zu diesem Link. Wenn du den Browser-Speicher löschst oder einen anderen Link benutzt, startest du von vorn.</p></div>`}
 
 function initHome(){$("homeContent").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;const g=b.dataset.go;if(g==="compare")openCompare();else show(g)});
 document.querySelectorAll(".bnav button").forEach(b=>b.onclick=()=>show(b.dataset.view))}
 
 /* ===================== V2.2 · Kartenshop ===================== */
 /* --- Zentrale Einstellungen (hier anpassen) --- */
-const SHOP_BASE=[[96,50000],[93,32000],[90,20000],[88,13000],[85,8000],[80,4000],[75,2000],[70,1000],[0,600]];   /* ab GES → Grundpreis (65–69 und darunter: 600) */
+const SHOP_BASE=[[96,75000],[93,48000],[90,30000],[88,19500],[85,12000],[80,6000],[75,3000],[70,1500],[0,900]];   /* ab GES → Grundpreis (65–69 und darunter: 600) */
 const SHOP_MARKUP={"gold":0,"standard":0,"the beginning":0,"origin":0,"bot":0,"summer":.10,"autumn":.10,"winter":.10,"spring":.10,"if":.20,"super sub":.20,"lockdown":.20,"maestro":.45,"endless":.45,"ankle breaker":.45,"sniper":.45,"titan":.45,"bot2":0,"clutch":.25,"rebirth":.25,"rising star":.25,"record breaker":.30,"rivalry":.30,"hero":.35,"trophy titan":.40,"monster":.45,"toty":.50,"monster destiny":.60,"icon":.70};
 const SHOP_N=5;
 const SHOP_P_REAL=[.70,.70,.30,.30,.30];   /* Wahrscheinlichkeit je Platz, eine Crew-Karte zu bekommen (Plätze 1–2 Crew-lastig, 3–5 Bot-lastig) */
 const SHOP_REFRESH=[1000,2000,5000,10000,25000,50000,100000];            /* 1. Neu-Mischen am Tag / jedes weitere */
 const isBotCard=c=>c.type==="Bot"||c.type==="Bot2";
 function shopMarkup(c){if(c.monster===true&&!/destiny/i.test(c.type||""))return SHOP_MARKUP["monster"];const m=SHOP_MARKUP[String(c.type||"").trim().toLowerCase()];return m===undefined?0:m}
-function shopPrice(c){let b=600;for(const [m,p] of SHOP_BASE)if(c.ges>=m){b=p;break}return Math.round(b*(1+shopMarkup(c)))}
+function shopPrice(c){let b=900;for(const [m,p] of SHOP_BASE)if(c.ges>=m){b=p;break}return Math.round(b*(1+shopMarkup(c)))}
 function shopDay(){if(window.__shopDay)return window.__shopDay;try{return new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Berlin",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date())}catch(e){return new Date().toISOString().slice(0,10)}}
 function shopSecsLeft(){try{const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Berlin",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).formatToParts(new Date()),g=t=>+p.find(x=>x.type===t).value;return 86400-(g("hour")*3600+g("minute")*60+g("second"))}catch(e){return 0}}
 function shopRng(str){let h=1779033703^str.length;for(let i=0;i<str.length;i++){h=Math.imul(h^str.charCodeAt(i),3432918353);h=h<<13|h>>>19}
