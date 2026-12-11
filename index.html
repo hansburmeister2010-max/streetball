@@ -510,7 +510,7 @@ body:has(#sim:not(.hidden)) .app{padding-top:6px;padding-bottom:10px;min-height:
 .cf-lv10::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid #2f7bff;pointer-events:none}
 .cb-skyline{background:linear-gradient(180deg,#0a1a38,#2a4a80)}.cb-goldrush{background:linear-gradient(180deg,#3a2606,#9a6a10)}.cb-polarlicht{background:linear-gradient(180deg,#04101c,#0a2a3a)}
 .tlwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:8px;padding-bottom:6px}
-.tlin{position:relative;height:196px}
+.tlin{position:relative;height:244px}
 .tltrack{position:absolute;left:0;right:0;top:136px;height:6px;border-radius:3px;background:var(--line)}
 .tlfill{position:absolute;left:0;top:136px;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--gold),#fff3b0);box-shadow:0 0 10px var(--gold)}
 .tlc{position:absolute;top:0;width:96px;display:flex;flex-direction:column;align-items:center}
@@ -523,8 +523,9 @@ body:has(#sim:not(.hidden)) .app{padding-top:6px;padding-bottom:10px;min-height:
 .tlc.done .tlt{opacity:.8}
 .tlme{position:absolute;top:119px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;z-index:3;pointer-events:none}
 .tlme span{width:34px;height:34px;border-radius:50%;background:var(--gold);color:#1a1208;display:grid;place-items:center;font-weight:900;font-size:12px;border:3px solid #fff;box-shadow:0 0 14px var(--gold),0 0 0 4px #0008}
-.tlme em{margin-top:46px;font-style:normal;background:var(--gold);color:#1a1208;font-weight:900;font-size:12px;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.tlme em{margin-top:84px;font-style:normal;background:var(--gold);color:#1a1208;font-weight:900;font-size:12px;border-radius:999px;padding:3px 10px;white-space:nowrap}
 .cb-hallenlicht{background:linear-gradient(180deg,#0a1220,#1c2a44)}.cb-asphalt{background:linear-gradient(180deg,#2a3a5c,#c2703a)}
+.tlcl{position:absolute;top:176px;left:50%;transform:translateX(-50%);background:var(--gold);color:#1a1208;border:0;border-radius:999px;font-weight:900;font-size:12px;padding:6px 12px;min-height:0;animation:tlp 1.4s infinite;box-shadow:0 0 12px var(--gold)}@keyframes tlp{50%{transform:translateX(-50%) scale(1.07)}}.tlc.rdy .tlt{opacity:1}.tlc.rdy .tll{color:var(--gold)}
 </style></head><body><svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true" focusable="false"><defs>
 <linearGradient id="gBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a3fd6"/><stop offset=".42" stop-color="#08124a"/><stop offset="1" stop-color="#02030d"/></linearGradient>
 <radialGradient id="gHalo" cx=".58" cy=".36" r=".55"><stop offset="0" stop-color="#3c68ff" stop-opacity=".6"/><stop offset="1" stop-color="#3c68ff" stop-opacity="0"/></radialGradient>
@@ -596,7 +597,7 @@ body:has(#sim:not(.hidden)) .app{padding-top:6px;padding-bottom:10px;min-height:
 <section id="advent" class="view hidden"><div class="head"><h3>Adventskalender</h3><p>24 Türchen · Gems &amp; Kosmetik</p></div><div id="adventContent"></div></section>
 <section id="levelrew" class="view hidden"><div class="head"><h3>Level-Belohnungen</h3><p>Rahmen, Titel, Gems &amp; mehr bis Level 200</p></div><div id="levelrewContent"></div></section>
 <section id="admin" class="view hidden"><button class="secondary" onclick="show('packs')">← Packs</button><div class="head"><h3>Admin · Zieh-Wahrscheinlichkeiten</h3><p>Chancen pro GES-Bereich für den Standard-Pack</p></div><div id="adminContent"></div></section>
-</main><footer><span>STREETBALL ULTIMATE TEAM · VERSION 6.0 · <a href="#" id="adminLink">Admin</a></span><span>Eine Liga. Ein Court. Eure Geschichte.</span></footer></div>
+</main><footer><span>STREETBALL ULTIMATE TEAM · VERSION 6.1 · <a href="#" id="adminLink">Admin</a></span><span>Eine Liga. Ein Court. Eure Geschichte.</span></footer></div>
 <nav class="bnav off" id="bnav" aria-label="Hauptmenü"><button data-view="home"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30L32 10l24 20M14 26v28h12V38h12v16h12V26"/></svg><span>Start</span></button><button data-view="packs" data-also="packs packOpen shop"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="6" width="36" height="52" rx="4"/><path d="M14 14h36M14 50h36"/><circle cx="32" cy="32" r="9"/><path d="M23 32h18M32 23v18"/></svg><span>Packs</span></button><button data-view="draft"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="10" width="36" height="46" rx="3"/><path d="M26 10V5h12v5M22 24l8 8m0-8l-8 8"/><circle cx="41" cy="43" r="3.5"/><path d="M24 46c9 0 13-6 15-13"/></svg><span>Draft</span></button><button data-view="inventory" data-also="inventory collection cardDetail compare types"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="14" width="26" height="38" rx="3"/><rect x="28" y="10" width="26" height="38" rx="3" transform="rotate(8 41 29)"/></svg><span>Sammlung</span></button></nav><div id="overlay" aria-live="polite"></div><div id="modal"></div><div id="toast" role="status"></div>
 <script>
 const lsSafeGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
@@ -745,7 +746,7 @@ switch(mode){case"ges_asc":return(a,b)=>a.ges-b.ges||nm(a,b)||ty(a,b);case"name_
 const mem={};let storageOK=true;
 function lsGet(k){if(k in mem)return mem[k];try{return localStorage.getItem(k)}catch(e){storageOK=false;return null}}
 function lsSet(k,v){try{localStorage.setItem(k,v);delete mem[k];return true}catch(e){storageOK=false;mem[k]=v;return false}}
-function freshState(){return{v:1,coins:START_COINS,nextUid:1,inv:[],pending:null,xp:0,seen:[],shop:null,gems:0,bp:null,cos:[],eq:{title:null,frame:null,banner:null,badges:[],theme:null},cteam:{name:"Mein Team",slots:{PG:null,SG:null,SF:null,PF:null,C:null}},cup:null,cupd:null,cstats:{n:0,w:0,f:0,sf:0,g:0,ms:[]},cupLast:null,lg:null,lgLast:null,adv:null,lvr:99,lvx:0,simcfg:null,sbench:[],simp:null,draft:null,dlast:null,dstats:{n:0,w:[0,0,0,0,0,0],paid:0,earned:0},stats:{bought:0,opened:0,kept:0,sold:0,soldCoins:0,spent:0}}}
+function freshState(){return{v:1,coins:START_COINS,nextUid:1,inv:[],pending:null,xp:0,seen:[],shop:null,gems:0,bp:null,cos:[],eq:{title:null,frame:null,banner:null,badges:[],theme:null},cteam:{name:"Mein Team",slots:{PG:null,SG:null,SF:null,PF:null,C:null}},cup:null,cupd:null,cstats:{n:0,w:0,f:0,sf:0,g:0,ms:[]},cupLast:null,lg:null,lgLast:null,adv:null,lvr:99,lvc:[],simcfg:null,sbench:[],simp:null,draft:null,dlast:null,dstats:{n:0,w:[0,0,0,0,0,0],paid:0,earned:0},stats:{bought:0,opened:0,kept:0,sold:0,soldCoins:0,spent:0}}}
 function loadState(){
 const raw=lsGet(SAVE_KEY);
 if(raw===null){const s=freshState();lsSet(SAVE_KEY,JSON.stringify(s));return s}
@@ -755,7 +756,7 @@ const seen=new Set();s.inv=(Array.isArray(o.inv)?o.inv:[]).filter(x=>x&&typeof x
 s.nextUid=Math.max(Number.isInteger(o.nextUid)?o.nextUid:1,1,...s.inv.map(x=>x.uid+1));
 Object.keys(s.stats).forEach(k=>{const v=o.stats?+o.stats[k]:NaN;if(Number.isFinite(v)&&v>=0)s.stats[k]=Math.floor(v)});
 const p=o.pending;if(p&&Array.isArray(p.cards)&&p.cards.length&&p.cards.every(c=>c&&cardMap.has(c.cid)))s.pending={pid:String(p.pid||Date.now()),anim:!!p.anim,free:!!p.free,kind:p.kind==="mega"?"mega":p.kind==="free"?"free":undefined,cards:p.cards.map(c=>c.st==="sold"?{cid:c.cid,st:"sold",price:Math.max(0,Math.floor(+c.price)||0)}:{cid:c.cid,st:"open"})};
-s.xp=Number.isFinite(+o.xp)?Math.max(0,Math.floor(+o.xp)):0;s.seen=[...new Set([...(Array.isArray(o.seen)?o.seen:[]).filter(okCid),...s.inv.map(x=>x.cid)])];s.draft=sanDraft(o.draft);s.dlast=sanLast(o.dlast);sanDStats(o.dstats,s.dstats);s.shop=shopSan(o.shop);s.gems=Number.isFinite(+o.gems)?Math.max(0,Math.floor(+o.gems)):0;s.bp=bpSan(o.bp);s.cos=cosSan(o.cos);s.eq=eqSan(o.eq,s.cos);s.cteam=cteamSan(o.cteam);s.cup=cupSan(o.cup);s.cupd=cupdSan(o.cupd);s.cstats=cstatsSan(o.cstats);s.cupLast=cupLastSan(o.cupLast);s.lg=lgSan(o.lg);s.lgLast=lgLastSan(o.lgLast);s.adv=advSan(o.adv);s.lvr=Number.isFinite(+o.lvr)?Math.max(99,Math.min(200,Math.floor(+o.lvr))):99;s.lvx=Number.isFinite(+o.lvx)?Math.max(0,Math.min(200,Math.floor(+o.lvx))):0;s.simcfg=simCfgSan(o.simcfg);s.sbench=Array.isArray(o.sbench)?[...new Set(o.sbench.filter(id=>cardMap.has(id)))].slice(0,3):[];s.simp=simpSan(o.simp);
+s.xp=Number.isFinite(+o.xp)?Math.max(0,Math.floor(+o.xp)):0;s.seen=[...new Set([...(Array.isArray(o.seen)?o.seen:[]).filter(okCid),...s.inv.map(x=>x.cid)])];s.draft=sanDraft(o.draft);s.dlast=sanLast(o.dlast);sanDStats(o.dstats,s.dstats);s.shop=shopSan(o.shop);s.gems=Number.isFinite(+o.gems)?Math.max(0,Math.floor(+o.gems)):0;s.bp=bpSan(o.bp);s.cos=cosSan(o.cos);s.eq=eqSan(o.eq,s.cos);s.cteam=cteamSan(o.cteam);s.cup=cupSan(o.cup);s.cupd=cupdSan(o.cupd);s.cstats=cstatsSan(o.cstats);s.cupLast=cupLastSan(o.cupLast);s.lg=lgSan(o.lg);s.lgLast=lgLastSan(o.lgLast);s.adv=advSan(o.adv);s.lvr=Number.isFinite(+o.lvr)?Math.max(99,Math.min(200,Math.floor(+o.lvr))):99;s.lvc=Array.isArray(o.lvc)?[...new Set(o.lvc.map(x=>Math.floor(+x)).filter(x=>x>=1&&x<=200))]:[];s.simcfg=simCfgSan(o.simcfg);s.sbench=Array.isArray(o.sbench)?[...new Set(o.sbench.filter(id=>cardMap.has(id)))].slice(0,3):[];s.simp=simpSan(o.simp);
 return s}catch(e){lsSet(SAVE_KEY+"_defekt_"+Date.now(),raw);const s=freshState();lsSet(SAVE_KEY,JSON.stringify(s));return s}}
 let state=null,curView="players",armed=null,armTimer=null,lastResult=null,animating=false,curModal=null;
 function tx(fn){state=loadState();const r=fn(state);state.coins=Math.max(0,state.coins);if(!lsSet(SAVE_KEY,JSON.stringify(state)))$("storeWarn").hidden=false;updateUI();flushXp();return r}
@@ -1112,10 +1113,9 @@ const lvlReward=L=>100+(L%5===0?150:0)+(L%10===0?250:0);                        
 function levelInfo(xp){let L=1,r=Math.max(0,Math.floor(+xp||0));while(L<MAX_LEVEL&&r>=xpNeed(L)){r-=xpNeed(L);L++}return{level:L,cur:L>=MAX_LEVEL?0:r,need:L>=MAX_LEVEL?0:xpNeed(L)}}
 let xpNews=[];
 function addXp(s,n){n=Math.floor(n);if(!(n>0))return;bpAddXp(s,n);let a=levelInfo(s.xp).level;if(a>=99)a=Math.min(a,Math.max(99,s.lvr||99));s.xp+=n;const b=levelInfo(s.xp).level;xpNews.push({n});
-for(let L=a+1;L<=b;L++){const c=lvlReward(L);s.coins+=c;xpNews.push({lvl:L,coins:c})}
-for(let L=Math.max(0,s.lvx||0)+1;L<=b;L++){const x=lvGrant(s,L);if(x&&(x.g||x.items.length))xpNews.push({lvl:0,xg:1,g:x.g,items:x.items})}if(b>(s.lvr||0))s.lvr=b;if(b>(s.lvx||0))s.lvx=b}
-function flushXp(){if(!xpNews.length)return;const xp=xpNews.filter(x=>x.n).reduce((a,x)=>a+x.n,0),lv=xpNews.filter(x=>x.lvl),ex=xpNews.filter(x=>x.xg);xpNews=[];
-if(lv.length||ex.length)setTimeout(()=>toast((lv.length?`⭐ Level ${lv[lv.length-1].lvl} erreicht! +${fmt(lv.reduce((a,x)=>a+x.coins,0))} 🪙`:`⭐ Belohnung`)+lvx(ex)),700)}
+for(let L=a+1;L<=b;L++){const c=lvlReward(L);s.coins+=c;xpNews.push({lvl:L,coins:c})}if(b>(s.lvr||0))s.lvr=b}
+function flushXp(){if(!xpNews.length)return;const xp=xpNews.filter(x=>x.n).reduce((a,x)=>a+x.n,0),lv=xpNews.filter(x=>x.lvl);xpNews=[];
+if(lv.length)setTimeout(()=>toast(`⭐ Level ${lv[lv.length-1].lvl} erreicht! +${fmt(lv.reduce((a,x)=>a+x.coins,0))} 🪙${lvReady()?" · 🎁 Belohnung zum Abholen!":""}`),700)}
 const discovered=s=>new Set([...(s.seen||[]),...s.inv.map(x=>x.cid)]);
 
 /* ---------- Icons ---------- */
@@ -1162,7 +1162,7 @@ ${advShow()?`<button class="tile wide adv" style="min-height:84px" data-go="adve
 </div>
 <button class="tile wide" style="min-height:84px" data-go="cup">${icon("cup")}<span class="tt"><b>POKAL</b><small>Mit deinem Team zum Pokalsieg</small></span>${cupBadge()}<span class="chev">›</span></button>
 <button class="tile wide" style="min-height:84px" data-go="league">${icon("trophy")}<span class="tt"><b>LIGA</b><small>20 Teams · 2 Spiele am Tag · Titel &amp; Preise</small></span>${lgBadge()}<span class="chev">›</span></button>
-<div class="rows">${trow("ranking","trophy","RANGLISTE","Sieh, wo ihr steht!")}${trow("botliga","bot","BOT-LIGA","50 fiktive KI-Spieler")}${trow("compare","compare","KARTENVERGLEICH","Zwei Karten gegenüberstellen")}${trow("cosinv","cos","PROFIL ANPASSEN","Titel, Rahmen, Banner &amp; mehr")}${trow("stats","stats","STATISTIKEN","Level, Sammlung &amp; Draft-Bilanz")}${trow("levelrew","types","LEVEL-BELOHNUNGEN","Rahmen, Titel &amp; Gems bis Level 200")}${trow("settings","gear","EINSTELLUNGEN","Profil &amp; Admin")}</div>
+<div class="rows">${trow("ranking","trophy","RANGLISTE","Sieh, wo ihr steht!")}${trow("botliga","bot","BOT-LIGA","50 fiktive KI-Spieler")}${trow("compare","compare","KARTENVERGLEICH","Zwei Karten gegenüberstellen")}${trow("cosinv","cos","PROFIL ANPASSEN","Titel, Rahmen, Banner &amp; mehr")}${trow("stats","stats","STATISTIKEN","Level, Sammlung &amp; Draft-Bilanz")}${trow("levelrew","types","LEVEL-BELOHNUNGEN",lvReady()?`🎁 ${lvReady()} zum Abholen!`:"Rahmen, Titel &amp; Gems bis Level 200")}${trow("settings","gear","EINSTELLUNGEN","Profil &amp; Admin")}</div>
 <p class="muted" style="text-align:center;margin:14px 0 0">Bald: Tauschen · weitere Kartentypen</p>`}
 
 /* ---------- Statistiken ---------- */
@@ -1180,7 +1180,7 @@ ${nx?`<p class="muted">Noch <b>${fmt(li.need-li.cur)} XP</b> bis Level ${nx} · 
 function renderSettings(){const s=state;if(!s||!activeProfile)return;
 $("settingsContent").innerHTML=`<div class="panel"><div class="kicker">PROFIL</div><p style="margin:8px 0">Angemeldet als <b>${esc(activeProfile.name)}</b>${activeProfile.pin?" 🔒":""}</p><div class="actions" style="margin-top:0"><button class="primary" onclick="showProfiles()">Profil wechseln</button></div></div>
 <div class="panel" style="margin-top:14px"><div class="kicker">ADMIN</div><p class="muted">Ziehwahrscheinlichkeiten der Packs einstellen (PIN nötig).</p><div class="actions" style="margin-top:0"><button class="secondary" onclick="openPin()">Admin öffnen</button></div></div>
-<div class="panel" style="margin-top:14px"><div class="kicker">INFO</div><p class="muted" style="line-height:1.55">Streetball Ultimate Team · Version 6.0<br>Dein Spielstand liegt in diesem Browser und gehört zu diesem Link. Wenn du den Browser-Speicher löschst oder einen anderen Link benutzt, startest du von vorn.</p></div>`}
+<div class="panel" style="margin-top:14px"><div class="kicker">INFO</div><p class="muted" style="line-height:1.55">Streetball Ultimate Team · Version 6.1<br>Dein Spielstand liegt in diesem Browser und gehört zu diesem Link. Wenn du den Browser-Speicher löschst oder einen anderen Link benutzt, startest du von vorn.</p></div>`}
 
 function initHome(){$("homeContent").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;const g=b.dataset.go;if(g==="compare")openCompare();else show(g)});
 document.querySelectorAll(".bnav button").forEach(b=>b.onclick=()=>show(b.dataset.view))}
@@ -2135,7 +2135,7 @@ if(SimEngine.sub(G,0,o,n)){SimEngine.ev(G,`Wechsel ${T.name}: ${n.first} für ${
 function simLoop(){if(SIMX.raf)return;SIMX.last=0;SIMX.raf=requestAnimationFrame(simFrame)}
 function simStep(G,sec){let r=sec;while(r>0&&!G.over){const d=Math.min(.05,r);SimEngine.step(G,d);r-=d;simAfter(G)}}
 function simAfter(G){const q=SIMX.cp;if(G.q!==q&&!G.over){SIMX.cp=G.q;if(SIMX.kind){const sn=SimEngine.snapshot(G);tx(s=>{if(s.simp)s.simp.cp=sn})}}
-if(G.t-SIMX.aiT>14){SIMX.aiT=G.t;SimEngine.aiTick(G,1)}}
+if(G.t-SIMX.aiT>14){SIMX.aiT=G.t;SimEngine.aiTick(G,1);if(SIMX.fast)SimEngine.aiSub(G,0)}}
 function simFrame(ts){SIMX.raf=0;const G=SIMX.G;if(!G||SIMX.applied)return;SIMX.raf=requestAnimationFrame(simFrame);
 if(curView!=="sim"){SIMX.last=0;return}
 if(!SIMX.last)SIMX.last=ts;let dt=Math.min(.1,(ts-SIMX.last)/1000);SIMX.last=ts;
@@ -2305,6 +2305,12 @@ const LV_COS=["title_veteran","badge_zenit","banner_skyline","theme_aurora","tit
 const LV_GEM=[1600,1700,1800,1900,2000,2100,2200,2300,2400,2500,2600,2700,2900,3100,3300,4900];
 const LV_REW=(()=>{const m={};Object.keys(LV_SMALL).forEach(L=>m[L]=LV_SMALL[L]);Object.keys(LV_FR).forEach(L=>m[L]={c:[LV_FR[L]]});let i=0;for(let L=102;L<=198;L+=3){if(m[L])continue;m[L]=i%2?{c:[LV_COS[(i-1)/2]]}:{g:LV_GEM[i/2]};i++}return m})();
 const lvExtra=L=>LV_REW[L]||null;
+const lvClaimed=L=>!!(state&&state.lvc&&state.lvc.includes(L));
+const lvReadyList=()=>{const lv=levelInfo(state.xp).level;return Object.keys(LV_REW).map(Number).filter(L=>L<=lv&&!lvClaimed(L)).sort((a,b)=>a-b)};
+const lvReady=()=>state?lvReadyList().length:0;
+function lvClaim(L){return tx(s=>{const lv=levelInfo(s.xp).level;L=Math.floor(+L);if(!LV_REW[L]||L>lv)return{err:"locked"};if(!s.lvc)s.lvc=[];if(s.lvc.includes(L))return{err:"done"};s.lvc.push(L);const x=lvGrant(s,L);return{ok:true,L,g:x?x.g:0,items:x?x.items:[]}})}
+function lvClaimAll(){return tx(s=>{const lv=levelInfo(s.xp).level;if(!s.lvc)s.lvc=[];let g=0,items=[],n=0;Object.keys(LV_REW).map(Number).sort((a,b)=>a-b).forEach(L=>{if(L<=lv&&!s.lvc.includes(L)){s.lvc.push(L);const x=lvGrant(s,L);if(x){g+=x.g;items=items.concat(x.items)}n++}});return{ok:n>0,n,g,items}})}
+function lvClaimClick(e){const b=e.target.closest("[data-lvc]");if(!b)return;const a=b.dataset.lvc;const r=a==="all"?lvClaimAll():lvClaim(a);if(r&&r.ok){toast("🎁 Abgeholt"+(r.g?" · +"+fmt(r.g)+" 💎":"")+(r.items&&r.items.length?" · "+r.items.map(id=>cosMap.get(id).name).join(", "):""))}renderLevelRew()}
 function lvGrant(s,L){const r=lvExtra(L);if(!r)return null;const out={g:0,items:[]};if(r.g){s.gems=(s.gems||0)+r.g;out.g=r.g}(r.c||[]).forEach(id=>{if(cosMap.has(id)&&!s.cos.includes(id)){s.cos.push(id);out.items.push(id)}});return out}
 const LV_KIND={title:"TITEL",badge:"ABZEICHEN",banner:"BANNER",theme:"THEME",skin:"APP-DESIGN",frame:"RAHMEN"};
 const lvIcon=r=>r.g?"💎":({title:"🏷️",badge:"🎖️",banner:"🖼️",theme:"🎨",skin:"📱",frame:"⭕"})[cosMap.get(r.c[0]).cat];
@@ -2319,12 +2325,12 @@ function renderLevelRew(){const s=state,box=$("levelrewContent");if(!s||!box)ret
 let idx=-1;keys.forEach((k,i)=>{if(lv>=k)idx=i});
 const mx=idx<0?P+W/2*Math.min(1,lv/keys[0]):idx>=keys.length-1?P+idx*W+W/2:P+idx*W+W/2+W*((lv-keys[idx]+li.cur/Math.max(1,li.need||1))/(keys[idx+1]-keys[idx]));
 const nxt=keys.find(k=>lv<k),pct=li.need?Math.round(li.cur/li.need*100):100;
-const cols=keys.map((k,i)=>{const r=LV_REW[k],done=lv>=k,fr=!!LV_FR[k];return `<div class="tlc${done?" done":""}${fr?" fr":""}" style="left:${P+i*W}px"><div class="tlt"><small>${lvKind(r)}</small>${lvNode(k,r)}<b>${esc(lvText(r).replace("Level-Rahmen","Rahmen"))}</b></div><i class="tld"></i><div class="tll">Lv ${k}${done?" ✔":""}</div></div>`}).join("");
+const rdy=lvReadyList().length;const cols=keys.map((k,i)=>{const r=LV_REW[k],done=lv>=k,cl=lvClaimed(k),fr=!!LV_FR[k];return `<div class="tlc${done?" done":""}${done&&!cl?" rdy":""}${fr?" fr":""}" style="left:${P+i*W}px"><div class="tlt"><small>${lvKind(r)}</small>${lvNode(k,r)}<b>${esc(lvText(r).replace("Level-Rahmen","Rahmen"))}</b></div><i class="tld"></i><div class="tll">Lv ${k}${cl?" ✔":""}</div>${done&&!cl?`<button class="tlcl" data-lvc="${k}">Abholen</button>`:""}</div>`}).join("");
 box.innerHTML=`<div class="panel"><div class="kicker">DEIN LEVEL</div><h2 style="margin:6px 0">Level ${lv}</h2><div class="plv"><span class="xpb"><i style="width:${pct}%"></i></span><span class="xpt">${li.need?fmt(li.cur)+" / "+fmt(li.need)+" XP":"MAX"}</span></div>
-${nxt?`<p class="muted" style="margin:10px 0 0;line-height:1.5">Nächste Belohnung bei <b>Level ${nxt}</b>: ${lvIcon(LV_REW[nxt])} <b>${esc(lvText(LV_REW[nxt]))}</b> · noch ${fmt(lvXpTo(s.xp,nxt))} XP</p>`:`<p class="muted" style="margin:10px 0 0">Alle Belohnungen erreicht. 🏆</p>`}</div>
+${rdy?`<button class="primary big" style="margin-top:12px;width:100%" data-lvc="all">🎁 ${rdy===1?"1 Belohnung":rdy+" Belohnungen"} abholen</button>`:""}${nxt?`<p class="muted" style="margin:10px 0 0;line-height:1.5">Nächste Belohnung bei <b>Level ${nxt}</b>: ${lvIcon(LV_REW[nxt])} <b>${esc(lvText(LV_REW[nxt]))}</b> · noch ${fmt(lvXpTo(s.xp,nxt))} XP</p>`:`<p class="muted" style="margin:10px 0 0">Alle Belohnungen erreicht. 🏆</p>`}</div>
 <div class="panel" style="margin-top:14px;padding-left:0;padding-right:0"><div class="kicker" style="padding:0 16px">BELOHNUNGEN · WISCH NACH RECHTS</div><p class="muted" style="margin:6px 16px 4px;font-size:12.5px;line-height:1.5">Alle 20 Level ein neuer Rahmen, der sich Stufe für Stufe weiterentwickelt. Bis Level 100 gibt es alle 5 Level eine kleine Belohnung, von Level 100 bis 200 alle 3 Level Gems oder Kosmetik.</p>
 <div class="tlwrap" id="tlWrap"><div class="tlin" style="width:${P*2+keys.length*W}px"><div class="tltrack"></div><div class="tlfill" style="width:${mx}px"></div>${cols}<div class="tlme" style="left:${mx}px"><span>DU</span><em>Lv ${lv}</em></div></div></div></div>`;
-const w=$("tlWrap");if(w)w.scrollLeft=Math.max(0,mx-w.clientWidth/2)}
+const w=$("tlWrap"),keep=window.__tlKeep;if(w)w.scrollLeft=keep!=null?keep:Math.max(0,mx-w.clientWidth/2);window.__tlKeep=null;if(!box.__lvb){box.__lvb=1;box.addEventListener("click",e=>{const t=$("tlWrap");window.__tlKeep=t?t.scrollLeft:null;lvClaimClick(e)})}}
 
 const lvx=lv=>{const g=lv.reduce((a,x)=>a+(x.g||0),0),it=lv.flatMap(x=>x.items||[]);return (g?` · +${fmt(g)} 💎`:"")+(it.length?` · 🎁 ${it.map(id=>cosMap.get(id).name).join(", ")}`:"")};
 
