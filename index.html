@@ -526,6 +526,17 @@ body:has(#sim:not(.hidden)) .app{padding-top:6px;padding-bottom:10px;min-height:
 .tlme em{margin-top:84px;font-style:normal;background:var(--gold);color:#1a1208;font-weight:900;font-size:12px;border-radius:999px;padding:3px 10px;white-space:nowrap}
 .cb-hallenlicht{background:linear-gradient(180deg,#0a1220,#1c2a44)}.cb-asphalt{background:linear-gradient(180deg,#2a3a5c,#c2703a)}
 .tlcl{position:absolute;top:176px;left:50%;transform:translateX(-50%);background:var(--gold);color:#1a1208;border:0;border-radius:999px;font-weight:900;font-size:12px;padding:6px 12px;min-height:0;animation:tlp 1.4s infinite;box-shadow:0 0 12px var(--gold)}@keyframes tlp{50%{transform:translateX(-50%) scale(1.07)}}.tlc.rdy .tlt{opacity:1}.tlc.rdy .tll{color:var(--gold)}
+.cltabs{display:flex;gap:8px;margin-top:10px}.cltabs.wrap{flex-wrap:wrap}
+.cltab{flex:1;min-width:84px;padding:10px 8px;border-radius:12px;border:1px solid var(--line);background:#14100c;color:var(--white);font-weight:800;font-size:13px}
+.cltab.on{border-color:var(--gold);color:var(--gold);background:#24160a}
+.clf{display:grid;gap:10px;margin-top:12px}.clf input{width:100%}
+.clerr{color:#ff7a7a;font-size:13px;line-height:1.4;margin:0}
+.lbrow{display:flex;align-items:center;gap:10px;padding:10px 8px;border-bottom:1px solid var(--line)}
+.lbrow .rk{width:28px;color:var(--muted)}.lbrow .nm{flex:1;font-weight:700}.lbrow .vl{font-weight:900;color:var(--gold)}
+.lbrow.me{background:rgba(255,138,36,.14);border-radius:10px}
+details.hlp{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:10px;background:var(--panel)}
+details.hlp summary{font-weight:800;cursor:pointer}details.hlp div{color:var(--muted);line-height:1.55;font-size:14px;margin-top:8px}details.hlp p{margin:0}
+.lbrow.tap{cursor:pointer}
 </style></head><body><svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true" focusable="false"><defs>
 <linearGradient id="gBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a3fd6"/><stop offset=".42" stop-color="#08124a"/><stop offset="1" stop-color="#02030d"/></linearGradient>
 <radialGradient id="gHalo" cx=".58" cy=".36" r=".55"><stop offset="0" stop-color="#3c68ff" stop-opacity=".6"/><stop offset="1" stop-color="#3c68ff" stop-opacity="0"/></radialGradient>
@@ -596,8 +607,12 @@ body:has(#sim:not(.hidden)) .app{padding-top:6px;padding-bottom:10px;min-height:
 <section id="sim" class="view hidden"><div class="head"><h3>Basketball-Simulation</h3></div><div id="simContent"></div></section>
 <section id="advent" class="view hidden"><div class="head"><h3>Adventskalender</h3><p>24 Türchen · Gems &amp; Kosmetik</p></div><div id="adventContent"></div></section>
 <section id="levelrew" class="view hidden"><div class="head"><h3>Level-Belohnungen</h3><p>Rahmen, Titel, Gems &amp; mehr bis Level 200</p></div><div id="levelrewContent"></div></section>
+<section id="cloud" class="view hidden"><div class="head"><h3>Cloud-Konto</h3><p>Spielstand sichern &amp; auf jedem Gerät weiterspielen</p></div><div id="cloudContent"></div></section>
+<section id="board" class="view hidden"><div class="head"><h3>Online-Rangliste</h3><p>Du gegen deine Freunde</p></div><div id="boardContent"></div></section>
+<section id="career" class="view hidden"><div class="head"><h3>Karriere</h3><p>Bilanz, Topscorer &amp; Rekorde</p></div><div id="careerContent"></div></section>
+<section id="help" class="view hidden"><div class="head"><h3>Anleitung</h3><p>So funktioniert Streetball Ultimate Team</p></div><div id="helpContent"></div></section>
 <section id="admin" class="view hidden"><button class="secondary" onclick="show('packs')">← Packs</button><div class="head"><h3>Admin · Zieh-Wahrscheinlichkeiten</h3><p>Chancen pro GES-Bereich für den Standard-Pack</p></div><div id="adminContent"></div></section>
-</main><footer><span>STREETBALL ULTIMATE TEAM · VERSION 6.2 · <a href="#" id="adminLink">Admin</a></span><span>Eine Liga. Ein Court. Eure Geschichte.</span></footer></div>
+</main><footer><span>STREETBALL ULTIMATE TEAM · VERSION 6.4 · <a href="#" id="adminLink">Admin</a></span><span>Eine Liga. Ein Court. Eure Geschichte.</span></footer></div>
 <nav class="bnav off" id="bnav" aria-label="Hauptmenü"><button data-view="home"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30L32 10l24 20M14 26v28h12V38h12v16h12V26"/></svg><span>Start</span></button><button data-view="packs" data-also="packs packOpen shop"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="6" width="36" height="52" rx="4"/><path d="M14 14h36M14 50h36"/><circle cx="32" cy="32" r="9"/><path d="M23 32h18M32 23v18"/></svg><span>Packs</span></button><button data-view="draft"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="10" width="36" height="46" rx="3"/><path d="M26 10V5h12v5M22 24l8 8m0-8l-8 8"/><circle cx="41" cy="43" r="3.5"/><path d="M24 46c9 0 13-6 15-13"/></svg><span>Draft</span></button><button data-view="inventory" data-also="inventory collection cardDetail compare types"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="14" width="26" height="38" rx="3"/><rect x="28" y="10" width="26" height="38" rx="3" transform="rotate(8 41 29)"/></svg><span>Sammlung</span></button></nav><script type="text/plain" id="woTpl"><!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Walkout</title>
@@ -810,8 +825,8 @@ if(!list.length)return "";
 return `<div class="set"><div class="sethead"><h4>${k.label}</h4><span class="muted">${k.sub} · ${list.length} ${list.length===1?"Karte":"Karten"}</span></div><div class="cards">${list.map(cardTile).join("")}</div></div>`}).join("");
 document.getElementById("collectionList").innerHTML=html||`<p class="muted">Keine Karten gefunden.</p>`;
 }
-const navFor={profile:"players",cardDetail:"collection",compare:"collection",packOpen:"packs",shop:"packs",bp:"home",cosinv:"home",cosshop:"home",cup:"home",league:"home",advent:"home",levelrew:"home",sim:"home",admin:"packs"};
-function show(id){document.querySelectorAll(".view").forEach(x=>x.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");const nv=navFor[id]||id;document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===nv));document.querySelectorAll(".bnav button").forEach(b=>b.classList.toggle("active",(b.dataset.also||b.dataset.view).split(" ").includes(nv)));curView=id;if(typeof state!=="undefined"&&state){if(id==="packs")renderPacks();else if(id==="inventory")renderInventory();else if(id==="packOpen")renderPackOpen();else if(id==="admin")renderAdmin();else if(id==="draft")renderDraft();else if(id==="home")renderHome();else if(id==="stats")renderStats();else if(id==="settings")renderSettings();else if(id==="shop")renderShop();else if(id==="bp")renderBp();else if(id==="cosinv")renderCos();else if(id==="cosshop")renderCosShop();else if(id==="cup")renderCup();else if(id==="league"){lgEnsure();renderLeague()}else if(id==="advent")renderAdvent();else if(id==="levelrew")renderLevelRew()}window.scrollTo(0,0)}
+const navFor={profile:"players",cardDetail:"collection",compare:"collection",packOpen:"packs",shop:"packs",bp:"home",cosinv:"home",cosshop:"home",cup:"home",league:"home",advent:"home",levelrew:"home",cloud:"home",board:"home",career:"home",help:"home",sim:"home",admin:"packs"};
+function show(id){document.querySelectorAll(".view").forEach(x=>x.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");const nv=navFor[id]||id;document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===nv));document.querySelectorAll(".bnav button").forEach(b=>b.classList.toggle("active",(b.dataset.also||b.dataset.view).split(" ").includes(nv)));curView=id;if(typeof state!=="undefined"&&state){if(id==="packs")renderPacks();else if(id==="inventory")renderInventory();else if(id==="packOpen")renderPackOpen();else if(id==="admin")renderAdmin();else if(id==="draft")renderDraft();else if(id==="home")renderHome();else if(id==="stats")renderStats();else if(id==="settings")renderSettings();else if(id==="shop")renderShop();else if(id==="bp")renderBp();else if(id==="cosinv")renderCos();else if(id==="cosshop")renderCosShop();else if(id==="cup")renderCup();else if(id==="league"){lgEnsure();renderLeague()}else if(id==="advent")renderAdvent();else if(id==="levelrew")renderLevelRew();else if(id==="career")renderCareer();else if(id==="help")renderHelp();else if(id==="cloud")renderCloud();else if(id==="board")clBoardLoad()}window.scrollTo(0,0)}
 document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>show(b.dataset.view));
 
 function openPlayer(n){let p=ALL.find(x=>x.name===n);let saved=p.bot?p.pos:(lsSafeGet("sut_pos_"+n)||p.pos);let owned=cards.filter(c=>c.name===n);let opts=["Slasher","Shooter","Playmaker","Defender","Center","Allrounder","Point Guard","Shooting Guard","Small Forward","Power Forward"];document.getElementById("profileContent").innerHTML=`<div class="panel detail"><div><div class="avatar" style="width:85px;height:85px;font-size:30px">${p.name[0]}</div><h2>${p.name}${p.bot?' <span class="botbadge">BOT</span>':""}</h2>${p.bot?`<div class="position-edit"><span>Position: <b>${p.pos}</b> (fest)</span></div>`:`<div class="position-edit"><label for="pos_${n}">Aktuelle Position:</label><select id="pos_${n}" onchange="savePosition('${n}',this.value)">${opts.map(o=>`<option ${o===saved?'selected':''}>${o}</option>`).join("")}</select></div>`}<div class="count">${p.ges}</div>GES · ${p.bot?(p.lg===3?"Bot Liga 3":p.lg===2?"Bot Liga 2":"Bot Liga"):"The Beginning"}</div><div><h3>Attribute</h3><table class="table">${attrs.map((a,i)=>`<tr><td>${a}</td><td><b>${p.s[i]}</b></td></tr>`).join("")}</table><h3 style="margin-top:24px">Bisherige Karten (${owned.length})</h3>${owned.length?`<div class="profile-cards">${owned.map(cardTile).join("")}</div>`:`<p class="muted">Noch keine Karte vorhanden.</p>`}${p.bot?"":`<p class="notice" style="margin-top:16px">Die Position kann hier jederzeit geändert werden – zum Beispiel passend zum neuen Monat. Die Änderung wird auf diesem Gerät gespeichert.</p>`}</div></div>`;setProfileBack(!!p.bot);show("profile")}
@@ -863,7 +878,7 @@ switch(mode){case"ges_asc":return(a,b)=>a.ges-b.ges||nm(a,b)||ty(a,b);case"name_
 const mem={};let storageOK=true;
 function lsGet(k){if(k in mem)return mem[k];try{return localStorage.getItem(k)}catch(e){storageOK=false;return null}}
 function lsSet(k,v){try{localStorage.setItem(k,v);delete mem[k];return true}catch(e){storageOK=false;mem[k]=v;return false}}
-function freshState(){return{v:1,coins:START_COINS,nextUid:1,inv:[],pending:null,xp:0,seen:[],shop:null,gems:0,bp:null,cos:[],eq:{title:null,frame:null,banner:null,badges:[],theme:null},cteam:{name:"Mein Team",slots:{PG:null,SG:null,SF:null,PF:null,C:null}},cup:null,cupd:null,cstats:{n:0,w:0,f:0,sf:0,g:0,ms:[]},cupLast:null,lg:null,lgLast:null,adv:null,lvr:99,lvc:[],simcfg:null,sbench:[],simp:null,draft:null,dlast:null,dstats:{n:0,w:[0,0,0,0,0,0],paid:0,earned:0},stats:{bought:0,opened:0,kept:0,sold:0,soldCoins:0,spent:0}}}
+function freshState(){return{v:1,coins:START_COINS,nextUid:1,inv:[],pending:null,xp:0,seen:[],shop:null,gems:0,bp:null,cos:[],eq:{title:null,frame:null,banner:null,badges:[],theme:null},cteam:{name:"Mein Team",slots:{PG:null,SG:null,SF:null,PF:null,C:null}},cup:null,cupd:null,cstats:{n:0,w:0,f:0,sf:0,g:0,ms:[]},cupLast:null,lg:null,lgLast:null,adv:null,lvr:99,lvc:[],simcfg:null,sbench:[],simp:null,career:careerSan(null),draft:null,dlast:null,dstats:{n:0,w:[0,0,0,0,0,0],paid:0,earned:0},stats:{bought:0,opened:0,kept:0,sold:0,soldCoins:0,spent:0}}}
 function loadState(){
 const raw=lsGet(SAVE_KEY);
 if(raw===null){const s=freshState();lsSet(SAVE_KEY,JSON.stringify(s));return s}
@@ -873,10 +888,10 @@ const seen=new Set();s.inv=(Array.isArray(o.inv)?o.inv:[]).filter(x=>x&&typeof x
 s.nextUid=Math.max(Number.isInteger(o.nextUid)?o.nextUid:1,1,...s.inv.map(x=>x.uid+1));
 Object.keys(s.stats).forEach(k=>{const v=o.stats?+o.stats[k]:NaN;if(Number.isFinite(v)&&v>=0)s.stats[k]=Math.floor(v)});
 const p=o.pending;if(p&&Array.isArray(p.cards)&&p.cards.length&&p.cards.every(c=>c&&cardMap.has(c.cid)))s.pending={pid:String(p.pid||Date.now()),anim:!!p.anim,free:!!p.free,kind:p.kind==="mega"?"mega":p.kind==="free"?"free":undefined,cards:p.cards.map(c=>c.st==="sold"?{cid:c.cid,st:"sold",price:Math.max(0,Math.floor(+c.price)||0)}:{cid:c.cid,st:"open"})};
-s.xp=Number.isFinite(+o.xp)?Math.max(0,Math.floor(+o.xp)):0;s.seen=[...new Set([...(Array.isArray(o.seen)?o.seen:[]).filter(okCid),...s.inv.map(x=>x.cid)])];s.draft=sanDraft(o.draft);s.dlast=sanLast(o.dlast);sanDStats(o.dstats,s.dstats);s.shop=shopSan(o.shop);s.gems=Number.isFinite(+o.gems)?Math.max(0,Math.floor(+o.gems)):0;s.bp=bpSan(o.bp);s.cos=cosSan(o.cos);s.eq=eqSan(o.eq,s.cos);s.cteam=cteamSan(o.cteam);s.cup=cupSan(o.cup);s.cupd=cupdSan(o.cupd);s.cstats=cstatsSan(o.cstats);s.cupLast=cupLastSan(o.cupLast);s.lg=lgSan(o.lg);s.lgLast=lgLastSan(o.lgLast);s.adv=advSan(o.adv);s.lvr=Number.isFinite(+o.lvr)?Math.max(99,Math.min(200,Math.floor(+o.lvr))):99;s.lvc=Array.isArray(o.lvc)?[...new Set(o.lvc.map(x=>Math.floor(+x)).filter(x=>x>=1&&x<=200))]:[];s.simcfg=simCfgSan(o.simcfg);s.sbench=Array.isArray(o.sbench)?[...new Set(o.sbench.filter(id=>cardMap.has(id)))].slice(0,3):[];s.simp=simpSan(o.simp);
+s.xp=Number.isFinite(+o.xp)?Math.max(0,Math.floor(+o.xp)):0;s.seen=[...new Set([...(Array.isArray(o.seen)?o.seen:[]).filter(okCid),...s.inv.map(x=>x.cid)])];s.draft=sanDraft(o.draft);s.dlast=sanLast(o.dlast);sanDStats(o.dstats,s.dstats);s.shop=shopSan(o.shop);s.gems=Number.isFinite(+o.gems)?Math.max(0,Math.floor(+o.gems)):0;s.bp=bpSan(o.bp);s.cos=cosSan(o.cos);s.eq=eqSan(o.eq,s.cos);s.cteam=cteamSan(o.cteam);s.cup=cupSan(o.cup);s.cupd=cupdSan(o.cupd);s.cstats=cstatsSan(o.cstats);s.cupLast=cupLastSan(o.cupLast);s.lg=lgSan(o.lg);s.lgLast=lgLastSan(o.lgLast);s.adv=advSan(o.adv);s.lvr=Number.isFinite(+o.lvr)?Math.max(99,Math.min(200,Math.floor(+o.lvr))):99;s.lvc=Array.isArray(o.lvc)?[...new Set(o.lvc.map(x=>Math.floor(+x)).filter(x=>x>=1&&x<=200))]:[];s.simcfg=simCfgSan(o.simcfg);s.sbench=Array.isArray(o.sbench)?[...new Set(o.sbench.filter(id=>cardMap.has(id)))].slice(0,3):[];s.simp=simpSan(o.simp);s.career=careerSan(o.career);
 return s}catch(e){lsSet(SAVE_KEY+"_defekt_"+Date.now(),raw);const s=freshState();lsSet(SAVE_KEY,JSON.stringify(s));return s}}
 let state=null,curView="players",armed=null,armTimer=null,lastResult=null,animating=false,curModal=null;
-function tx(fn){state=loadState();const r=fn(state);state.coins=Math.max(0,state.coins);if(!lsSet(SAVE_KEY,JSON.stringify(state)))$("storeWarn").hidden=false;updateUI();flushXp();return r}
+function tx(fn){state=loadState();const r=fn(state);state.coins=Math.max(0,state.coins);if(!lsSet(SAVE_KEY,JSON.stringify(state)))$("storeWarn").hidden=false;updateUI();flushXp();if(typeof clDirty==='function')clDirty();return r}
 
 /* ---------- Wahrscheinlichkeiten (Admin) ---------- */
 function defaultAdmin(){const t={};TIERS.forEach(x=>t[x.key]=x.def);return{tiers:t,monster:0.25}}
@@ -925,7 +940,7 @@ const tierCls=g=>g>=90?"g2":g>=85?"g1":"g0";
 /* ---------- UI-Update ---------- */
 function updateUI(){if(!state){document.body.removeAttribute("data-skin");return}applySkin();{const gv=$("gemVal");if(gv)gv.textContent=fmt(state.gems||0)}
 const v=$("coinVal"),t=fmt(state.coins);if(v.textContent!==t){const was=v.textContent!=="–";v.textContent=t;if(was){const c=$("coinChip");c.classList.remove("bump");void c.offsetWidth;c.classList.add("bump")}}
-if(curView==="packs")renderPacks();else if(curView==="inventory")renderInventory();else if(curView==="packOpen")renderPackOpen();else if(curView==="draft")renderDraft();else if(curView==="home")renderHome();else if(curView==="stats")renderStats();else if(curView==="settings")renderSettings();else if(curView==="shop")renderShop();else if(curView==="bp")renderBp();else if(curView==="cosinv")renderCos();else if(curView==="cup")renderCup();else if(curView==="league")renderLeague();else if(curView==="advent")renderAdvent();else if(curView==="levelrew")renderLevelRew();else if(curView==="cosshop")renderCosShop()}
+if(curView==="packs")renderPacks();else if(curView==="inventory")renderInventory();else if(curView==="packOpen")renderPackOpen();else if(curView==="draft")renderDraft();else if(curView==="home")renderHome();else if(curView==="stats")renderStats();else if(curView==="settings")renderSettings();else if(curView==="shop")renderShop();else if(curView==="bp")renderBp();else if(curView==="cosinv")renderCos();else if(curView==="cup")renderCup();else if(curView==="league")renderLeague();else if(curView==="advent")renderAdvent();else if(curView==="levelrew")renderLevelRew();else if(curView==="career")renderCareer();else if(curView==="cosshop")renderCosShop()}
 
 /* ---------- Spieler / Bot-Liga Listen ---------- */
 let plSort="std",botSort="ges_desc";
@@ -960,6 +975,171 @@ function walkout(c,cb){woShown=true;woCb=cb;const esc2=x=>String(x).replace(/[<>
 const html=$("woTpl").textContent.replace(/<\\\/script>/g,"</scr"+"ipt>").replace(/__IMG__|__POS__|__NAME__|__TYPE__|__GES__/g,m=>({__IMG__:c.image||"",__POS__:esc2(String(c.pos||"").toUpperCase()),__NAME__:esc2(String(c.name||"").toUpperCase()),__TYPE__:"TOTY",__GES__:esc2(c.ges)})[m]);
 const f=document.createElement("iframe");f.style.cssText="position:fixed;inset:0;width:100%;height:100%;border:0;z-index:99999;background:#010512";f.srcdoc=html;woFrame=f;document.body.appendChild(f)}
 window.addEventListener("message",e=>{if(e.data==="wo-done"&&woFrame){woFrame.remove();woFrame=null;const cb=woCb;woCb=null;if(cb)cb()}});
+/* ===================== V6.3 · Cloud-Konto (Supabase), Online-Rangliste, Karriere, Anleitung ===================== */
+var CL_URL="https://lvuazzqivzxcboythlrv.supabase.co",CL_KEY="sb_publishable_t9-VQqUAFRApzk8UM9-G8A_G-DE0gno",CL_SK="sut_v62_cloud";
+var cl={sess:null,busy:false,dirty:false,timer:0,fails:0,board:"level",rows:null,boardMsg:"",tab:"login",conflict:false,pend:null,rp:null,err:""};
+function clLoad(){try{const o=JSON.parse(lsGet(CL_SK)||"null");if(o&&o.at&&o.rt&&o.uid&&o.pid)cl.sess=o}catch(e){}}
+function clSave(){if(cl.sess)lsSet(CL_SK,JSON.stringify(cl.sess))}
+function clDrop(){cl.sess=null;cl.dirty=false;clearTimeout(cl.timer);try{localStorage.removeItem(CL_SK)}catch(e){}}
+const clSlug=n=>String(n||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
+const clMail=n=>"sut."+clSlug(n)+"@gmail.com";
+const clNameOk=n=>{n=String(n||"").trim();return n.length>=3&&n.length<=16&&/^[A-Za-zÄÖÜäöüß0-9 _.\-]+$/.test(n)&&clSlug(n).length>=3};
+async function clReq(path,o){o=o||{};const h=Object.assign({apikey:CL_KEY,"Content-Type":"application/json"},o.headers||{});
+if(o.auth){await clRefresh();if(!cl.sess)throw new Error("login");h.Authorization="Bearer "+cl.sess.at}
+const r=await fetch(CL_URL+path,{method:o.method||"GET",headers:h,body:o.body?JSON.stringify(o.body):undefined});
+let j=null;try{j=await r.json()}catch(e){}return{ok:r.ok,status:r.status,j}}
+function clTok(j){return{at:j.access_token,rt:j.refresh_token,exp:Date.now()+(+j.expires_in||3600)*1000}}
+async function clRefresh(){const s=cl.sess;if(!s||s.exp-Date.now()>90000)return;
+if(!cl.rp)cl.rp=(async()=>{try{const r=await clReq("/auth/v1/token?grant_type=refresh_token",{method:"POST",body:{refresh_token:s.rt}});
+if(r.ok&&r.j&&r.j.access_token){Object.assign(s,clTok(r.j));clSave()}else if(r.status>=400&&r.status<500){clDrop();toast("Cloud: bitte neu anmelden");clUi()}}finally{cl.rp=null}})();
+await cl.rp}
+/* --- Hilfsfunktionen --- */
+function clSum(o){try{const s=typeof o==="string"?JSON.parse(o):o;if(!s||typeof s!=="object")return null;return{lv:levelInfo(+s.xp||0).level,n:new Set((Array.isArray(s.inv)?s.inv:[]).map(x=>x&&x.cid)).size,coins:+s.coins||0,gems:+s.gems||0}}catch(e){return null}}
+const clFresh=s=>!s.inv.length&&!s.xp&&!(s.stats&&s.stats.bought);
+const clFmtT=t=>{const d=new Date(t);return isNaN(d)?"–":d.toLocaleString("de-DE",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})};
+function clStatsOf(s){const own=new Set(s.inv.map(x=>x.cid));let best=0;own.forEach(id=>{const c=cardMap.get(id);if(c&&c.ges>best)best=c.ges});
+const lt=Math.max((s.career&&s.career.lgt)||0,(s.lgLast&&s.lgLast.place===1)?1:0);
+const e=s.eq||{};return{level:levelInfo(s.xp).level,owned:own.size,best_ges:best,cup_wins:(s.cstats&&s.cstats.w)||0,lg_titles:lt,coins:Math.floor(s.coins||0),sold_coins:Math.floor((s.stats&&s.stats.soldCoins)||0),eq:{title:e.title||null,frame:e.frame||null,banner:e.banner||null,theme:e.theme||null,skin:e.skin||null,badges:Array.isArray(e.badges)?e.badges.slice(0,3):[]}}}
+function clStatus(){const s=cl.sess;if(!s)return"Nicht angemeldet";if(activeProfile&&activeProfile.id!==s.pid)return"Gehört zu einem anderen Profil";if(cl.conflict)return"⚠ Konflikt – bitte entscheiden";if(cl.dirty)return cl.fails?"Offline – wird später gesichert":"Wird gesichert …";return s.last?"☁ Gesichert um "+new Date(s.last).toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"}):"Angemeldet"}
+const clSub=()=>cl.sess?esc(cl.sess.un)+" · "+clStatus():"Spielstand sichern &amp; anmelden";
+function clUi(){if(curView==="cloud")renderCloud();if(curView==="home")renderHome()}
+/* --- Anmelden / Registrieren --- */
+async function clAuth(mode){if(cl.busy)return;const name=($("clName")||{}).value.trim(),pw=($("clPw")||{}).value||"",pw2=$("clPw2")?$("clPw2").value:pw;
+const msg=t=>{cl.err=t;const e=$("clErr");if(e){e.textContent=t;e.hidden=!t}};
+if(!clNameOk(name))return msg("Name: 3–16 Zeichen (Buchstaben, Zahlen, Leerzeichen, _ . -).");
+if(pw.length<6)return msg("Das Passwort braucht mindestens 6 Zeichen.");
+if(mode==="reg"&&pw!==pw2)return msg("Die beiden Passwörter sind nicht gleich.");
+if(!activeProfile)return msg("Bitte zuerst ein Profil öffnen.");
+cl.busy=true;msg("");const b=$("clGo");if(b){b.disabled=true;b.textContent="Bitte warten …"}
+try{const body={email:clMail(name),password:pw};
+const r=mode==="reg"?await clReq("/auth/v1/signup",{method:"POST",body}):await clReq("/auth/v1/token?grant_type=password",{method:"POST",body});
+const tx_=String((r.j&&(r.j.msg||r.j.message||r.j.error_description||r.j.error_code||r.j.error))||"").toLowerCase();
+if(!r.ok||!r.j||!r.j.access_token){
+if(r.ok&&mode==="reg"&&r.j&&!r.j.access_token)msg("In Supabase ist „Confirm email“ noch an. Bitte ausschalten und nochmal versuchen.");
+else if(/already|exists|registered/.test(tx_))msg("Dieser Name ist schon vergeben. Bist du das? Dann tippe oben auf „Anmelden“.");
+else if(r.status===429||/rate|too many/.test(tx_))msg("Zu viele Versuche. Bitte kurz warten.");
+else if(/weak|password/.test(tx_)&&mode==="reg")msg("Das Passwort ist zu schwach. Nimm ein längeres.");
+else if(mode==="login"&&(r.status===400||r.status===401||/invalid|credential/.test(tx_)))msg("Name oder Passwort stimmt nicht.");
+else msg("Das hat nicht geklappt ("+(r.status||"?")+"). "+(tx_?tx_.slice(0,80):""));
+return}
+cl.sess=Object.assign(clTok(r.j),{uid:(r.j.user||{}).id,un:name,pid:activeProfile.id,sync:null,last:0});
+if(!cl.sess.uid){clDrop();return msg("Unerwartete Antwort vom Server.")}
+clSave();cl.conflict=false;await clAfterLogin()}
+catch(e){msg("Keine Verbindung zum Server. Bist du online?")}
+finally{cl.busy=false;clUi()}}
+async function clAfterLogin(){const s=cl.sess,r=await clReq("/rest/v1/saves?select=username,updated_at,data&user_id=eq."+s.uid,{auth:true});
+if(!r.ok)throw new Error("http"+r.status);const row=r.j&&r.j[0];
+if(row&&row.username)s.un=row.username;
+if(!row){clSave();const ok=await clPush(true);toast(ok?"Angemeldet – Spielstand gesichert ☁":"Angemeldet – Sicherung folgt");return}
+clSave();const hasData=row.data&&typeof row.data==="object"&&Array.isArray(row.data.inv);
+if(!hasData){await clPush(true);return}
+if(clFresh(state))clApplyCloud(row);else clConflictDialog(row)}
+function clApplyCloud(row){try{lsSet(SAVE_KEY+"_vorcloud",lsGet(SAVE_KEY)||"")}catch(e){}
+lsSet(SAVE_KEY,JSON.stringify(row.data));cl.sess.sync=row.updated_at;cl.sess.last=Date.now();clSave();cl.conflict=false;cl.dirty=false;closeModal();startProfile(activeProfile);toast("Spielstand aus der Cloud geladen ☁")}
+function clConflictDialog(row){cl.pend=row;cl.conflict=true;const a=clSum(lsGet(SAVE_KEY)),b=clSum(row.data),f=x=>x?`Level <b>${x.lv}</b> · <b>${x.n}</b> Karten · 🪙 ${fmt(x.coins)} · 💎 ${fmt(x.gems)}`:"keine Daten";
+curModal={type:"clconf"};openModal(`<h3>Welchen Spielstand behalten?</h3><p class="muted" style="line-height:1.5">In der Cloud liegt ein anderer Stand als auf diesem Gerät. Du entscheidest, welcher gilt. Der andere wird überschrieben.</p>
+<div class="panel" style="margin-top:10px"><div class="kicker">☁ CLOUD · ${clFmtT(row.updated_at)}</div><p style="margin:6px 0 0">${f(b)}</p></div>
+<div class="panel" style="margin-top:10px"><div class="kicker">📱 DIESES GERÄT</div><p style="margin:6px 0 0">${f(a)}</p></div>
+<div class="mbtns" style="margin-top:12px;display:grid;gap:8px"><button class="primary" onclick="clUseCloud()">☁ Cloud-Stand laden</button><button class="secondary" onclick="clUseLocal()">📱 Dieses Gerät behalten</button><button class="secondary" onclick="closeModal();clUi()">Später entscheiden</button></div>`)}
+function clUseCloud(){if(cl.pend)clApplyCloud(cl.pend);cl.pend=null}
+async function clUseLocal(){closeModal();if(cl.pend&&cl.sess)cl.sess.sync=null;cl.pend=null;cl.conflict=false;const ok=await clPush(true);toast(ok?"Dieser Stand ist jetzt in der Cloud ☁":"Sicherung später (offline)");clUi()}
+function clLogout(){clDrop();toast("Abgemeldet – dein Spielstand bleibt auf diesem Gerät");clUi();renderCloud()}
+/* --- Sichern --- */
+async function clPush(first){const s=cl.sess;if(!s||cl.busy&&!first&&false)return false;if(cl.pushing||!activeProfile||activeProfile.id!==s.pid)return false;cl.pushing=true;cl.dirty=false;
+try{const raw=lsGet(SAVE_KEY);if(!raw)return false;const data=JSON.parse(raw);let upd=null;
+if(s.sync&&!first){const q="/rest/v1/saves?user_id=eq."+s.uid+"&updated_at=eq."+encodeURIComponent(s.sync);
+let r=await clReq(q,{method:"PATCH",auth:true,headers:{Prefer:"return=representation"},body:{data,username:s.un}});if(!r.ok)throw new Error("http"+r.status);
+if(r.j&&r.j.length)upd=r.j[0].updated_at;
+else{const g=await clReq("/rest/v1/saves?select=updated_at,data&user_id=eq."+s.uid,{auth:true}),row=g.j&&g.j[0];
+if(row&&Math.abs(Date.parse(row.updated_at)-Date.parse(s.sync))>3){cl.conflict=true;cl.dirty=false;clConflictDialog(row);return false}
+r=await clReq("/rest/v1/saves?user_id=eq."+s.uid,{method:"PATCH",auth:true,headers:{Prefer:"return=representation"},body:{data,username:s.un}});if(!r.ok||!r.j||!r.j.length)throw new Error("patch");upd=r.j[0].updated_at}}
+else{const r=await clReq("/rest/v1/saves?on_conflict=user_id",{method:"POST",auth:true,headers:{Prefer:"resolution=merge-duplicates,return=representation"},body:{user_id:s.uid,username:s.un,data}});
+if(!r.ok||!r.j||!r.j.length){if(r.status===409)throw new Error("name");throw new Error("http"+r.status)}upd=r.j[0].updated_at}
+s.sync=upd;s.last=Date.now();clSave();cl.fails=0;await clBoardPush(data);return true}
+catch(e){cl.fails++;cl.dirty=true;if(String(e.message)==="name")cl.err="Dieser Name ist schon vergeben.";return false}
+finally{cl.pushing=false;clUi()}}
+async function clBoardPush(){try{const st=clStatsOf(state||loadState()),post=b=>clReq("/rest/v1/leaderboard?on_conflict=user_id",{method:"POST",auth:true,headers:{Prefer:"resolution=merge-duplicates,return=minimal"},body:Object.assign({user_id:cl.sess.uid,username:cl.sess.un,updated_at:new Date().toISOString()},b)});
+let r=await post(st);if(!r.ok&&r.status>=400&&r.status<500){const o=Object.assign({},st);delete o.coins;delete o.sold_coins;delete o.eq;cl.oldCols=true;await post(o)}else if(r.ok)cl.oldCols=false}catch(e){}}
+function clDirty(){if(!cl.sess||!activeProfile||activeProfile.id!==cl.sess.pid||cl.conflict)return;cl.dirty=true;clearTimeout(cl.timer);cl.timer=setTimeout(clAuto,30000)}
+async function clAuto(){if(!cl.dirty||cl.conflict||!cl.sess)return;const ok=await clPush(!cl.sess.sync);if(!ok&&cl.dirty&&!cl.conflict)cl.timer=setTimeout(clAuto,Math.min(300000,60000*Math.max(1,cl.fails)))}
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&cl.dirty&&!cl.conflict&&cl.sess)clPush(!cl.sess.sync)});
+async function clStart(){clLoad();if(!cl.sess||!activeProfile||activeProfile.id!==cl.sess.pid){clUi();return}
+try{const r=await clReq("/rest/v1/saves?select=username,updated_at,data&user_id=eq."+cl.sess.uid,{auth:true});if(!cl.sess||!r.ok)return;const row=r.j&&r.j[0];
+if(!row){await clPush(true);return}
+if(cl.sess.sync&&Math.abs(Date.parse(row.updated_at)-Date.parse(cl.sess.sync))>3)clConflictDialog(row);
+else if(!cl.sess.sync&&row.data&&Array.isArray(row.data.inv)){clConflictDialog(row)}
+}catch(e){}clUi()}
+async function clManual(){if(!cl.sess)return;toast("Sichere …");const ok=await clPush(!cl.sess.sync);if(!ok&&!cl.conflict)toast("Das hat nicht geklappt. Bist du online?");else if(ok)toast("Gesichert ☁");renderCloud()}
+async function clPull(){if(!cl.sess)return;try{const r=await clReq("/rest/v1/saves?select=username,updated_at,data&user_id=eq."+cl.sess.uid,{auth:true});const row=r.j&&r.j[0];if(!r.ok||!row)return toast("In der Cloud liegt noch nichts.");clConflictDialog(row)}catch(e){toast("Keine Verbindung.")}}
+function clTab(t){cl.tab=t;cl.err="";renderCloud()}
+function renderCloud(){const el=$("cloudContent");if(!el)return;const s=cl.sess;
+if(!activeProfile){el.innerHTML='<p class="muted">Bitte zuerst ein Profil öffnen.</p>';return}
+if(!s){const reg=cl.tab==="reg";
+el.innerHTML=`<div class="panel"><div class="kicker">CLOUD-KONTO</div><p class="muted" style="line-height:1.5;margin:8px 0">Mit einem Konto wird dein Spielstand (Profil <b>${esc(activeProfile.name)}</b>) automatisch gesichert und du erscheinst in der Online-Rangliste. Spielen kannst du weiter auch ohne Konto.</p>
+<div class="cltabs"><button class="cltab${reg?"":" on"}" onclick="clTab('login')">Anmelden</button><button class="cltab${reg?" on":""}" onclick="clTab('reg')">Registrieren</button></div>
+<div class="clf"><input id="clName" maxlength="16" autocomplete="username" autocapitalize="off" placeholder="Name (3–16 Zeichen)" value="${esc(activeProfile.name.slice(0,16))}"><input id="clPw" type="password" autocomplete="${reg?"new-password":"current-password"}" placeholder="Passwort (mind. 6 Zeichen)">${reg?'<input id="clPw2" type="password" autocomplete="new-password" placeholder="Passwort wiederholen">':""}
+<p class="clerr" id="clErr"${cl.err?"":" hidden"}>${esc(cl.err)}</p><button class="primary big" id="clGo" onclick="clAuth('${reg?"reg":"login"}')">${reg?"Konto erstellen":"Anmelden"}</button></div>
+<p class="muted" style="font-size:12px;line-height:1.5;margin-top:12px">${reg?"Merk dir das Passwort gut – es gibt keine Passwort-Zurücksetzung.":"Neu hier? Wechsel oben auf „Registrieren“."} Dein bestehender Fortschritt geht dabei nicht verloren.</p></div>`;return}
+const mine=activeProfile.id===s.pid;let pn="";try{const p=loadProfiles().list.find(x=>x.id===s.pid);pn=p?p.name:""}catch(e){}
+el.innerHTML=`<div class="panel"><div class="kicker">ANGEMELDET</div><h2 style="margin:8px 0">☁ ${esc(s.un)}</h2><p class="muted" style="margin:0 0 4px">Profil: <b style="color:var(--white)">${esc(pn||"?")}</b></p><p style="margin:6px 0 0"><b>${esc(clStatus())}</b></p>${cl.err?`<p class="clerr">${esc(cl.err)}</p>`:""}
+${mine?`<div class="clf"><button class="primary" onclick="clManual()">☁ Jetzt sichern</button><button class="secondary" onclick="clPull()">⬇ Cloud-Stand ansehen / laden</button></div>`:`<p class="notice" style="margin-top:12px">Dieses Konto gehört zu Profil „${esc(pn||"?")}“. Wechsle zu diesem Profil, um zu sichern.</p><div class="clf"><button class="secondary" onclick="showProfiles()">Profil wechseln</button></div>`}
+<div class="clf"><button class="secondary" onclick="show('board')">🏆 Zur Online-Rangliste</button><button class="secondary" onclick="clLogout()">Abmelden</button></div>
+<p class="muted" style="font-size:12px;line-height:1.5;margin-top:12px">Gesichert wird automatisch kurz nach jeder Änderung. Auf einem neuen Gerät: anmelden – dein Stand wird geladen.</p></div>`}
+/* --- Online-Rangliste --- */
+const CL_BM=[["level","Level"],["owned","Karten"],["best_ges","Beste GES"],["cup_wins","Pokalsiege"],["lg_titles","Ligatitel"],["coins","Münzen aktuell"],["sold_coins","Münzen durch Verkauf"]];
+async function clBoardLoad(){const m=cl.board;cl.rows=null;cl.boardMsg="";renderBoard();
+try{const old=cl.oldCols||m==="level"&&false;const full="username,level,owned,best_ges,cup_wins,lg_titles,coins,sold_coins,eq",leg="username,level,owned,best_ges,cup_wins,lg_titles";
+const get=(cols,ord)=>clReq("/rest/v1/leaderboard?select="+cols+"&order="+ord+".desc,level.desc,owned.desc&limit=100",{auth:true});
+const newM=m==="coins"||m==="sold_coins";let r=await get(full,m);
+if(!r.ok&&r.status>=400&&r.status<500){cl.oldCols=true;if(newM){cl.rows=[];cl.boardMsg="Für diese Rangliste fehlt noch das Datenbank-Update (siehe Anleitung im Chat).";if(curView==="board")renderBoard();return}r=await get(leg,m)}else cl.oldCols=false;
+if(!r.ok)throw new Error("x");cl.rows=r.j||[]}catch(e){cl.boardMsg="Rangliste konnte nicht geladen werden. Bist du online?"}
+if(curView==="board")renderBoard()}
+function boardTab(m){cl.board=m;clBoardLoad()}
+function renderBoard(){const el=$("boardContent");if(!el)return;
+if(!cl.sess){el.innerHTML=`<div class="panel"><div class="kicker">ONLINE-RANGLISTE</div><p class="muted" style="line-height:1.5">Melde dich mit deinem Cloud-Konto an, um die Rangliste mit deinen Freunden zu sehen.</p><div class="clf"><button class="primary" onclick="show('cloud')">Zum Cloud-Konto</button></div></div>`;return}
+const me=cl.sess.un,lab=(CL_BM.find(x=>x[0]===cl.board)||CL_BM[0])[1];
+let body;if(cl.boardMsg)body=`<p class="muted">${esc(cl.boardMsg)}</p>`;else if(!cl.rows)body='<p class="muted">Lädt …</p>';else if(!cl.rows.length)body='<p class="muted">Noch niemand in der Rangliste.</p>';
+else body=cl.rows.map((r,i)=>`<div class="lbrow tap${r.username===me?" me":""}" onclick="boardProfile(${i})"><b class="rk">${i+1}</b><span class="nm">${esc(r.username)}${i===0?" 👑":""}</span><span class="vl">${fmt(+r[cl.board]||0)}</span><span class="muted">›</span></div>`).join("");
+el.innerHTML=`<div class="panel"><div class="kicker">ONLINE-RANGLISTE · ${esc(lab.toUpperCase())}</div><div class="cltabs wrap">${CL_BM.map(x=>`<button class="cltab${x[0]===cl.board?" on":""}" onclick="boardTab('${x[0]}')">${x[1]}</button>`).join("")}</div><div style="margin-top:10px">${body}</div><div class="clf"><button class="secondary" onclick="clBoardLoad()">↻ Aktualisieren</button></div><p class="muted" style="font-size:12px;margin-top:10px">Tippe auf einen Namen, um sein Profil zu sehen. Die Werte werden beim Sichern aktualisiert.</p></div>`}
+function boardProfile(i){const r=cl.rows&&cl.rows[i];if(!r)return;const e=eqSan(r.eq,COS.map(c=>c.id)),sk=e.skin?e.skin.slice(5):"",t=SKINS[sk];
+const card=profCard({eq:e},r.username,{level:r.level||1,cur:0,need:0},0,true).replace(/<span class="xpb">.*?<\/span><span class="xpt">[^<]*<\/span>/,"");
+const row=(a,b)=>`<div class="oddrow"><span>${a}</span><b>${b}</b></div>`;
+curModal={type:"clprof"};openModal(`<div style="${t?`background:linear-gradient(135deg,${t.b1},${t.b2});border:1px solid ${t.a};`:""}border-radius:16px;padding:12px">${card}<div style="margin-top:12px">${row("Level",r.level||1)}${row("Karten",r.owned||0)}${row("Beste GES",r.best_ges||0)}${row("Pokalsiege",r.cup_wins||0)}${row("Ligatitel",r.lg_titles||0)}${r.coins!=null?row("Münzen aktuell","🪙 "+fmt(+r.coins||0)):""}${r.sold_coins!=null?row("Münzen durch Verkauf","🪙 "+fmt(+r.sold_coins||0)):""}${t?row("App-Design",cosSkin(sk,22)+" "+esc(cosMap.get(e.skin).name)):""}</div></div><div class="mbtns" style="margin-top:12px"><button class="secondary" onclick="closeModal()">Schließen</button></div>`)}
+/* --- Karriere --- */
+function careerP(){return{g:0,pts:0,reb:0,ast:0,stl:0,blk:0,fgm:0,fga:0,tpm:0,tpa:0,tov:0,mvp:0}}
+function careerSan(o){const n=v=>{v=+v;return Number.isFinite(v)&&v>0?Math.min(1e8,Math.floor(v)):0};const r={g:0,w:0,l:0,d:0,pf:0,pa:0,lgt:0,best:{pts:0,cid:"",opp:"",w:0},p:{}};
+if(!o||typeof o!=="object")return r;["g","w","l","d","pf","pa","lgt"].forEach(k=>r[k]=n(o[k]));
+if(o.best&&typeof o.best==="object")r.best={pts:n(o.best.pts),cid:typeof o.best.cid==="string"&&cardMap.has(o.best.cid)?o.best.cid:"",opp:String(o.best.opp||"").slice(0,24),w:o.best.w?1:0};
+if(o.p&&typeof o.p==="object")Object.keys(o.p).forEach(id=>{if(!cardMap.has(id)||!o.p[id])return;const q=careerP();Object.keys(q).forEach(k=>q[k]=n(o.p[id][k]));if(q.g)r.p[id]=q});return r}
+function simCareer(G){try{const T=G.T[0],a=G.score[0],b=G.score[1];tx(s=>{const c=s.career=careerSan(s.career);c.g++;if(a>b)c.w++;else if(a<b)c.l++;else c.d++;c.pf+=a;c.pa+=b;let bv=-1e9,bp=null;
+T.pl.forEach(p=>{const st=p.stat;if(!(st.sec>0)||!cardMap.has(p.id))return;const o=c.p[p.id]||(c.p[p.id]=careerP());o.g++;["pts","reb","ast","stl","blk","fgm","fga","tpm","tpa","tov"].forEach(k=>o[k]+=st[k]||0);
+const v=st.pts+1.4*st.reb+1.6*st.ast+2*st.stl+2*st.blk-.7*(st.fga-st.fgm)-1.2*st.tov;if(v>bv){bv=v;bp=p}
+if(st.pts>c.best.pts)c.best={pts:st.pts,cid:p.id,opp:String(G.T[1].name).slice(0,24),w:a>b?1:0}});
+if(bp&&a>b)c.p[bp.id].mvp++})}catch(e){}}
+function renderCareer(){const el=$("careerContent");if(!el||!state)return;const c=careerSan(state.career),cs=state.cstats||{},ids=Object.keys(c.p);
+const lt=Math.max(c.lgt,(state.lgLast&&state.lgLast.place===1)?1:0),pf=c.g?(c.pf/c.g).toFixed(1):"–",pa=c.g?(c.pa/c.g).toFixed(1):"–",wr=c.g?Math.round(100*c.w/c.g)+"%":"–";
+const nm=id=>{const x=cardMap.get(id);return x?esc(x.name)+" <small class='muted'>"+x.ges+"</small>":esc(id)};
+const top=(t,fn,fmt2,min)=>{const l=ids.filter(id=>(min?c.p[id].g>=min:true)).map(id=>({id,v:fn(c.p[id])})).filter(x=>x.v>0).sort((a,b)=>b.v-a.v).slice(0,3);
+return`<div class="panel" style="margin-top:12px"><div class="kicker">${t}</div>${l.length?l.map((x,i)=>`<div class="lbrow"><b class="rk">${i+1}</b><span class="nm">${nm(x.id)}</span><span class="vl">${fmt2?fmt2(x.v):x.v}</span></div>`).join(""):'<p class="muted" style="margin:8px 0 0">Noch keine Daten.</p>'}</div>`};
+const pct=v=>Math.round(v*100)+"%";
+el.innerHTML=`<div class="panel"><div class="kicker">DEINE BILANZ</div><div class="statline"><div><b>${c.g}</b><span class="muted">2D-Spiele</span></div><div><b>${c.w}</b><span class="muted">Siege</span></div><div><b>${c.l}</b><span class="muted">Niederlagen</span></div><div><b>${wr}</b><span class="muted">Siegquote</span></div></div>
+<div class="statline"><div><b>${pf}</b><span class="muted">Ø erzielt</span></div><div><b>${pa}</b><span class="muted">Ø kassiert</span></div><div><b>${cs.w||0}</b><span class="muted">Pokalsiege</span></div><div><b>${lt}</b><span class="muted">Ligatitel</span></div></div>
+${c.best.pts?`<p class="muted" style="margin:12px 0 0">🔥 Bestes Spiel: <b style="color:var(--white)">${c.best.pts} Punkte</b> von ${nm(c.best.cid)} gegen ${esc(c.best.opp)}</p>`:""}</div>
+${top("🏀 PUNKTE GESAMT",p=>p.pts)}${top("🎯 PUNKTE PRO SPIEL (AB 3 SPIELEN)",p=>p.pts/p.g,v=>v.toFixed(1),3)}${top("🅰 ASSISTS",p=>p.ast)}${top("📥 REBOUNDS",p=>p.reb)}${top("✋ STEALS",p=>p.stl)}${top("🛡 BLOCKS",p=>p.blk)}${top("🔥 DREIER GETROFFEN",p=>p.tpm)}${top("📊 TREFFERQUOTE (AB 20 WÜRFEN)",p=>p.fga>=20?p.fgm/p.fga:0,pct)}${top("⭐ MVP-AUSZEICHNUNGEN",p=>p.mvp)}
+<p class="muted" style="font-size:12px;line-height:1.5;margin-top:14px">Die Spielerwerte werden ab jetzt in deinen 2D-Spielen (Pokal &amp; Liga) gesammelt.</p>`}
+/* --- Anleitung --- */
+function renderHelp(){const el=$("helpContent");if(!el)return;const d=(t,b)=>`<details class="hlp"><summary>${t}</summary><div>${b}</div></details>`;
+el.innerHTML=d("🎁 Packs &amp; Coins",`<p>Mit <b>Coins</b> kaufst du Packs. In jedem Pack stecken Spielerkarten von 65 bis 99 GES – je höher, desto seltener. Das <b>Gratis-Pack</b> kannst du immer öffnen. Im Pack-Ergebnis tippst du eine Karte an, um sie zu verkaufen (über 89 GES zweimal). Verkaufen bringt Coins, Behalten legt sie ins Inventar.</p>`)
++d("🃏 Inventar &amp; Sammlung",`<p>Im <b>Inventar</b> siehst du alle deine Karten und kannst Duplikate verkaufen. Die <b>Sammlung</b> zeigt alle Karten des Spiels – auch die, die dir noch fehlen.</p>`)
++d("🏆 Pokal",`<p>Stell ein Team aus deinen Karten zusammen und spiel ein 8er-K.-o.-Turnier. Pro Tag hast du mehrere Versuche. Mit Pokalsiegen schaltest du Belohnungen frei.</p>`)
++d("📅 Liga",`<p>Jeden Monat startet eine Saison mit 20 Teams. Pro Tag stehen 2 Spiele an. Nicht gespielte Spiele werden mit deiner gespeicherten Aufstellung automatisch gespielt. Je besser dein Platz, desto größer die Belohnung.</p>`)
++d("🏀 2D-Spiel",`<p>Bei Pokal und Liga kannst du das Spiel live ansehen. Du kannst <b>Taktiken</b> wählen, <b>Spielzüge</b> ansagen (z. B. „Angriff über Spieler“) und bis zu 3 Karten von der <b>Bank</b> einwechseln. Mit „Ende“ wird das Spiel sofort zu Ende gespielt, dabei wechselt dein Team auch automatisch.</p>`)
++d("✏ Draft",`<p>Wähle Karte für Karte dein Draft-Team und tritt gegen fünf Gegner an. Je mehr Siege, desto größer die Belohnung.</p>`)
++d("⭐ Level &amp; Belohnungen",`<p>Fast alles gibt <b>XP</b>. Mit jedem Level bekommst du Coins, bei vielen auch Gems, Rahmen, Titel und mehr. Diese Belohnungen musst du unter <b>Level-Belohnungen</b> selbst abholen.</p>`)
++d("💎 Gems, Basketpass &amp; Kosmetik",`<p><b>Gems</b> verdienst du durch Level, Pokal, Liga und den Basketpass. Damit kaufst du Kosmetik: Rahmen, Banner, Titel, Abzeichen und App-Designs. Im <b>Basketpass</b> sammelst du monatlich Belohnungen.</p>`)
++d("☁ Cloud-Konto &amp; Rangliste",`<p>Mit dem <b>Cloud-Konto</b> wird dein Spielstand automatisch gesichert – auch wenn du das Handy wechselst. In der <b>Online-Rangliste</b> vergleichst du dich mit deinen Freunden. Beides ist freiwillig.</p>`)
++d("📲 Als App auf den Startbildschirm",`<p>Im Browsermenü (drei Punkte) „Zum Startbildschirm hinzufügen“ wählen. Updates kommen von selbst.</p>`)}
+
 /* ---------- Pack-Animation ---------- */
 let animTimers=[];const later=(fn,ms)=>animTimers.push(setTimeout(fn,ms));
 function finishAnim(){lastPackAt=Date.now();animTimers.forEach(clearTimeout);animTimers=[];animating=false;const ov=$("overlay");ov.className="";ov.innerHTML="";tx(s=>{if(s.pending)s.pending.anim=true});show("packOpen")}
@@ -1068,7 +1248,7 @@ function startProfile(p){activeProfile=p;SAVE_KEY=profKey(p.id);closeModal();dis
 state=loadState();
 $("coinVal").textContent="–";$("mainNav").classList.remove("off");$("bnav").classList.remove("off");$("coinChip").classList.remove("off");$("gemChip").classList.remove("off");const b=$("profBtn");b.classList.remove("off");b.textContent="👤 "+p.name+" · Profil wechseln";
 if(!storageOK)$("storeWarn").hidden=false;
-updateUI();if(state.pending)show("packOpen");else show("home")}
+updateUI();if(state.pending)show("packOpen");else show("home");clStart()}
 function enterProfile(id){const p=loadProfiles().list.find(x=>x.id===id);if(!p)return;if(p.pin)openProfilePin(p);else startProfile(p)}
 function openProfilePin(p){curModal={type:"profpin",id:p.id};openModal(`<h3>${esc(p.name)}</h3><p class="muted">Bitte deine 4-stellige PIN eingeben:</p><input id="profPinIn" type="password" inputmode="numeric" maxlength="4" autocomplete="off" aria-label="PIN"><div class="mbtns"><button class="secondary" data-act="close">Abbrechen</button><button class="primary" data-act="profgo">OK</button></div>`);
 setTimeout(()=>{const i=$("profPinIn");if(i){i.focus();i.oninput=()=>{i.value=i.value.replace(/\D/g,"")};i.onkeydown=e=>{if(e.key==="Enter")checkProfilePin()}}},30)}
@@ -1287,7 +1467,7 @@ ${advShow()?`<button class="tile wide adv" style="min-height:84px" data-go="adve
 </div>
 <button class="tile wide" style="min-height:84px" data-go="cup">${icon("cup")}<span class="tt"><b>POKAL</b><small>Mit deinem Team zum Pokalsieg</small></span>${cupBadge()}<span class="chev">›</span></button>
 <button class="tile wide" style="min-height:84px" data-go="league">${icon("trophy")}<span class="tt"><b>LIGA</b><small>20 Teams · 2 Spiele am Tag · Titel &amp; Preise</small></span>${lgBadge()}<span class="chev">›</span></button>
-<div class="rows">${trow("ranking","trophy","RANGLISTE","Sieh, wo ihr steht!")}${trow("botliga","bot","BOT-LIGA","50 fiktive KI-Spieler")}${trow("compare","compare","KARTENVERGLEICH","Zwei Karten gegenüberstellen")}${trow("cosinv","cos","PROFIL ANPASSEN","Titel, Rahmen, Banner &amp; mehr")}${trow("stats","stats","STATISTIKEN","Level, Sammlung &amp; Draft-Bilanz")}${trow("levelrew","types","LEVEL-BELOHNUNGEN",lvReady()?`🎁 ${lvReady()} zum Abholen!`:"Rahmen, Titel &amp; Gems bis Level 200")}${trow("settings","gear","EINSTELLUNGEN","Profil &amp; Admin")}</div>
+<div class="rows">${trow("ranking","trophy","RANGLISTE","Sieh, wo ihr steht!")}${trow("botliga","bot","BOT-LIGA","50 fiktive KI-Spieler")}${trow("compare","compare","KARTENVERGLEICH","Zwei Karten gegenüberstellen")}${trow("cosinv","cos","PROFIL ANPASSEN","Titel, Rahmen, Banner &amp; mehr")}${trow("stats","stats","STATISTIKEN","Level, Sammlung &amp; Draft-Bilanz")}${trow("career","stats","KARRIERE","Siege, Topscorer &amp; Rekorde")}${trow("board","trophy","ONLINE-RANGLISTE","Vergleich mit deinen Freunden")}${trow("cloud","people","CLOUD-KONTO",clSub())}${trow("levelrew","types","LEVEL-BELOHNUNGEN",lvReady()?`🎁 ${lvReady()} zum Abholen!`:"Rahmen, Titel &amp; Gems bis Level 200")}${trow("settings","gear","EINSTELLUNGEN","Profil &amp; Admin")}${trow("help","types","ANLEITUNG","So funktioniert das Spiel")}</div>
 <p class="muted" style="text-align:center;margin:14px 0 0">Bald: Tauschen · weitere Kartentypen</p>`}
 
 /* ---------- Statistiken ---------- */
@@ -1305,7 +1485,7 @@ ${nx?`<p class="muted">Noch <b>${fmt(li.need-li.cur)} XP</b> bis Level ${nx} · 
 function renderSettings(){const s=state;if(!s||!activeProfile)return;
 $("settingsContent").innerHTML=`<div class="panel"><div class="kicker">PROFIL</div><p style="margin:8px 0">Angemeldet als <b>${esc(activeProfile.name)}</b>${activeProfile.pin?" 🔒":""}</p><div class="actions" style="margin-top:0"><button class="primary" onclick="showProfiles()">Profil wechseln</button></div></div>
 <div class="panel" style="margin-top:14px"><div class="kicker">ADMIN</div><p class="muted">Ziehwahrscheinlichkeiten der Packs einstellen (PIN nötig).</p><div class="actions" style="margin-top:0"><button class="secondary" onclick="openPin()">Admin öffnen</button></div></div>
-<div class="panel" style="margin-top:14px"><div class="kicker">INFO</div><p class="muted" style="line-height:1.55">Streetball Ultimate Team · Version 6.2<br>Dein Spielstand liegt in diesem Browser und gehört zu diesem Link. Wenn du den Browser-Speicher löschst oder einen anderen Link benutzt, startest du von vorn.</p></div>`}
+<div class="panel" style="margin-top:14px"><div class="kicker">INFO</div><p class="muted" style="line-height:1.55">Streetball Ultimate Team · Version 6.4<br>Dein Spielstand liegt in diesem Browser und gehört zu diesem Link. Wenn du den Browser-Speicher löschst oder einen anderen Link benutzt, startest du von vorn.</p></div>`}
 
 function initHome(){$("homeContent").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;const g=b.dataset.go;if(g==="compare")openCompare();else show(g)});
 document.querySelectorAll(".bnav button").forEach(b=>b.onclick=()=>show(b.dataset.view))}
@@ -1800,7 +1980,7 @@ function lgFinish(s){const lg=s.lg;if(!lg||lg.done)return null;
 while(lg.md<lg.N)lgAuto(s,lg);
 const rk=lgRank(lg.tbl),place=rk.indexOf("me")+1,coins=LG_REW[place-1]||1000,gems=Math.floor(coins/10),items=[];
 s.coins+=coins;s.gems+=gems;(LG_PK[place]||[]).forEach(id=>{if(!s.cos.includes(id)){s.cos.push(id);items.push(id)}});addXp(s,LG_XP.done);
-lg.done=true;lg.place=place;s.lgLast={m:lg.m,place,pts:lg.tbl.me[0],coins,gems,items,tname:lg.tname,au:lg.au||0};return{place,coins,gems,items}}
+lg.done=true;lg.place=place;if(place===1){s.career=careerSan(s.career);s.career.lgt++}s.lgLast={m:lg.m,place,pts:lg.tbl.me[0],coins,gems,items,tname:lg.tname,au:lg.au||0};return{place,coins,gems,items}}
 function lgEnsure(){const s=state;if(!s)return;const m=lgMonth(),L=s.lg;
 if(L&&L.m===m&&(L.done||L.md>=Math.min(L.N,2*lgDi(L))))return;
 tx(s=>{if(s.lg&&s.lg.m!==m){lgCatchUp(s,true);if(!s.lg.done)lgFinish(s)}else if(s.lg)lgCatchUp(s,false);if(!s.lg||s.lg.m!==m)lgNewSeason(s)})}
@@ -2341,7 +2521,7 @@ function advModalLeave(){openModal(`<h3>Spiel verlassen?</h3><p class="muted">Da
 function simLeave(){closeModal();SIMX.paused=true;show(SIMX.kind==="cup"?"cup":"league")}
 /* --- Ende & Auswertung --- */
 function simEnd(){const G=SIMX.G;if(SIMX.applied)return;SIMX.applied=true;SIMX.raf=0;const a=G.score[0],b=G.score[1];
-tx(s=>{s.simp=null});let r=null;try{r=SIMX.kind==="cup"?cupPlay({a,b}):lgPlay({a,b})}catch(e){r=null}
+tx(s=>{s.simp=null});simCareer(G);let r=null;try{r=SIMX.kind==="cup"?cupPlay({a,b}):lgPlay({a,b})}catch(e){r=null}
 SIMX.res=r&&(r.ok||r.done||r.a!=null)?r:null;simDraw(performance.now());simHud(true);simLists(true);simSummary(G);$("sSum").scrollIntoView&&setTimeout(()=>$("sSum").scrollIntoView({behavior:"smooth",block:"start"}),50)}
 function simSummary(G){const a=G.score[0],b=G.score[1],win=a>b,dr=a===b,T=G.T,r=SIMX.res;
 const all=[];[0,1].forEach(t=>T[t].pl.forEach(p=>{if(p.stat.sec>0)all.push(p)}));
