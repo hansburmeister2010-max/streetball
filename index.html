@@ -537,7 +537,7 @@ body:has(#sim:not(.hidden)) .app{padding-top:6px;padding-bottom:10px;min-height:
 details.hlp{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:10px;background:var(--panel)}
 details.hlp summary{font-weight:800;cursor:pointer}details.hlp div{color:var(--muted);line-height:1.55;font-size:14px;margin-top:8px}details.hlp p{margin:0}
 .lbrow.tap{cursor:pointer}
-.aistyle{margin:8px 0 0;font-size:13px;color:var(--muted);line-height:1.4}.aistyle b{color:var(--gold)}.hgrp{margin-bottom:8px;border:1px solid #7a3f14;border-radius:14px;background:#12100f}.hgrp summary{list-style:none;cursor:pointer;padding:11px 14px;font-weight:800;font-size:15px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.hgrp summary::-webkit-details-marker{display:none}.hgrp summary small{font-weight:400;color:var(--muted);font-size:12px;flex-basis:100%}.hgrp summary{position:relative;padding-right:34px}.hgrp summary:after{content:'›';position:absolute;right:14px;top:8px;font-size:22px}.hgrp[open] summary:after{transform:rotate(90deg)}.hgrp .hb{background:var(--gold);color:#000;border-radius:9px;padding:0 7px;font-size:12px}.hgrp .tile{margin:0 8px 8px;width:calc(100% - 16px)}.srow.tap{cursor:pointer}.srow.tap b{color:var(--gold)}.cards.miss .card{filter:grayscale(1) brightness(.55);pointer-events:none}</style></head><body><svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true" focusable="false"><defs>
+.aistyle{margin:8px 0 0;font-size:13px;color:var(--muted);line-height:1.4}.aistyle b{color:var(--gold)}.hgrp{margin-bottom:8px;border:1px solid #7a3f14;border-radius:14px;background:#12100f}.hgrp summary{list-style:none;cursor:pointer;padding:11px 14px;font-weight:800;font-size:15px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.hgrp summary::-webkit-details-marker{display:none}.hgrp summary small{font-weight:400;color:var(--muted);font-size:12px;flex-basis:100%}.hgrp summary{position:relative;padding-right:34px}.hgrp summary:after{content:'›';position:absolute;right:14px;top:8px;font-size:22px}.hgrp[open] summary:after{transform:rotate(90deg)}.hgrp .hb{background:var(--gold);color:#000;border-radius:9px;padding:0 7px;font-size:12px}.hgrp .tile{margin:0 8px 8px;width:calc(100% - 16px)}.srow.tap{cursor:pointer}.srow.tap b{color:var(--gold)}.cards.miss .card{filter:grayscale(1) brightness(.55);pointer-events:none}.sim.duel [data-sim=pause],.sim.duel #sBtn1,.sim.duel #sBtn2{display:none}.sim.duel .spd{justify-content:center}</style></head><body><svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true" focusable="false"><defs>
 <linearGradient id="gBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a3fd6"/><stop offset=".42" stop-color="#08124a"/><stop offset="1" stop-color="#02030d"/></linearGradient>
 <radialGradient id="gHalo" cx=".58" cy=".36" r=".55"><stop offset="0" stop-color="#3c68ff" stop-opacity=".6"/><stop offset="1" stop-color="#3c68ff" stop-opacity="0"/></radialGradient>
 <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3b5"/><stop offset=".45" stop-color="#e6bd54"/><stop offset=".72" stop-color="#b48426"/><stop offset="1" stop-color="#f6dc82"/></linearGradient>
@@ -613,7 +613,7 @@ details.hlp summary{font-weight:800;cursor:pointer}details.hlp div{color:var(--m
 <section id="help" class="view hidden"><div class="head"><h3>Anleitung</h3><p>So funktioniert Streetball Ultimate Team</p></div><div id="helpContent"></div></section>
 <section id="duel" class="view hidden"><div class="head"><h3>Freundes-Duell</h3><p>Live gegen einen Freund – um Ehre, Münzen oder Gems</p></div><div id="duelContent"></div></section>
 <section id="admin" class="view hidden"><button class="secondary" onclick="show('packs')">← Packs</button><div class="head"><h3>Admin · Zieh-Wahrscheinlichkeiten</h3><p>Chancen pro GES-Bereich für den Standard-Pack</p></div><div id="adminContent"></div></section>
-</main><footer><span>STREETBALL ULTIMATE TEAM · VERSION 6.9 · <a href="#" id="adminLink">Admin</a></span><span>Eine Liga. Ein Court. Eure Geschichte.</span></footer></div>
+</main><footer><span>STREETBALL ULTIMATE TEAM · VERSION 7.0 · <a href="#" id="adminLink">Admin</a></span><span>Eine Liga. Ein Court. Eure Geschichte.</span></footer></div>
 <nav class="bnav off" id="bnav" aria-label="Hauptmenü"><button data-view="home"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30L32 10l24 20M14 26v28h12V38h12v16h12V26"/></svg><span>Start</span></button><button data-view="packs" data-also="packs packOpen shop"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="6" width="36" height="52" rx="4"/><path d="M14 14h36M14 50h36"/><circle cx="32" cy="32" r="9"/><path d="M23 32h18M32 23v18"/></svg><span>Packs</span></button><button data-view="draft"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="10" width="36" height="46" rx="3"/><path d="M26 10V5h12v5M22 24l8 8m0-8l-8 8"/><circle cx="41" cy="43" r="3.5"/><path d="M24 46c9 0 13-6 15-13"/></svg><span>Draft</span></button><button data-view="inventory" data-also="inventory collection cardDetail compare types"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="14" width="26" height="38" rx="3"/><rect x="28" y="10" width="26" height="38" rx="3" transform="rotate(8 41 29)"/></svg><span>Sammlung</span></button></nav><script type="text/plain" id="woTpl"><!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Walkout</title>
@@ -879,7 +879,7 @@ switch(mode){case"ges_asc":return(a,b)=>a.ges-b.ges||nm(a,b)||ty(a,b);case"name_
 const mem={};let storageOK=true;
 function lsGet(k){if(k in mem)return mem[k];try{return localStorage.getItem(k)}catch(e){storageOK=false;return null}}
 function lsSet(k,v){try{localStorage.setItem(k,v);delete mem[k];return true}catch(e){storageOK=false;mem[k]=v;return false}}
-function freshState(){return{v:1,coins:START_COINS,nextUid:1,inv:[],pending:null,xp:0,seen:[],shop:null,gems:0,bp:null,cos:[],eq:{title:null,frame:null,banner:null,badges:[],theme:null},cteam:{name:"Mein Team",slots:{PG:null,SG:null,SF:null,PF:null,C:null}},cup:null,cupd:null,cstats:{n:0,w:0,f:0,sf:0,g:0,ms:[]},cupLast:null,lg:null,lgLast:null,adv:null,lvr:99,lvc:[],simcfg:null,sbench:[],simp:null,career:careerSan(null),draft:null,dlast:null,dstats:{n:0,w:[0,0,0,0,0,0],paid:0,earned:0},stats:{bought:0,opened:0,kept:0,sold:0,soldCoins:0,spent:0}}}
+function freshState(){return{v:1,coins:START_COINS,nextUid:1,inv:[],pending:null,xp:0,seen:[],shop:null,gems:0,bp:null,cos:[],eq:{title:null,frame:null,banner:null,badges:[],theme:null},cteam:{name:"Mein Team",slots:{PG:null,SG:null,SF:null,PF:null,C:null}},cup:null,cupd:null,cstats:{n:0,w:0,f:0,sf:0,g:0,ms:[]},cupLast:null,lg:null,lgLast:null,adv:null,lvr:99,lvc:[],simcfg:null,sbench:[],simp:null,career:careerSan(null),duelL:{},draft:null,dlast:null,dstats:{n:0,w:[0,0,0,0,0,0],paid:0,earned:0},stats:{bought:0,opened:0,kept:0,sold:0,soldCoins:0,spent:0}}}
 function loadState(){
 const raw=lsGet(SAVE_KEY);
 if(raw===null){const s=freshState();lsSet(SAVE_KEY,JSON.stringify(s));return s}
@@ -889,7 +889,7 @@ const seen=new Set();s.inv=(Array.isArray(o.inv)?o.inv:[]).filter(x=>x&&typeof x
 s.nextUid=Math.max(Number.isInteger(o.nextUid)?o.nextUid:1,1,...s.inv.map(x=>x.uid+1));
 Object.keys(s.stats).forEach(k=>{const v=o.stats?+o.stats[k]:NaN;if(Number.isFinite(v)&&v>=0)s.stats[k]=Math.floor(v)});
 const p=o.pending;if(p&&Array.isArray(p.cards)&&p.cards.length&&p.cards.every(c=>c&&cardMap.has(c.cid)))s.pending={pid:String(p.pid||Date.now()),anim:!!p.anim,free:!!p.free,kind:p.kind==="mega"?"mega":p.kind==="free"?"free":undefined,cards:p.cards.map(c=>c.st==="sold"?{cid:c.cid,st:"sold",price:Math.max(0,Math.floor(+c.price)||0)}:{cid:c.cid,st:"open"})};
-s.xp=Number.isFinite(+o.xp)?Math.max(0,Math.floor(+o.xp)):0;s.seen=[...new Set([...(Array.isArray(o.seen)?o.seen:[]).filter(okCid),...s.inv.map(x=>x.cid)])];s.draft=sanDraft(o.draft);s.dlast=sanLast(o.dlast);sanDStats(o.dstats,s.dstats);s.shop=shopSan(o.shop);s.gems=Number.isFinite(+o.gems)?Math.max(0,Math.floor(+o.gems)):0;s.bp=bpSan(o.bp);s.cos=cosSan(o.cos);s.eq=eqSan(o.eq,s.cos);s.cteam=cteamSan(o.cteam);s.cup=cupSan(o.cup);s.cupd=cupdSan(o.cupd);s.cstats=cstatsSan(o.cstats);s.cupLast=cupLastSan(o.cupLast);s.lg=lgSan(o.lg);s.lgLast=lgLastSan(o.lgLast);s.adv=advSan(o.adv);s.lvr=Number.isFinite(+o.lvr)?Math.max(99,Math.min(200,Math.floor(+o.lvr))):99;s.lvc=Array.isArray(o.lvc)?[...new Set(o.lvc.map(x=>Math.floor(+x)).filter(x=>x>=1&&x<=200))]:[];s.simcfg=simCfgSan(o.simcfg);s.sbench=Array.isArray(o.sbench)?[...new Set(o.sbench.filter(id=>cardMap.has(id)))].slice(0,3):[];s.simp=simpSan(o.simp);s.career=careerSan(o.career);
+s.xp=Number.isFinite(+o.xp)?Math.max(0,Math.floor(+o.xp)):0;s.seen=[...new Set([...(Array.isArray(o.seen)?o.seen:[]).filter(okCid),...s.inv.map(x=>x.cid)])];s.draft=sanDraft(o.draft);s.dlast=sanLast(o.dlast);sanDStats(o.dstats,s.dstats);s.shop=shopSan(o.shop);s.gems=Number.isFinite(+o.gems)?Math.max(0,Math.floor(+o.gems)):0;s.bp=bpSan(o.bp);s.cos=cosSan(o.cos);s.eq=eqSan(o.eq,s.cos);s.cteam=cteamSan(o.cteam);s.cup=cupSan(o.cup);s.cupd=cupdSan(o.cupd);s.cstats=cstatsSan(o.cstats);s.cupLast=cupLastSan(o.cupLast);s.lg=lgSan(o.lg);s.lgLast=lgLastSan(o.lgLast);s.adv=advSan(o.adv);s.lvr=Number.isFinite(+o.lvr)?Math.max(99,Math.min(200,Math.floor(+o.lvr))):99;s.lvc=Array.isArray(o.lvc)?[...new Set(o.lvc.map(x=>Math.floor(+x)).filter(x=>x>=1&&x<=200))]:[];s.simcfg=simCfgSan(o.simcfg);s.sbench=Array.isArray(o.sbench)?[...new Set(o.sbench.filter(id=>cardMap.has(id)))].slice(0,3):[];s.simp=simpSan(o.simp);s.career=careerSan(o.career);s.duelL=duelLSan(o.duelL);
 return s}catch(e){lsSet(SAVE_KEY+"_defekt_"+Date.now(),raw);const s=freshState();lsSet(SAVE_KEY,JSON.stringify(s));return s}}
 let state=null,curView="players",armed=null,armTimer=null,lastResult=null,animating=false,curModal=null;
 function tx(fn){state=loadState();const r=fn(state);state.coins=Math.max(0,state.coins);if(!lsSet(SAVE_KEY,JSON.stringify(state)))$("storeWarn").hidden=false;updateUI();flushXp();if(typeof clDirty==='function')clDirty();return r}
@@ -1152,13 +1152,13 @@ const duRate=t=>t?DSLOTS.reduce((a,k)=>a+effOf(cardMap.get(t.slots[k]),k),0)/5:0
 const duMe=()=>cl.sess?cl.sess.uid:null;
 const duOk=()=>!!cl.sess&&activeProfile&&activeProfile.id===cl.sess.pid;
 const duStakeTxt=d=>d.stake_kind==="none"||!d.stake?"Nur Ehre 🏅":DU_KIND[d.stake_kind][1]+" "+fmt(d.stake)+" "+DU_KIND[d.stake_kind][0];
-function duInbox(){const me=duMe();return DU.list.filter(d=>d.guest===me&&d.status==="pending").length+DU.list.filter(d=>d.host===me&&d.status==="accepted").length}
+function duInbox(){const me=duMe();return DU.list.filter(d=>d.guest===me&&(d.status==="pending"||d.status==="live")).length+DU.list.filter(d=>d.host===me&&d.status==="accepted").length}
 function duSub(){if(!cl.sess)return "Fordere deine Freunde heraus";const n=duInbox();return n?"⚔ "+n+" Neuigkeit"+(n>1?"en":"")+"!":"Fordere deine Freunde heraus"}
-const DU_COLS="id,host,guest,host_name,guest_name,stake_kind,stake,status,host_team,guest_team,winner,score_h,score_g,created_at,updated_at";
-async function duPoll(){if(!cl.sess||document.hidden)return;try{const me=cl.sess.uid,r=await clReq("/rest/v1/duels?select="+DU_COLS+"&or=("+encodeURIComponent("host.eq."+me+",guest.eq."+me)+")&order=created_at.desc&limit=20",{auth:true});
-if(!r.ok||!Array.isArray(r.j))return;const before=duInbox();DU.list=r.j;if(duInbox()>before&&before>=0&&DU.seen)toast("⚔ Neues im Freundes-Duell!");DU.seen=1;
+const DU_COLS="guest_in,id,host,guest,host_name,guest_name,stake_kind,stake,status,host_team,guest_team,winner,score_h,score_g,created_at,updated_at";
+async function duPoll(){if(!cl.sess||document.hidden||(SIMX.duel&&curView==="sim"))return;try{const me=cl.sess.uid,r=await clReq("/rest/v1/duels?select="+DU_COLS+"&or=("+encodeURIComponent("host.eq."+me+",guest.eq."+me)+")&order=created_at.desc&limit=20",{auth:true});
+if(!r.ok||!Array.isArray(r.j))return;const before=duInbox();DU.list=r.j;duSettleAll();if(duInbox()>before&&before>=0&&DU.seen)toast("⚔ Neues im Freundes-Duell!");DU.seen=1;
 if(curView==="duel")renderDuel();else if(curView==="home")renderHome()}catch(e){}}
-function duStart(){clearInterval(DU.timer);DU.timer=0;DU.seen=0;if(cl.sess){duPoll();DU.timer=setInterval(duPoll,25000)}}
+function duStart(){clearTimeout(DU.timer);DU.timer=0;DU.seen=0;if(!cl.sess)return;const tick=async()=>{await duPoll();const act=DU.list.some(d=>["accepted","live"].includes(d.status));DU.timer=setTimeout(tick,act?4000:25000)};DU.timer=1;tick()}
 async function duFriends(){try{const r=await clReq("/rest/v1/leaderboard?select=user_id,username,level&order=level.desc&limit=100",{auth:true});if(r.ok&&Array.isArray(r.j))DU.friends=r.j.filter(x=>x.user_id!==duMe())}catch(e){}if(curView==="duel")renderDuel()}
 function duOpen(){if(!DU.timer)duStart();DU.msg="";DU.friends=null;renderDuel();duPoll();duFriends()}
 function duStakeMax(k){return k==="coins"?state.coins:k==="gems"?state.gems:0}
@@ -1185,7 +1185,7 @@ if(d.stake_kind!=="none"&&duStakeMax(d.stake_kind)<d.stake)return toast("Dafür 
 if(await duAct(id,"accepted",{guest_team:t}))toast("Angenommen ✓");renderDuel()}
 async function duDecline(id){if(await duAct(id,"declined"))toast("Abgelehnt");renderDuel()}
 async function duCancel(id){if(await duAct(id,"cancelled"))toast("Zurückgezogen");renderDuel()}
-async function duAbort(id){if(await duAct(id,"aborted"))toast("Duell beendet");renderDuel()}
+async function duAbort(id,silent){const r=await duPatch(id,{status:"aborted"},"&status=in.(accepted,live)");if(!r){if(!silent)toast("Das geht nicht mehr – schon geändert.");await duPoll();return false}const i=DU.list.findIndex(d=>d.id===id);if(i>=0)Object.assign(DU.list[i],{status:"aborted"});duSettle(DU.list[i]||r);if(!silent)toast("Duell beendet");if(curView==="duel")renderDuel();return true}
 function duTeamLine(t){return t?`${esc(t.name)} · Ø ${duRate(t).toFixed(1)}`:"–"}
 function renderDuel(){const el=$("duelContent");if(!el)return;
 if(!cl.sess){el.innerHTML=`<div class="panel"><div class="kicker">FREUNDES-DUELL</div><p class="muted" style="line-height:1.5">Fordere Freunde zu einem Live-Spiel heraus – um Ehre, Münzen oder Gems. Dafür brauchst du ein Cloud-Konto.</p><div class="clf"><button class="primary" onclick="show('cloud')">Zum Cloud-Konto</button></div></div>`;return}
@@ -1194,7 +1194,9 @@ const me=duMe(),t=duTeam(),act=DU.list.filter(d=>["pending","accepted","live"].i
 const card=d=>{const mine=d.host===me,opp=mine?d.guest_name:d.host_name;let btn="",txt="";
 if(d.status==="pending"&&!mine){txt=`<b>${esc(opp)}</b> fordert dich heraus!<br><span class="muted">Einsatz: ${duStakeTxt(d)} · Sein Team: ${duTeamLine(d.host_team)}</span>`;btn=`<div class="actions" style="margin-top:10px"><button class="primary" onclick="duAccept('${d.id}')">✔ Annehmen</button><button class="secondary" onclick="duDecline('${d.id}')">Ablehnen</button></div>`}
 else if(d.status==="pending"){txt=`Du hast <b>${esc(opp)}</b> herausgefordert.<br><span class="muted">Einsatz: ${duStakeTxt(d)} · wartet auf Antwort</span>`;btn=`<div class="actions" style="margin-top:10px"><button class="secondary" onclick="duCancel('${d.id}')">Zurückziehen</button></div>`}
-else if(d.status==="accepted"){txt=`Duell gegen <b>${esc(opp)}</b> ist angenommen ✓<br><span class="muted">Einsatz: ${duStakeTxt(d)} · Das Live-Spiel kommt mit dem nächsten Update.</span>`;btn=`<div class="actions" style="margin-top:10px"><button class="secondary" onclick="duAbort('${d.id}')">Duell beenden</button></div>`}
+else if(d.status==="accepted"){txt=`Duell gegen <b>${esc(opp)}</b> ist angenommen ✓<br><span class="muted">Einsatz: ${duStakeTxt(d)} · ${mine?"Starte das Spiel, dann tritt "+esc(opp)+" bei.":"Warte, bis "+esc(opp)+" das Spiel startet."}</span>`;btn=`<div class="actions" style="margin-top:10px">${mine?`<button class="primary" onclick="duStartMatch('${d.id}')">▶ Spiel starten</button>`:""}<button class="secondary" onclick="duAbort('${d.id}')">Duell beenden</button></div>`}
+else if(d.status==="live"){const run=SIMX.duel===d.id&&!SIMX.applied,stale=Date.now()-new Date(d.updated_at).getTime()>DU_STALE,joined=d.guest_in&&d.guest_in.j;txt=`Duell gegen <b>${esc(opp)}</b> <b style="color:#3ddc84">läuft</b><br><span class="muted">Einsatz: ${duStakeTxt(d)}${mine&&!joined?" · wartet auf Beitritt":""}${stale?" · keine Verbindung":""}</span>`;
+btn=`<div class="actions" style="margin-top:10px">${run?`<button class="primary" onclick="show('sim')">▶ Zum Spiel</button>`:!mine?`<button class="primary" onclick="duJoin('${d.id}')">▶ Beitreten</button>`:""}${(stale||(mine&&!run))?`<button class="secondary" onclick="duAbort('${d.id}')">Duell abbrechen</button>`:""}</div>`}
 else txt=`Duell gegen <b>${esc(opp)}</b> · <span class="muted">${DU_ST[d.status]||d.status} · ${duStakeTxt(d)}</span>`;
 return`<div class="panel" style="margin-top:10px">${txt}${btn}</div>`};
 el.innerHTML=`<div class="panel"><div class="kicker">DEIN DUELL-TEAM</div>${t?`<p style="margin:8px 0 0"><b>${duTeamLine(t)}</b></p><p class="muted" style="font-size:12px;margin:4px 0 0">Wird bei Herausforderung und Annahme übernommen. Ändern kannst du es im Pokal-Menü.</p>`:`<p class="notice" style="margin-top:8px">Dein Team ist noch nicht komplett. Stell es im Pokal-Menü zusammen.</p>`}<div class="clf"><button class="secondary" onclick="show('cup')">Team im Pokal-Menü ändern</button></div></div>
@@ -1237,6 +1239,105 @@ function openMissing(i){const have=discovered(state),ks=i<0?COLLECTIONS:[COLLECT
 const body=ks.map(k=>{const m=cards.filter(c=>c.type===k.key&&!have.has(c.id)).sort((a,b)=>b.ges-a.ges);if(!m.length)return"";tot+=m.length;
 return`<div class="set"><div class="sethead"><h4>${k.label}</h4><span class="muted">${m.length} fehlend</span></div><div class="cards miss">${m.map(c=>cardTile(c,"")+"").join("")}</div></div>`}).join("");
 openModal(`<h3>🔍 Fehlende Karten${i>=0?" · "+esc(COLLECTIONS[i].label.replace(" (ORIGIN)","").replace(" (In-Form)","")):""}</h3><p class="muted" style="margin:4px 0 10px;font-size:13px">${tot?tot+" Karten hast du noch nie bekommen.":"Nichts fehlt!"}</p><div style="max-height:62vh;overflow:auto">${body}</div><button class="secondary" style="margin-top:12px;width:100%" onclick="closeModal()">Schließen</button>`)}
+
+/* ===================== V7.0 · Freundes-Duell · Etappe 2 (Live-Spiel) ===================== */
+function duelLSan(o){const r={};if(o&&typeof o==="object")Object.keys(o).slice(-60).forEach(k=>{const e=o[k];if(e&&(e.k==="coins"||e.k==="gems")&&Number.isFinite(+e.a)&&+e.a>0)r[String(k).slice(0,40)]={k:e.k,a:Math.floor(+e.a),st:e.st===2?2:1}});return r}
+const DU_STALE=5*60*1000;
+const duRow=async(id,sel)=>{const r=await clReq("/rest/v1/duels?id=eq."+id+"&select="+sel,{auth:true});return r.ok&&Array.isArray(r.j)&&r.j[0]?r.j[0]:null};
+const duPatch=async(id,body,cond)=>{const r=await clReq("/rest/v1/duels?id=eq."+id+(cond||""),{method:"PATCH",auth:true,headers:{Prefer:"return=representation"},body});return r.ok&&Array.isArray(r.j)&&r.j[0]?r.j[0]:null};
+const duDrow=id=>DU.list.find(x=>x.id===id);
+/* ---- Einsatz-Buchführung (idempotent) ---- */
+function duPay(d){if(d.stake_kind==="none"||!d.stake)return true;let ok=true;tx(s=>{s.duelL=duelLSan(s.duelL);if(s.duelL[d.id])return;if((+s[d.stake_kind]||0)<d.stake){ok=false;return}s[d.stake_kind]-=d.stake;s.duelL[d.id]={k:d.stake_kind,a:d.stake,st:1}});return ok}
+function duSettle(d){const me=duMe();if(!me||!["done","aborted"].includes(d.status))return;let msg="";
+tx(s=>{s.duelL=duelLSan(s.duelL);const e=s.duelL[d.id];if(!e||e.st!==1)return;e.st=2;const nm=e.k==="coins"?"Münzen":"Gems";
+if(d.status==="aborted"||!d.winner){s[e.k]+=e.a;msg="Einsatz zurück: "+fmt(e.a)+" "+nm}else if(d.winner===me){s[e.k]+=2*e.a;msg="Gewinn: +"+fmt(e.a)+" "+nm+" 🎉"}else msg="Einsatz verloren: "+fmt(e.a)+" "+nm});if(msg)toast(msg)}
+function duSettleAll(){DU.list.forEach(duSettle)}
+/* ---- Aufstellungen ---- */
+function duSpecs(d,asGuest){const mk=(t,nm,col)=>{if(!t||!t.slots)return null;const st=DSLOTS.map(k=>cardMap.get(t.slots[k]));if(st.some(c=>!c))return null;const bn=(t.bench||[]).map(id=>cardMap.get(id)).filter(Boolean);
+return{name:nm,players:st.map((c,i)=>simPl(c,DSLOTS[i])).concat(bn.map(c=>simPl(c))),col}};
+const h=mk(d.host_team,d.host_name,"#3da5ff"),g=mk(d.guest_team,d.guest_name,"#ff4d5e");if(!h||!g)return null;return asGuest?[g,h]:[h,g]}
+/* ---- Start / Beitritt ---- */
+function duBusy(){if(SIMX.G&&!SIMX.applied&&!SIMX.duel){toast("Beende zuerst dein laufendes Spiel.");return true}return false}
+async function duStartMatch(id){const d=duDrow(id);if(!d||duBusy())return;if(d.host!==duMe())return;if(!duSpecs(d,false))return toast("Ein Spieler fehlt in einem Team.");
+if(!duPay(d))return toast("Dafür hast du nicht genug "+DU_KIND[d.stake_kind][0]+".");
+const r=await duPatch(id,{status:"live",state:null,guest_in:null,ende_h:false,ende_g:false},"&status=eq.accepted");
+if(!r){tx(s=>{const e=(s.duelL||{})[id];if(e&&e.st===1){s[e.k]+=e.a;delete s.duelL[id]}});toast("Das geht nicht mehr.");return duPoll()}
+Object.assign(d,r);duWaitOpen(d)}
+function duWaitOpen(d){curModal={type:"duwait"};openModal(`<h3>⏳ Warte auf ${esc(d.guest_name)}</h3><p class="muted" style="margin:6px 0 12px;line-height:1.5">${esc(d.guest_name)} muss das Duell in der App unter „Freundes-Duell“ beitreten. Dein Einsatz (${duStakeTxt(d)}) ist reserviert. Bleib auf dieser Seite.</p><button class="secondary" style="width:100%" onclick="duWaitCancel('${d.id}')">Abbrechen (Einsatz zurück)</button>`);
+clearInterval(DU.wt);DU.wt=setInterval(async()=>{const r=await duRow(d.id,"status,guest_in");if(!r)return;if(r.status==="aborted"||r.status==="declined"||r.status==="cancelled"){clearInterval(DU.wt);closeModal();Object.assign(d,r);d.status="aborted";duSettle(d);toast("Duell abgebrochen");renderDuel();return}
+if(r.guest_in&&r.guest_in.j){clearInterval(DU.wt);closeModal();Object.assign(d,r);duEnter(d,false)}},1000)}
+async function duWaitCancel(id){clearInterval(DU.wt);closeModal();await duAbort(id,true)}
+async function duJoin(id){const d=duDrow(id);if(!d||duBusy())return;if(d.guest!==duMe())return;if(!duSpecs(d,true))return toast("Ein Spieler fehlt in einem Team.");
+if(!duPay(d))return toast("Dafür hast du nicht genug "+DU_KIND[d.stake_kind][0]+".");
+const r=await duPatch(id,{guest_in:{j:1,seq:0,int:[]}},"&status=eq.live");if(!r){toast("Das Duell läuft nicht mehr.");await duPoll();return}
+Object.assign(d,r);duEnter(d,true)}
+/* ---- Spiel aufbauen ---- */
+function duEnter(d,guest){const sp=duSpecs(d,guest);if(!sp)return toast("Aufstellung fehlt.");
+const G=SimEngine.newGame(sp,{first:guest?0:(Math.random()<.5?0:1)});const cfg=simCfgSan(state.simcfg);G.tact[0]={o:cfg.o,d:cfg.d};
+Object.assign(SIMX,{G,kind:null,key:null,oid:null,speed:1,paused:false,fast:false,sel:null,fxs:[],applied:false,res:null,aiT:0,lastLog:null,names:[sp[0].name,sp[1].name],subOpen:false,subOut:null,playPick:false,cp:G.q,duel:d.id,guest:!!guest,fxOut:[],dN:0,dAck:0,gInt:[],gAck:0,snT:0,snD:600,dEH:false,dEG:false,dBusy:false});
+DU.cur=d;clearInterval(DU.hp);clearInterval(DU.gp);
+simBuild();show("sim");window.scrollTo(0,0);try{navigator.wakeLock&&navigator.wakeLock.request("screen").then(l=>{DU.wl=l}).catch(()=>{})}catch(e){}
+duEndeUi();simLoop();
+if(guest){duGSend({k:"tac",o:G.tact[0].o,d:G.tact[0].d});DU.gp=setInterval(duGuestPoll,700);toast("Verbunden – warte auf Host …")}
+else DU.hp=setInterval(duHostPush,600)}
+function duStopAll(){clearInterval(DU.hp);clearInterval(DU.gp);clearInterval(DU.wt);try{DU.wl&&DU.wl.release()}catch(e){}DU.wl=null;SIMX.duel=null;SIMX.guest=false;SIMX.raf=0;SIMX.G=null;SIMX.applied=true}
+function duBack(){closeModal();duStopAll();show("duel")}
+/* ---- Host ---- */
+const DU_PK=["pts","ast","reb","stl","blk","fgm","fga","tpm","tpa","ftm","fta","tov","sec"];
+function duSnap(G){const r=x=>Math.round(x*100)/100,ix=p=>p?[p.team,G.T[p.team].pl.indexOf(p)]:null;SIMX.dN++;
+return{n:SIMX.dN,t:r(G.t),q:G.q,qt:r(G.qt),ot:G.ot,ov:G.over?1:0,ph:G.phase,po:G.poss,sc:G.score,qs:G.qs,ta:G.tact,pl:G.play,tm:G.tm,lg:G.log.slice(0,10),ack:SIMX.dAck,b:{x:r(G.ball.x),y:r(G.ball.y),z:r(G.ball.z||0),h:ix(G.ball.holder)},hd:ix(G.handler),P:G.T.map(T=>T.pl.map(p=>[r(p.x),r(p.y),Math.round(p.st*10)/10,p.on?1:0,p.slot].concat(DU_PK.map(k=>p.stat[k]||0)))),fx:SIMX.fxOut.splice(0)}}
+function duHostIntent(it){const G=SIMX.G,T=G.T[1],E=SimEngine;if(!G||!it)return;
+if(it.k==="tac"){G.tact[1]={o:E.OFF[it.o]?it.o:"bal",d:E.DEF[it.d]?it.d:"bal"}}
+else if(it.k==="play"){const v=it.v;G.play[1]=v&&["fast","pass","dist","player"].includes(v.k)?{k:v.k,n:4,who:(v.who|0)}:null}
+else if(it.k==="sub"){const o=T.pl[it.o|0],n=T.pl[it.n|0];if(o&&n&&o.on&&!n.on&&E.sub(G,1,o,n)){E.ev(G,`Wechsel ${T.name}: ${n.first} für ${o.first}`,1,"sub");const pl=G.play[1];if(pl&&pl.k==="player"&&pl.who===o.slot)G.play[1]=null}}}
+async function duHostPush(){const G=SIMX.G;if(!G||!SIMX.duel||SIMX.guest||SIMX.applied||SIMX.dBusy)return;if(curView!=="sim")return;SIMX.dBusy=true;
+try{const r=await clReq("/rest/v1/duels?id=eq."+SIMX.duel+"&select=guest_in,ende_g,ende_h,status",{method:"PATCH",auth:true,headers:{Prefer:"return=representation"},body:{state:duSnap(G),ende_h:!!SIMX.dEH}});
+const row=r.ok&&Array.isArray(r.j)&&r.j[0];if(!row)return;
+if(row.status==="aborted"){duRemoteAbort();return}
+const gi=row.guest_in;if(gi&&Array.isArray(gi.int))gi.int.filter(x=>x.seq>SIMX.dAck).sort((a,b)=>a.seq-b.seq).forEach(x=>{duHostIntent(x);SIMX.dAck=x.seq});
+SIMX.dEG=!!row.ende_g;duEndeUi();if(SIMX.dEH&&SIMX.dEG&&!SIMX.fast){SIMX.fast=true;SIMX.paused=false;toast("Beide wollen Ende – vorgespult")}}catch(e){}finally{SIMX.dBusy=false}}
+async function duHostEnd(){const G=SIMX.G,d=DU.cur;if(SIMX.applied)return;SIMX.applied=true;SIMX.raf=0;clearInterval(DU.hp);simDraw(performance.now());simHud(true);simLists(true);
+const a=G.score[0],b=G.score[1],me=duMe(),win=a>b?me:a<b?d.guest:null;
+let r=null;for(let i=0;i<4&&!r;i++){r=await duPatch(d.id,{state:duSnap(G),status:"done",winner:win,score_h:a,score_g:b},"&status=eq.live");if(!r)await new Promise(z=>setTimeout(z,800))}
+Object.assign(d,r||{status:"done",winner:win,score_h:a,score_g:b});duSettle(d);duResult(d)}
+function duRemoteAbort(){const d=DU.cur;if(d){d.status="aborted";duSettle(d)}duStopAll();toast("Duell abgebrochen");show("duel")}
+/* ---- Gast ---- */
+const duClamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function duApply(G,sn){const E=SimEngine,W=E.W,L=E.L,pend=SIMX.gInt.some(x=>x.seq>(sn.ack||0));const first=!SIMX.snT;
+G.t=sn.t;G.q=sn.q;G.qt=sn.qt;G.ot=sn.ot;G.phase=sn.ph;G.poss=1-sn.po;G.score=[sn.sc[1],sn.sc[0]];G.qs=[sn.qs[1],sn.qs[0]];G.tm=[sn.tm[1],sn.tm[0]];
+if(!pend){G.tact=[sn.ta[1],sn.ta[0]];G.play=[sn.pl[1],sn.pl[0]]}else G.tact[1]=sn.ta[0];
+G.log=sn.lg.map(e=>Object.assign({},e,{team:e.team===0?1:e.team===1?0:e.team}));
+sn.P.forEach((arr,ht)=>{const t=1-ht,T=G.T[t];arr.forEach((a,i)=>{const p=T.pl[i];if(!p)return;p.st=a[2];if(!(pend&&t===0)){p.on=!!a[3];p.slot=a[3]?a[4]:-1}DU_PK.forEach((k,j)=>{p.stat[k]=a[5+j]});
+p.fx1=W-a[0];p.fy1=L-a[1];if(first){p.x=p.fx1;p.y=p.fy1}p.fx0=p.x;p.fy0=p.y});
+if(!(pend&&t===0)){const on=[];T.pl.forEach(p=>{if(p.on&&p.slot>=0)on[p.slot]=p});if(on.length===5&&on.every(Boolean)){T.on=on;T.pl.forEach(p=>{if(p.on)p.idx=p.slot})}}});
+const b=sn.b;G.ball.bx0=G.ball.x;G.ball.by0=G.ball.y;G.ball.bx1=W-b.x;G.ball.by1=L-b.y;if(first){G.ball.x=G.ball.bx1;G.ball.y=G.ball.by1}G.ball.z=b.z;G.ball.bx0=G.ball.x;G.ball.by0=G.ball.y;
+const ref=h=>h?G.T[1-h[0]].pl[h[1]]:null;G.ball.holder=ref(b.h);G.handler=ref(sn.hd);
+(sn.fx||[]).forEach(e=>{const m=Object.assign({},e);if(m.team!=null)m.team=1-m.team;G.fx.push(m)});
+const now=performance.now();SIMX.snD=duClamp(now-(SIMX.snT||now-600),300,1100);SIMX.snT=now;SIMX.gAck=sn.ack||0}
+function duGuestFrame(ts,G){const u=SIMX.snT?duClamp((performance.now()-SIMX.snT)/SIMX.snD,0,1):1;
+G.T.forEach(T=>T.pl.forEach(p=>{if(p.fx1==null)return;p.x=p.fx0+(p.fx1-p.fx0)*u;p.y=p.fy0+(p.fy1-p.fy0)*u}));const b=G.ball;if(b.bx1!=null){b.x=b.bx0+(b.bx1-b.bx0)*u;b.y=b.by0+(b.by1-b.by0)*u}
+simFx(G);simDraw(ts);if(ts-SIMX.listT>400){SIMX.listT=ts;simLists();simHud();simInfo();if(SIMX.subOpen)simSubs();else if(SIMX.playPick)simPlayWho()}simHud()}
+async function duGuestPoll(){if(!SIMX.duel||!SIMX.guest||SIMX.dBusy||document.hidden)return;SIMX.dBusy=true;
+try{const row=await duRow(SIMX.duel,"state,status,ende_h,ende_g,winner,score_h,score_g,updated_at,host,guest");if(!row||!SIMX.duel)return;const d=DU.cur;
+if(row.state&&row.state.n>(SIMX.lastN||0)){SIMX.lastN=row.state.n;duApply(SIMX.G,row.state)}
+SIMX.dEH=!!row.ende_h;duEndeUi();
+if(row.status==="aborted"){d.status="aborted";duSettle(d);duStopAll();toast("Duell abgebrochen");show("duel");return}
+if(row.status==="done"){Object.assign(d,{status:"done",winner:row.winner,score_h:row.score_h,score_g:row.score_g});SIMX.applied=true;clearInterval(DU.gp);if(row.state)duApply(SIMX.G,row.state);simDraw(performance.now());simHud(true);simLists(true);duSettle(d);duResult(d);return}
+SIMX.stale=Date.now()-new Date(row.updated_at).getTime()>DU_STALE;if(SIMX.stale)duStaleOffer()}catch(e){}finally{SIMX.dBusy=false}}
+function duStaleOffer(){if(SIMX.staleShown)return;SIMX.staleShown=true;openModal(`<h3>Keine Verbindung</h3><p class="muted" style="margin:6px 0 12px;line-height:1.5">Der Host sendet seit über 5 Minuten nichts mehr. Du kannst das Duell abbrechen, beide bekommen den Einsatz zurück.</p><div style="display:grid;gap:8px"><button class="primary" onclick="duAbortCur()">Duell abbrechen</button><button class="secondary" onclick="SIMX.staleShown=false;closeModal()">Weiter warten</button></div>`)}
+async function duAbortCur(){const d=DU.cur;closeModal();SIMX.staleShown=false;if(!d)return;await duAbort(d.id,true);duStopAll();show("duel")}
+let duGSending=false;
+async function duGSend(it){const G=SIMX.G;if(!SIMX.duel)return;it.seq=Date.now()>(SIMX.gLast||0)?Date.now():SIMX.gLast+1;SIMX.gLast=it.seq;SIMX.gInt.push(it);SIMX.gInt=SIMX.gInt.slice(-12);if(duGSending){SIMX.gDirty=true;return}
+duGSending=true;try{do{SIMX.gDirty=false;await duPatch(SIMX.duel,{guest_in:{j:1,seq:SIMX.gLast,int:SIMX.gInt}},"&status=eq.live")}while(SIMX.gDirty)}catch(e){}duGSending=false}
+/* ---- Ende-Abstimmung ---- */
+function duEndeUi(){const b=document.querySelector("[data-sim=end]");if(!b||!SIMX.duel)return;const n=(SIMX.dEH?1:0)+(SIMX.dEG?1:0),mine=SIMX.guest?SIMX.dEG:SIMX.dEH;b.textContent=(mine?"✔ ":"⏭ ")+"Ende "+n+"/2";b.title=n+" von 2 wollen bis zum Ende vorspulen"}
+async function duEnde(){if(!SIMX.duel)return;const d=DU.cur;if(SIMX.guest){SIMX.dEG=!SIMX.dEG;duEndeUi();await duPatch(d.id,{ende_g:SIMX.dEG},"&status=eq.live")}else{SIMX.dEH=!SIMX.dEH;duEndeUi()}
+const n=(SIMX.dEH?1:0)+(SIMX.dEG?1:0);toast(n+" von 2 wollen bis zum Ende vorspulen")}
+/* ---- Verlassen / Abbrechen ---- */
+function duLeave(){const host=!SIMX.guest;openModal(host?`<h3>Duell verlassen?</h3><p class="muted" style="margin:6px 0 12px;line-height:1.5">Das Spiel läuft auf deinem Handy. Wenn du gehst, wird das Duell abgebrochen und beide bekommen den Einsatz zurück.</p><div style="display:grid;gap:8px"><button class="secondary" onclick="closeModal()">Zurück ins Spiel</button><button class="primary" onclick="duAbortCur()">Duell abbrechen</button></div>`:`<h3>Spiel verlassen?</h3><p class="muted" style="margin:6px 0 12px;line-height:1.5">Das Spiel läuft beim Host weiter. Du kannst unter „Freundes-Duell“ wieder beitreten.</p><div style="display:grid;gap:8px"><button class="secondary" onclick="closeModal()">Zurück ins Spiel</button><button class="primary" onclick="duBack()">Verlassen</button></div>`)}
+function duResult(d){const me=duMe(),host=d.host===me,a=host?d.score_h:d.score_g,b=host?d.score_g:d.score_h,opp=host?d.guest_name:d.host_name,w=d.winner===me,dr=!d.winner;
+const st=d.stake_kind==="none"||!d.stake?"Es ging um die Ehre 🏅":dr?"Einsatz zurück":w?`Gewinn: +${fmt(d.stake)} ${DU_KIND[d.stake_kind][0]}`:`Verloren: −${fmt(d.stake)} ${DU_KIND[d.stake_kind][0]}`;
+openModal(`<h3 style="font-size:24px">${dr?"🤝 Unentschieden":w?"🏆 Sieg!":"Niederlage"}</h3><p style="font-size:30px;font-weight:900;margin:8px 0">${a} : ${b}</p><p class="muted" style="margin:0 0 4px">gegen ${esc(opp)}</p><p style="margin:6px 0 14px"><b>${st}</b></p><button class="primary" style="width:100%" onclick="duBack()">Zurück</button>`)}
 
 /* ---------- Pack-Animation ---------- */
 let animTimers=[];const later=(fn,ms)=>animTimers.push(setTimeout(fn,ms));
@@ -1583,7 +1684,7 @@ ${nx?`<p class="muted">Noch <b>${fmt(li.need-li.cur)} XP</b> bis Level ${nx} · 
 function renderSettings(){const s=state;if(!s||!activeProfile)return;
 $("settingsContent").innerHTML=`<div class="panel"><div class="kicker">PROFIL</div><p style="margin:8px 0">Angemeldet als <b>${esc(activeProfile.name)}</b>${activeProfile.pin?" 🔒":""}</p><div class="actions" style="margin-top:0"><button class="primary" onclick="showProfiles()">Profil wechseln</button></div></div>
 <div class="panel" style="margin-top:14px"><div class="kicker">ADMIN</div><p class="muted">Ziehwahrscheinlichkeiten der Packs einstellen (PIN nötig).</p><div class="actions" style="margin-top:0"><button class="secondary" onclick="openPin()">Admin öffnen</button></div></div>
-<div class="panel" style="margin-top:14px"><div class="kicker">INFO</div><p class="muted" style="line-height:1.55">Streetball Ultimate Team · Version 6.9<br>Dein Spielstand liegt in diesem Browser und gehört zu diesem Link. Wenn du den Browser-Speicher löschst oder einen anderen Link benutzt, startest du von vorn.</p></div>`}
+<div class="panel" style="margin-top:14px"><div class="kicker">INFO</div><p class="muted" style="line-height:1.55">Streetball Ultimate Team · Version 7.0<br>Dein Spielstand liegt in diesem Browser und gehört zu diesem Link. Wenn du den Browser-Speicher löschst oder einen anderen Link benutzt, startest du von vorn.</p></div>`}
 
 function initHome(){$("homeContent").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;const g=b.dataset.go;if(g==="compare")openCompare();else show(g)});
 document.querySelectorAll(".bnav button").forEach(b=>b.onclick=()=>show(b.dataset.view))}
@@ -2495,7 +2596,7 @@ tx(st=>{st.simp={k:kind,key:k.key,oid:k.oid,cp:resumed?st.simp.cp:null}});
 simBuild();show("sim");window.scrollTo(0,0);setTimeout(()=>window.scrollTo(0,0),60);simLoop();if(resumed)toast(`Fortgesetzt ab Viertel ${G.q} – tippe auf ▶`);return true}
 /* --- Aufbau --- */
 function simBuild(){const G=SIMX.G,T=G.T,O=SimEngine.OFF,D=SimEngine.DEF;
-$("simContent").innerHTML=`<div class="sim"><div class="sbd"><button class="sx" data-sim="leave" aria-label="Verlassen">✕</button>
+$("simContent").innerHTML=`<div class="sim${SIMX.duel?" duel":""}"><div class="sbd"><button class="sx" data-sim="leave" aria-label="Verlassen">✕</button>
 <div class="stm me">${simLogo(T[0].name,"#2f8bff")}<b>${esc(T[0].name)}</b></div>
 <div class="smid"><div class="sscore"><b id="sScA">0</b><i>:</i><b id="sScB">0</b></div><div class="sclk"><span id="sQ">Q1</span><span id="sClk">3:00</span></div></div>
 <div class="stm opp"><b>${esc(T[1].name)}</b>${simLogo(T[1].name,"#e5384a")}</div></div>
@@ -2533,13 +2634,13 @@ box.innerHTML=`<div class="kicker">RAUS (antippen)</div><div class="subrow">${T.
 <div class="kicker">REIN</div><div class="subrow">${bn.length?bn.map(p=>`<button data-si="${T.pl.indexOf(p)}"><b>${p.num}</b> ${esc(p.first)}<small>${p.pos.slice(0,3)} · ${p.ges}</small>${bar(p)}</button>`).join(""):'<p class="muted">Keine weiteren Karten in deiner Sammlung.</p>'}</div>`}
 function simPlayWho(){const G=SIMX.G,b=$("sPlayWho");if(!b)return;b.hidden=!SIMX.playPick;if(b.hidden)return;b.innerHTML=G.T[0].on.map((p,i)=>`<button data-pw="${i}">${esc(p.first)}</button>`).join("")}
 function simDoSub(j){const G=SIMX.G,T=G.T[0],i=SIMX.subOut;if(i==null){toast("Erst wählen, wer rausgeht");return}const o=T.on[i],n=T.pl[j];if(!o||!n||n.on)return;
-if(SimEngine.sub(G,0,o,n)){SimEngine.ev(G,`Wechsel ${T.name}: ${n.first} für ${o.first}`,0,"sub");const pl=G.play[0];if(pl&&pl.k==="player"&&pl.who===i)G.play[0]=null;SIMX.subOut=null;if(SIMX.sel===o)SIMX.sel=n;simLists(true);simInfo();simSubs();simPlayWho();simHud(true)}}
+if(SimEngine.sub(G,0,o,n)){SIMX.guest&&duGSend({k:"sub",o:T.pl.indexOf(o),n:j});SimEngine.ev(G,`Wechsel ${T.name}: ${n.first} für ${o.first}`,0,"sub");const pl=G.play[0];if(pl&&pl.k==="player"&&pl.who===i)G.play[0]=null;SIMX.subOut=null;if(SIMX.sel===o)SIMX.sel=n;simLists(true);simInfo();simSubs();simPlayWho();simHud(true)}}
 /* --- Schleife --- */
 function simLoop(){if(SIMX.raf)return;SIMX.last=0;SIMX.raf=requestAnimationFrame(simFrame)}
 function simStep(G,sec){let r=sec;while(r>0&&!G.over){const d=Math.min(.05,r);SimEngine.step(G,d);r-=d;simAfter(G)}}
 function simAfter(G){const q=SIMX.cp;if(G.q!==q&&!G.over){SIMX.cp=G.q;if(SIMX.kind){const sn=SimEngine.snapshot(G);tx(s=>{if(s.simp)s.simp.cp=sn})}}
-if(G.t-SIMX.aiT>14){SIMX.aiT=G.t;SimEngine.aiTick(G,1);if(SIMX.fast)SimEngine.aiSub(G,0)}}
-function simFrame(ts){SIMX.raf=0;const G=SIMX.G;if(!G||SIMX.applied)return;SIMX.raf=requestAnimationFrame(simFrame);
+if(G.t-SIMX.aiT>14){SIMX.aiT=G.t;if(!SIMX.duel){SimEngine.aiTick(G,1);if(SIMX.fast)SimEngine.aiSub(G,0)}}}
+function simFrame(ts){SIMX.raf=0;const G=SIMX.G;if(!G||SIMX.applied)return;SIMX.raf=requestAnimationFrame(simFrame);if(SIMX.guest){if(curView==="sim")duGuestFrame(ts,G);return}
 if(curView!=="sim"){SIMX.last=0;return}
 if(!SIMX.last)SIMX.last=ts;let dt=Math.min(.1,(ts-SIMX.last)/1000);SIMX.last=ts;
 if(SIMX.fast){let n=0;while(!G.over&&n<900){simStep(G,.05);n++}}
@@ -2547,7 +2648,7 @@ else if(!SIMX.paused&&!G.over)simStep(G,dt*SIMX.speed);
 if(G.over){simEnd();return}
 simFx(G);simDraw(ts);if(ts-SIMX.listT>400){SIMX.listT=ts;simLists();simHud();simInfo();if(SIMX.subOpen)simSubs();else if(SIMX.playPick)simPlayWho()}else if(G.fx0){}
 simHud()}
-function simFx(G){while(G.fx.length){const e=G.fx.shift(),now=performance.now();
+function simFx(G){while(G.fx.length){const e=G.fx.shift(),now=performance.now();if(SIMX.duel&&!SIMX.guest&&SIMX.fxOut&&SIMX.fxOut.length<40)SIMX.fxOut.push(e);
 if(e.k==="score"){const h=SimEngine.hoopOf(e.team);SIMX.fxs.push({t:now,x:h.x,y:h.y,txt:"+"+e.pts,c:e.team?"#ff7a86":"#7fc2ff",big:1});SIMX.pulse=now;simFlash(e.team);SIMX.listT=0}
 else if(e.k==="blk"){SIMX.fxs.push({t:now,x:G.ball.x,y:G.ball.y,txt:"BLOCK!",c:"#ffd24a"})}
 else if(e.k==="move"){SIMX.fxs.push({t:now,x:e.x,y:e.y,txt:["CROSSOVER!","DRIVE!","SPIN!"][Math.floor(Math.random()*3)],c:e.team===0?"#7fd0ff":"#ff9aa5"})}
@@ -2596,29 +2697,29 @@ SIMX.fxs.forEach(f=>{const u=(now-f.t)/1300;c.globalAlpha=1-u*u;c.fillStyle=f.c;
 /* --- Eingaben --- */
 function simPick(e){const r=SIMX.cv.getBoundingClientRect(),G=SIMX.G,E=SimEngine,m=6,x=(e.clientX-r.left-m)/((r.width-2*m)/E.W),y=(e.clientY-r.top-m)/((r.height-2*m)/E.L);let best=null,bd=2.2;
 [0,1].forEach(t=>G.T[t].on.forEach(p=>{const d=Math.hypot(p.x-x,p.y-y);if(d<bd){bd=d;best=p}}));SIMX.sel=best===SIMX.sel?null:best;simInfo();simLists(true)}
-function simSetTac(k,v){const G=SIMX.G;if(!G)return;G.tact[0][k]=v;const cfg={o:G.tact[0].o,d:G.tact[0].d};tx(s=>{s.simcfg=cfg});simHud(true)}
+function simSetTac(k,v){const G=SIMX.G;if(!G)return;G.tact[0][k]=v;SIMX.guest&&duGSend({k:"tac",o:G.tact[0].o,d:G.tact[0].d});const cfg={o:G.tact[0].o,d:G.tact[0].d};tx(s=>{s.simcfg=cfg});simHud(true)}
 function onSimClick(e){const cv=e.target.closest("#sCv");if(cv){simPick(e);return}
 const bnr=e.target.closest("[data-bn]");if(bnr){const[t,i]=bnr.dataset.bn.split(":").map(Number),p=SIMX.G.T[t].pl[i];SIMX.sel=SIMX.sel===p?null:p;simInfo();simLists(true);return}
 const pr=e.target.closest("[data-pl]");if(pr){const[t,i]=pr.dataset.pl.split(":").map(Number),p=SIMX.G.T[t].on[i];SIMX.sel=SIMX.sel===p?null:p;simInfo();simLists(true);return}
 const so=e.target.closest("[data-so]");if(so){SIMX.subOut=SIMX.subOut===+so.dataset.so?null:+so.dataset.so;simSubs();return}
 const si=e.target.closest("[data-si]");if(si){simDoSub(+si.dataset.si);return}
-const pw=e.target.closest("[data-pw]");if(pw){SIMX.G.play[0]={k:"player",who:+pw.dataset.pw,n:4};SIMX.playPick=false;simPlayWho();simHud(true);return}
-const pb=e.target.closest("[data-play]");if(pb){const G=SIMX.G,k=pb.dataset.play;if(k==="player"){if(G.play[0]&&G.play[0].k==="player"){G.play[0]=null;SIMX.playPick=false}else SIMX.playPick=!SIMX.playPick;simPlayWho();simHud(true);return}
-G.play[0]=G.play[0]&&G.play[0].k===k?null:{k,n:4};SIMX.playPick=false;simPlayWho();simHud(true);return}
+const pw=e.target.closest("[data-pw]");if(pw){SIMX.G.play[0]={k:"player",who:+pw.dataset.pw,n:4};SIMX.guest&&duGSend({k:"play",v:SIMX.G.play[0]});SIMX.playPick=false;simPlayWho();simHud(true);return}
+const pb=e.target.closest("[data-play]");if(pb){const G=SIMX.G,k=pb.dataset.play;if(k==="player"){if(G.play[0]&&G.play[0].k==="player"){G.play[0]=null;SIMX.guest&&duGSend({k:"play",v:null});SIMX.playPick=false}else SIMX.playPick=!SIMX.playPick;simPlayWho();simHud(true);return}
+G.play[0]=G.play[0]&&G.play[0].k===k?null:{k,n:4};SIMX.guest&&duGSend({k:"play",v:G.play[0]});SIMX.playPick=false;simPlayWho();simHud(true);return}
 const tb=e.target.closest("[data-tac]");if(tb){const[k,v]=tb.dataset.tac.split(":");simSetTac(k,v);return}
 const b=e.target.closest("[data-sim]");if(!b)return;const a=b.dataset.sim;
-if(a==="pause"){SIMX.paused=!SIMX.paused;SIMX.fast=false;simHud(true)}
+if(SIMX.duel&&(a==="pause"||a==="s1"||a==="s2"))return;if(a==="pause"){SIMX.paused=!SIMX.paused;SIMX.fast=false;simHud(true)}
 else if(a==="s1"){SIMX.speed=1;SIMX.paused=false;SIMX.fast=false;simHud(true)}
 else if(a==="s2"){SIMX.speed=2;SIMX.paused=false;SIMX.fast=false;simHud(true)}
-else if(a==="end"){SIMX.fast=true;SIMX.paused=false}
-else if(a==="subs"){SIMX.subOpen=!SIMX.subOpen;SIMX.subOut=null;if(SIMX.subOpen){SIMX.wasP=SIMX.paused;SIMX.paused=true}else SIMX.paused=!!SIMX.wasP;simSubs();simHud(true)}
+else if(a==="end"){if(SIMX.duel){duEnde();return}SIMX.fast=true;SIMX.paused=false}
+else if(a==="subs"){SIMX.subOpen=!SIMX.subOpen;SIMX.subOut=null;if(!SIMX.duel){if(SIMX.subOpen){SIMX.wasP=SIMX.paused;SIMX.paused=true}else SIMX.paused=!!SIMX.wasP}simSubs();simHud(true)}
 else if(a==="unsel"){SIMX.sel=null;simInfo();simLists(true)}
-else if(a==="leave"){SIMX.paused=true;simHud(true);advModalLeave()}
+else if(a==="leave"){if(SIMX.duel){duLeave();return}SIMX.paused=true;simHud(true);advModalLeave()}
 else if(a==="back"){simDone()}}
 function advModalLeave(){openModal(`<h3>Spiel verlassen?</h3><p class="muted">Das Spiel ist pausiert. Wenn du gehst, kannst du es später im Pokal bzw. in der Liga ab dem Beginn des aktuellen Viertels fortsetzen (Spielstand und Ausdauer vom Viertelbeginn).</p><div class="mbtns"><button class="primary" onclick="closeModal()">Weiterspielen</button><button class="secondary" onclick="simLeave()">Verlassen</button></div>`)}
 function simLeave(){closeModal();SIMX.paused=true;show(SIMX.kind==="cup"?"cup":"league")}
 /* --- Ende & Auswertung --- */
-function simEnd(){const G=SIMX.G;if(SIMX.applied)return;SIMX.applied=true;SIMX.raf=0;const a=G.score[0],b=G.score[1];
+function simEnd(){const G=SIMX.G;if(SIMX.applied)return;if(SIMX.duel&&!SIMX.guest){duHostEnd();return}SIMX.applied=true;SIMX.raf=0;const a=G.score[0],b=G.score[1];
 tx(s=>{s.simp=null});simCareer(G);let r=null;try{r=SIMX.kind==="cup"?cupPlay({a,b}):lgPlay({a,b})}catch(e){r=null}
 SIMX.res=r&&(r.ok||r.done||r.a!=null)?r:null;simDraw(performance.now());simHud(true);simLists(true);simSummary(G);$("sSum").scrollIntoView&&setTimeout(()=>$("sSum").scrollIntoView({behavior:"smooth",block:"start"}),50)}
 function simSummary(G){const a=G.score[0],b=G.score[1],win=a>b,dr=a===b,T=G.T,r=SIMX.res;
